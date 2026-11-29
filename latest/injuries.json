@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T03:05:09.072Z",
+  "updatedAt": "2026-11-29T13:28:59.122Z",
   "injuries": [
     {
       "playerId": "250165363",
@@ -91,6 +91,62 @@
         }
       ],
       "basis": "Lesão longa (4 fontes): ausência estimada de 6 meses — \"Paris Saint-Germain Forward Desire Doue to Undergo Knee Surgery\"."
+    },
+    {
+      "playerId": "250065413",
+      "name": "K. Laimer",
+      "teamId": "50037",
+      "teamName": "Bayern München",
+      "since": "2026-11-29T10:13:36.000Z",
+      "severity": "long",
+      "status": "confirmed",
+      "expectedBack": "2027-02-28T10:13:36.000Z",
+      "assumed": false,
+      "outUntilGameday": 8,
+      "evidence": [
+        {
+          "title": "Konrad Laimer out after surgery: Bayern lose their Austrian",
+          "source": "Tu Futbolero",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOMjR5U2ljWXF1b25HQjFvM3hkWTJDQV84SFlvY2tYSkNpSTRwX000TnM2dk0yQm5PYmhwb1ljOFFCclNBRk1mYmxaZ2ducF92R21qaFZPQzRFcUZIR2x4ejJZaGxzWmFoNEg3LVowVVF0eDF5V1Z5a2tlVFZDOGhQWU1oNHNFN2dNYWxJZnJQTzc1WjB3WC1OazVvTFgtb1R0Y2lF?oc=5",
+          "publishedAt": "2026-11-29T10:13:36.000Z",
+          "duration": {
+            "kind": "weeks",
+            "weeks": 8
+          }
+        },
+        {
+          "title": "Konrad Laimer joins extensive Bayern Munich injury list following draw in Hamburg",
+          "source": "Bundesliga | official website",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOeW84ZHZWenVhUnpwOUdOaTJEbl9YbjBkS1o1M21FWXFQWnl5R2p2OGNnVloxSE1kTzRTdy0weTk2bERYZ3V5b1dLcGgzbnQyRVdNNUZiWnExS18zLUtRZGhvMHMycjJDZWNRRXZqRXVmcnpvVG9Fc25YSE1qOG92WG5mRGNCSHNBUTBYME5ubE03YXgzWTU4WTZDbXpjWGxlTkJTRTRjUHBScUtDbnBQNmZkaFVXTE9a?oc=5",
+          "publishedAt": "2026-11-29T12:41:44.000Z",
+          "duration": {
+            "kind": "unknown",
+            "weeks": null
+          }
+        },
+        {
+          "title": "Another injury blow for Bayern Munich! Konrad Laimer set for ankle surgery after Hamburg draw",
+          "source": "Yahoo",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPSndZVTBvb1lwOGV2UDkzVFExTDRxUnROWkhScmR1eHhDcE1zMjR0bWxxX3VrN1dhdFJTWHJQb0o0d2FMRU9Pei1BNUxBQ2l0QXBKR1RRaVJHWHEteTFIT0VnWG12a3VRbzZfb1lDZEs2NWJJX1k2NTJsY2wzemJTNXhMaHdDeWFw?oc=5",
+          "publishedAt": "2026-11-29T12:45:33.000Z",
+          "duration": {
+            "kind": "weeks",
+            "weeks": 8
+          }
+        },
+        {
+          "title": "Konrad Laimer expected to be out for three months",
+          "source": "Get German Football News",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5UN2t5bUdDZU54Zjl1SGxFWXhqSlJrVW56RFNBZlk4dXVsd2gyVHdmR2hLTGNvY2ZkWGhEclkzaktaSDZyTUdreUVqQWhqNEJvRVpkQ3BuTkthUUJXR2hJd3JwSFN3SWF4VXlxYlZBMFgtTXJ2YzNnNTRyV1g?oc=5",
+          "publishedAt": "2026-11-29T13:04:14.000Z",
+          "duration": {
+            "kind": "long",
+            "weeks": 13,
+            "explicit": true
+          }
+        }
+      ],
+      "basis": "Lesão longa (4 fontes): ausência indicada de 13 semanas — \"Konrad Laimer expected to be out for three months\"."
     },
     {
       "playerId": "250209018",
