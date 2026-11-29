@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T13:28:59.122Z",
+  "generatedAt": "2026-11-29T21:48:01.325Z",
   "season": 2027,
   "gameday": 6,
   "fields": ["id","price","selectedPct","points","minutes","availability"],
@@ -15,7 +15,7 @@
     ["250147458",7.4,12,37,425,"available"],
     ["250181849",7.3,4,37,426,"available"],
     ["250063940",4.7,1,37,414,"available"],
-    ["250101444",7.7,20,36,434,"available"],
+    ["250101444",7.7,21,36,434,"available"],
     ["250081555",6.9,13,36,337,"available"],
     ["250116667",4.7,1,36,365,"available"],
     ["250176488",4.3,6,36,450,"available"],

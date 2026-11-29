@@ -1,18 +1,18 @@
 # UCL Fantasy — atualização de dados
 
-**Gerado:** domingo, 29/11, 13:28 (Lisboa) · **Jornada:** 6 (por jogar) · **Fecho da equipa:** terça, 08/12, 17:45
+**Gerado:** domingo, 29/11, 21:48 (Lisboa) · **Jornada:** 6 (por jogar) · **Fecho da equipa:** terça, 08/12, 17:45
 
 | Fonte | Estado | Pedidos | Registos | Último sucesso | Erro |
 |---|---|---|---|---|---|
-| uefaMatches | ✅ ok | 3 | 144 | domingo, 29/11, 13:28 |  |
-| uefaFantasy | ✅ ok | 1 | 1176 | domingo, 29/11, 13:28 |  |
-| uefaPlayerHistory | ✅ ok | 0 | 0 | domingo, 29/11, 13:28 |  |
-| uefaPrevSeason | ✅ ok | 0 | 1176 | domingo, 29/11, 13:28 |  |
-| uefaCoefficients | ✅ ok | 1 | 415 | domingo, 29/11, 13:28 |  |
+| uefaMatches | ✅ ok | 3 | 144 | domingo, 29/11, 21:48 |  |
+| uefaFantasy | ✅ ok | 1 | 1176 | domingo, 29/11, 21:48 |  |
+| uefaPlayerHistory | ✅ ok | 0 | 0 | domingo, 29/11, 21:48 |  |
+| uefaPrevSeason | ✅ ok | 0 | 1176 | domingo, 29/11, 21:48 |  |
+| uefaCoefficients | ✅ ok | 1 | 415 | domingo, 29/11, 21:48 |  |
 | clubElo | ❌ falhou | 2 | — | — | fetch failed (Connect Timeout Error (attempted address: api.clubelo.com:443, timeout: 10000ms)) |
-| googleNews | ✅ ok | 36 | 272 | domingo, 29/11, 13:28 |  |
-| uefaReads | ✅ ok | 1 | 10 | domingo, 29/11, 13:28 |  |
-| rotowire | ✅ ok | 1 | 0 | domingo, 29/11, 13:28 |  |
+| googleNews | ❌ falhou | 108 | — | domingo, 29/11, 13:28 | HTTP 503 em https://news.google.com/rss/search?q=%22Bayern%20M%C3%BCnchen%22%20(injury%20OR%20injured%20OR%20doubt%20OR%20doubtful%20OR%20%22ruled%20out%22%20OR%20sidelined%20OR%20surgery%20OR%20ACL%20OR%20%22back%20in%20training%22%20OR%20return%20OR%20les%C3%A3o%20OR%20lesionado%20OR%20baja%20OR%20lesi%C3%B3n)%20when%3A3d&hl=en-GB&gl=GB&ceid=GB:en |
+| uefaReads | ❌ falhou | 3 | — | domingo, 29/11, 13:28 | HTTP 503 em https://news.google.com/rss/search?q=site%3Auefa.com%20(fantasy%20OR%20%22team%20news%22%20OR%20%22what%20to%20look%20out%20for%22%20OR%20%22key%20stats%22%20OR%20injuries)%20%22Champions%20League%22%20when%3A10d&hl=en-GB&gl=GB&ceid=GB:en |
+| rotowire | ✅ ok | 1 | 0 | domingo, 29/11, 21:48 |  |
 
 **Totais:** 1176 jogadores · 36 equipas (36 com coeficiente UEFA, 0 com Elo) · 144 jogos
 **Verificações:** pontos por jornada vs. feed oficial: 1888/2348 iguais · jogos do feed fantasy na API UEFA: 18/18
@@ -75,7 +75,7 @@
 | 9 | L. Suárez | Sporting CP | FWD | 7.4 | 37 | 8 (J5) | 425 | 12 | disponível | J6 @ Roma · terça, 08/12, 20:00 |
 | 10 | N. Tresoldi | Club Brugge | FWD | 7.3 | 37 | 3 (J5) | 426 | 4 | disponível | J6 @ Napoli · terça, 08/12, 20:00 |
 | 11 | M. Hermoso | Roma | DEF | 4.7 | 37 | 14 (J5) | 414 | 1 | disponível | J6 vs Sporting CP · terça, 08/12, 20:00 |
-| 12 | Vitinha | Paris | MID | 7.7 | 36 | 4 (J5) | 434 | 20 | disponível | J6 @ Aston Villa · terça, 08/12, 20:00 |
+| 12 | Vitinha | Paris | MID | 7.7 | 36 | 4 (J5) | 434 | 21 | disponível | J6 @ Aston Villa · terça, 08/12, 20:00 |
 | 13 | D. Malen | Roma | FWD | 6.9 | 36 | 5 (J5) | 337 | 13 | disponível | J6 vs Sporting CP · terça, 08/12, 20:00 |
 | 14 | K. Jørgensen | LASK | DEF | 4.7 | 36 | 6 (J5) | 365 | 1 | disponível | J6 vs Fenerbahçe · quarta, 09/12, 20:00 |
 | 15 | J. Ramón | Como | DEF | 4.3 | 36 | 8 (J5) | 450 | 6 | disponível | J6 @ Real Betis · quarta, 09/12, 17:45 |
