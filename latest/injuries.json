@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T03:29:49.792Z",
+  "updatedAt": "2026-11-30T15:37:18.903Z",
   "injuries": [
     {
       "playerId": "250165363",
@@ -105,16 +105,6 @@
       "outUntilGameday": 8,
       "evidence": [
         {
-          "title": "Konrad Laimer out after surgery: Bayern lose their Austrian",
-          "source": "Tu Futbolero",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOMjR5U2ljWXF1b25HQjFvM3hkWTJDQV84SFlvY2tYSkNpSTRwX000TnM2dk0yQm5PYmhwb1ljOFFCclNBRk1mYmxaZ2ducF92R21qaFZPQzRFcUZIR2x4ejJZaGxzWmFoNEg3LVowVVF0eDF5V1Z5a2tlVFZDOGhQWU1oNHNFN2dNYWxJZnJQTzc1WjB3WC1OazVvTFgtb1R0Y2lF?oc=5",
-          "publishedAt": "2026-11-29T10:13:36.000Z",
-          "duration": {
-            "kind": "weeks",
-            "weeks": 8
-          }
-        },
-        {
           "title": "Konrad Laimer joins extensive Bayern Munich injury list following draw in Hamburg",
           "source": "Bundesliga | official website",
           "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOeW84ZHZWenVhUnpwOUdOaTJEbl9YbjBkS1o1M21FWXFQWnl5R2p2OGNnVloxSE1kTzRTdy0weTk2bERYZ3V5b1dLcGgzbnQyRVdNNUZiWnExS18zLUtRZGhvMHMycjJDZWNRRXZqRXVmcnpvVG9Fc25YSE1qOG92WG5mRGNCSHNBUTBYME5ubE03YXgzWTU4WTZDbXpjWGxlTkJTRTRjUHBScUtDbnBQNmZkaFVXTE9a?oc=5",
@@ -164,9 +154,19 @@
             "kind": "weeks",
             "weeks": 8
           }
+        },
+        {
+          "title": "Successful surgery for Konrad Laimer",
+          "source": "FC Bayern",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5PUVNVWGhSdVJjTkJkbWFQbzBMbDRJMmtvTm5qbHZXYWRPdWNBTzM0Y3ppay1Fc3N2R3hFbi1aZWd0SC1nMVJoYUUwQU5QWUpodWZJME5BYXRzZnE0YjF5Y21kSS1XYmVyclJrWjRLSkJBRWRVeVljNjBmUkpGZw?oc=5",
+          "publishedAt": "2026-11-29T15:32:22.000Z",
+          "duration": {
+            "kind": "weeks",
+            "weeks": 8
+          }
         }
       ],
-      "basis": "Lesão longa (6 fontes): ausência indicada de 13 semanas — \"Bayern suffer fresh injury blow as Laimer requires surgery\"."
+      "basis": "Lesão longa (7 fontes): ausência indicada de 13 semanas — \"Successful surgery for Konrad Laimer\"."
     },
     {
       "playerId": "250209018",
@@ -327,14 +327,50 @@
       "basis": "Lesão de semanas (2 fontes): ausência estimada de 8 semanas — \"Galatasaray Confirm Deniz Gül Surgery After Aston Villa Winner Ahead of Beşiktaş Derby\"."
     },
     {
+      "playerId": "50327423",
+      "name": "F. de Jong",
+      "teamId": "50080",
+      "teamName": "Barcelona",
+      "since": "2026-11-30T11:55:21.000Z",
+      "severity": "weeks",
+      "status": "confirmed",
+      "expectedBack": "2026-12-28T11:55:21.000Z",
+      "assumed": false,
+      "outUntilGameday": 6,
+      "evidence": [
+        {
+          "title": "Barcelona's 5-1 Win Overshadowed by Fresh Injury to Frenkie de Jong, Who Could Be Sidelined for a Month",
+          "source": "Hindusthan Samachar English",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPY19EVFZFdGhpNm8wMlFBWmVjWTRNazA2TkloSDhWZXc0ZUgzTjhsck96OGVvQk1IWDRXVDdULW5RQ2hIQl9HdEJrTEtkQmkwanVqcFFNV0Jpd1VtTG1mbm50S2V6cW9jVDZHWXFqZmdob2Y3VXNBLUV6YXlxVlI0WDVXRWFjWWlzYVpQRjlpT2kwYkU?oc=5",
+          "publishedAt": "2026-11-30T11:55:21.000Z",
+          "duration": {
+            "kind": "weeks",
+            "weeks": 4,
+            "explicit": true
+          }
+        },
+        {
+          "title": "Barcelona’s De Jong Suffers Another Injury Setback",
+          "source": "ASHARQ AL-AWSAT English",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNazZqaS1wYTNKa2FjbTNMRW9OdUdBUks4aWItZ2RpT3ozZEs3b1NUYkJ6VDZfM0FQS0gzV2ttN2FCZmJRaWNjZnlHS0h6WlRSMFZzRGs2Z0U5LXBTampLUUdyT3RFZS10Z2hNanhsWV8wVGNuc1ZIbExXNk5LWlVId09aVllGdXYyQTN5QzVLVHBLWHB1YXRlRWFKelFMcVA3TFE?oc=5",
+          "publishedAt": "2026-11-30T14:26:36.000Z",
+          "duration": {
+            "kind": "unknown",
+            "weeks": null
+          }
+        }
+      ],
+      "basis": "Lesão de semanas (2 fontes): ausência indicada de 4 semanas — \"Barcelona’s De Jong Suffers Another Injury Setback\"."
+    },
+    {
       "playerId": "250016833",
       "name": "H. Kane",
       "teamId": "50037",
       "teamName": "Bayern München",
-      "since": "2026-11-22T23:27:28.000Z",
+      "since": "2026-11-24T12:42:15.000Z",
       "severity": "weeks",
       "status": "confirmed",
-      "expectedBack": "2027-01-17T23:27:28.000Z",
+      "expectedBack": "2027-01-19T12:42:15.000Z",
       "assumed": true,
       "outUntilGameday": 6,
       "evidence": [
@@ -390,16 +426,16 @@
         },
         {
           "title": "Former Bayern Munich striker 'open to transfer return' to replace Harry Kane after England star's injury",
-          "source": "The Sun",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQbmQ0X2tvbEVrcFM5WkxIMW1SczVSeTgtNlA4bUx0dzRqS0Z5RkswWnF5SF9DcVdNMFV3cVdUbzg4QmtFQWlGUzFRMi1ycXF4cHdlWnAzeFpJOUUtN0FzZVktS2prWUw1dGV5bjc2Z2hYdkx0TGNfaUJiTzZfSWRIcDZNdDg4dHEyeGM4RUlFT1RQQQ?oc=5",
-          "publishedAt": "2026-11-29T13:51:00.000Z",
+          "source": "The Irish Sun",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPSXlwcUVZTElQYTI0YUdIVnpXcW5NTXZQVVVhSXVuWVJMVDZDSnBwbjc2VkU3VWJVSV9ua3B5d0cwRFROSVByY0xXWHVxME1HNzAwblZ4aHliUHhUS25RNnVJeGZCTGQ2alNHc2pnN1BoT05qRmR1b3FPWE14Q2V2MFUzQ1NFNThFRUlZa3pn?oc=5",
+          "publishedAt": "2026-11-29T13:56:30.000Z",
           "duration": {
             "kind": "unknown",
             "weeks": null
           }
         }
       ],
-      "basis": "Lesão de semanas (6 fontes): ausência estimada de 8 semanas — \"Former Bayern Munich striker 'open to transfer return' to replace Harry Kane after England star's injury\"."
+      "basis": "Lesão de semanas (5 fontes): ausência estimada de 8 semanas — \"Former Bayern Munich striker 'open to transfer return' to replace Harry Kane after England star's injury\"."
     },
     {
       "playerId": "250106003",
@@ -526,10 +562,10 @@
       "name": "V. Osimhen",
       "teamId": "50067",
       "teamName": "Galatasaray",
-      "since": "2026-11-25T11:39:22.000Z",
+      "since": "2026-11-25T14:34:10.000Z",
       "severity": "weeks",
       "status": "confirmed",
-      "expectedBack": "2027-01-20T11:39:22.000Z",
+      "expectedBack": "2027-01-20T14:34:10.000Z",
       "assumed": true,
       "outUntilGameday": 7,
       "evidence": [
@@ -594,7 +630,7 @@
           }
         }
       ],
-      "basis": "Lesão de semanas (6 fontes): ausência estimada de 8 semanas — \"Osimhen ruled out of Beşiktaş derby for Galatasaray through injury\"."
+      "basis": "Lesão de semanas (5 fontes): ausência estimada de 8 semanas — \"Osimhen ruled out of Beşiktaş derby for Galatasaray through injury\"."
     }
   ]
 }
