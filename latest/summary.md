@@ -1,18 +1,18 @@
 # UCL Fantasy — atualização de dados
 
-**Gerado:** domingo, 29/11, 21:48 (Lisboa) · **Jornada:** 6 (por jogar) · **Fecho da equipa:** terça, 08/12, 17:45
+**Gerado:** segunda, 30/11, 03:29 (Lisboa) · **Jornada:** 6 (por jogar) · **Fecho da equipa:** terça, 08/12, 17:45
 
 | Fonte | Estado | Pedidos | Registos | Último sucesso | Erro |
 |---|---|---|---|---|---|
-| uefaMatches | ✅ ok | 3 | 144 | domingo, 29/11, 21:48 |  |
-| uefaFantasy | ✅ ok | 1 | 1176 | domingo, 29/11, 21:48 |  |
-| uefaPlayerHistory | ✅ ok | 0 | 0 | domingo, 29/11, 21:48 |  |
-| uefaPrevSeason | ✅ ok | 0 | 1176 | domingo, 29/11, 21:48 |  |
-| uefaCoefficients | ✅ ok | 1 | 415 | domingo, 29/11, 21:48 |  |
+| uefaMatches | ✅ ok | 3 | 144 | segunda, 30/11, 03:29 |  |
+| uefaFantasy | ✅ ok | 1 | 1176 | segunda, 30/11, 03:29 |  |
+| uefaPlayerHistory | ✅ ok | 0 | 0 | segunda, 30/11, 03:29 |  |
+| uefaPrevSeason | ✅ ok | 0 | 1176 | segunda, 30/11, 03:29 |  |
+| uefaCoefficients | ✅ ok | 1 | 415 | segunda, 30/11, 03:29 |  |
 | clubElo | ❌ falhou | 2 | — | — | fetch failed (Connect Timeout Error (attempted address: api.clubelo.com:443, timeout: 10000ms)) |
-| googleNews | ❌ falhou | 108 | — | domingo, 29/11, 13:28 | HTTP 503 em https://news.google.com/rss/search?q=%22Bayern%20M%C3%BCnchen%22%20(injury%20OR%20injured%20OR%20doubt%20OR%20doubtful%20OR%20%22ruled%20out%22%20OR%20sidelined%20OR%20surgery%20OR%20ACL%20OR%20%22back%20in%20training%22%20OR%20return%20OR%20les%C3%A3o%20OR%20lesionado%20OR%20baja%20OR%20lesi%C3%B3n)%20when%3A3d&hl=en-GB&gl=GB&ceid=GB:en |
-| uefaReads | ❌ falhou | 3 | — | domingo, 29/11, 13:28 | HTTP 503 em https://news.google.com/rss/search?q=site%3Auefa.com%20(fantasy%20OR%20%22team%20news%22%20OR%20%22what%20to%20look%20out%20for%22%20OR%20%22key%20stats%22%20OR%20injuries)%20%22Champions%20League%22%20when%3A10d&hl=en-GB&gl=GB&ceid=GB:en |
-| rotowire | ✅ ok | 1 | 0 | domingo, 29/11, 21:48 |  |
+| googleNews | ✅ ok | 40 | 272 | segunda, 30/11, 03:29 |  |
+| uefaReads | ✅ ok | 1 | 10 | segunda, 30/11, 03:29 |  |
+| rotowire | ✅ ok | 1 | 0 | segunda, 30/11, 03:29 |  |
 
 **Totais:** 1176 jogadores · 36 equipas (36 com coeficiente UEFA, 0 com Elo) · 144 jogos
 **Verificações:** pontos por jornada vs. feed oficial: 1888/2348 iguais · jogos do feed fantasy na API UEFA: 18/18
@@ -53,7 +53,7 @@
 | 12 | A. Gordon | Barcelona | MID | 8.0 | 4.9 | 15.9 | 1.99 | 74% | vs Man City | média |
 | 13 | R. Ljubičić | LASK | MID | 5.7 | 4.9 | 13.4 | 2.36 | 74% | vs Fenerbahçe | média |
 | 14 | Z. Tripić | Viking | MID | 5.8 | 4.9 | 13.7 | 2.36 | 82% | vs Feyenoord | alta |
-| 15 | Vitinha | Paris | MID | 7.7 | 4.8 | 16.7 | 2.16 | 99% | @ Aston Villa | alta |
+| 15 | Vitinha | Paris | MID | 7.7 | 4.9 | 16.7 | 2.17 | 99% | @ Aston Villa | alta |
 | 16 | A. Grimaldo | Atleti | DEF | 5.5 | 4.8 | 15.6 | 2.83 | 92% | @ PSV | alta |
 | 17 | F. Sjøvold | Bodø/Glimt | DEF | 4.8 | 4.8 | 12.1 | 2.52 | 97% | @ Lens | alta |
 | 18 | Carlos Forbs | Club Brugge | MID | 6.4 | 4.8 | 14.8 | 2.32 | 93% | @ Napoli | alta |

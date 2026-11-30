@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T21:48:01.325Z",
+  "updatedAt": "2026-11-30T03:29:49.792Z",
   "injuries": [
     {
       "playerId": "250165363",
@@ -126,8 +126,8 @@
         },
         {
           "title": "Another injury blow for Bayern Munich! Konrad Laimer set for ankle surgery after Hamburg draw",
-          "source": "Yahoo",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPSndZVTBvb1lwOGV2UDkzVFExTDRxUnROWkhScmR1eHhDcE1zMjR0bWxxX3VrN1dhdFJTWHJQb0o0d2FMRU9Pei1BNUxBQ2l0QXBKR1RRaVJHWHEteTFIT0VnWG12a3VRbzZfb1lDZEs2NWJJX1k2NTJsY2wzemJTNXhMaHdDeWFw?oc=5",
+          "source": "Goal.com",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPQVBvMnJad0ZJVnBxMFdoRFkxbUFnYmx6SnBDVGVsSkhWMF80ZWF6M05Bc0JReGJYWEN3cTRkSXVoVEVzM0JTMjlLVm1CeDkzdGg1WXR1UlVCSXU4cGJYNzd5aHBpWWZNSXljZDBLd3E1VVV2ekhvYTU4TG5oQkx1U001aGwwam5hcnVyOGp4Q0FncmtueFFCV1U3TTZxcmM1bTJ3?oc=5",
           "publishedAt": "2026-11-29T12:45:33.000Z",
           "duration": {
             "kind": "weeks",
@@ -144,9 +144,29 @@
             "weeks": 13,
             "explicit": true
           }
+        },
+        {
+          "title": "Konrad Laimer faces surgery in fresh blow for Bayern",
+          "source": "KarloBag.eu",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQSXNuUGpWSEw5VWNZcEQ1NVA4d1RtRWVjNWZIaVQ4WlNEb1hraEJ6Tl9jNVhVVXBYaUZwcmxBRkhvTUNNcG02MzIxWHhCNkdZZnNndndlMGdnSUs5cnFSQUxCRFRJVWtFUjkxWWNoeUlZaFczZ1lyOVV5bXltUE91SU9ZZ21yNThoRkY1Q1N2NzA2aGNTNUMxb0hVZ21EcFpkczhWdk93RWZWZWhEWnlwS3R3alFGN1hT?oc=5",
+          "publishedAt": "2026-11-29T13:30:40.000Z",
+          "duration": {
+            "kind": "weeks",
+            "weeks": 8
+          }
+        },
+        {
+          "title": "Bayern suffer fresh injury blow as Laimer requires surgery",
+          "source": "BeSoccer Livescore",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPU3ZpMDFlQW9EY3E2ajh1emxtY0Voa24xUnpzRzJuNkR0bGZmTWVCYVBKUFVYSFhRSXFsaTRYWFJjZFJKaktWRGRySjNLVlF0YXRNc2U1aVktem85SXduRHpualR3TlVGYmlreVZFajZRUzJ5dHdobU9WNzV0V0xVZTlwbXpoaU14ci1oRHdKUElQclk3UHpnS1kzYw?oc=5",
+          "publishedAt": "2026-11-29T13:33:15.000Z",
+          "duration": {
+            "kind": "weeks",
+            "weeks": 8
+          }
         }
       ],
-      "basis": "Lesão longa (4 fontes): ausência indicada de 13 semanas — \"Konrad Laimer expected to be out for three months\"."
+      "basis": "Lesão longa (6 fontes): ausência indicada de 13 semanas — \"Bayern suffer fresh injury blow as Laimer requires surgery\"."
     },
     {
       "playerId": "250209018",
@@ -319,16 +339,6 @@
       "outUntilGameday": 6,
       "evidence": [
         {
-          "title": "Bayern draw 1-1 with Cologne and lose Kane to injury",
-          "source": "Tu Futbolero",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNTmlsUjkzX0QyTTJRU0MzdDRtRjhrUDh5d0daaURiQzVxMWluNUxHdDA1LW1WQ0x6OXhOcks0ek1RTXVQVWFEVUtlTDF1WDdiaVAxa1k3cFJlWlFwN04tRTRFLVZNdVFCa3lfeE9rS0lWTVFocGZxbU9jZmdDekh3OU5uQ0daVU44OFZvdTUtQWVVQ2xVSXdPU2VXUQ?oc=5",
-          "publishedAt": "2026-11-22T23:27:28.000Z",
-          "duration": {
-            "kind": "unknown",
-            "weeks": null
-          }
-        },
-        {
           "title": "Bayern Munich identify seven-man striker shortlist to replace injured Ballon d'Or winner Harry Kane",
           "source": "Goal.com",
           "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQMWxWNE43VWxBV19wN2ZvRmVjalhaWFlLOTJNWFVYdHBza1hYcGtUdkw0cklUWHZMMmhUMFdqQjFwY3A0TDFZc2xPTWxxeDdzWl9RV1RLYk85QTlMSzI0aHVjeTJfRUFnS1hRbHJ6c09WbVRMM1EyOG5VQUpueFpEVUcxSGQ3dkxJLUlyYjVRQ243bGJkaVZDdU8wNm9RWXBv?oc=5",
@@ -377,9 +387,19 @@
             "kind": "unknown",
             "weeks": null
           }
+        },
+        {
+          "title": "Former Bayern Munich striker 'open to transfer return' to replace Harry Kane after England star's injury",
+          "source": "The Sun",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQbmQ0X2tvbEVrcFM5WkxIMW1SczVSeTgtNlA4bUx0dzRqS0Z5RkswWnF5SF9DcVdNMFV3cVdUbzg4QmtFQWlGUzFRMi1ycXF4cHdlWnAzeFpJOUUtN0FzZVktS2prWUw1dGV5bjc2Z2hYdkx0TGNfaUJiTzZfSWRIcDZNdDg4dHEyeGM4RUlFT1RQQQ?oc=5",
+          "publishedAt": "2026-11-29T13:51:00.000Z",
+          "duration": {
+            "kind": "unknown",
+            "weeks": null
+          }
         }
       ],
-      "basis": "Lesão de semanas (5 fontes): ausência estimada de 8 semanas — \"Bayern Munich chief Christoph Freund shuts down January transfer spree despite brutal Harry Kane injury crisis\"."
+      "basis": "Lesão de semanas (6 fontes): ausência estimada de 8 semanas — \"Former Bayern Munich striker 'open to transfer return' to replace Harry Kane after England star's injury\"."
     },
     {
       "playerId": "250106003",
@@ -514,16 +534,6 @@
       "outUntilGameday": 7,
       "evidence": [
         {
-          "title": "Victor Osimhen set for Galatasaray return against Beşiktaş after knee surgery",
-          "source": "Afrik-Foot",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5nd2NGMFNPNk5OWHRUbldiM2QzUkdjNGwwOW9DdnNCendlQzZlbEI5WU9VY1NWcF9wRHVya1djemtZbEVtY195LThSTTBHbGZFWnRVMDJQYjdDSGVhSUhjLXVuSE92ZnlaNEFtcW5kakpNRUZIaEViQkhaQUE5VDA?oc=5",
-          "publishedAt": "2026-11-25T11:39:22.000Z",
-          "duration": {
-            "kind": "weeks",
-            "weeks": 8
-          }
-        },
-        {
           "title": "Victor Osimhen injury update: The knee problem and his return date",
           "source": "Soccernet.ng",
           "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPeGd5VGJJYk9mUURkSHZwQTFmM09hZ0cxS0J0WnpuV043aGg0eUxGY1c3REU3TkdGQ1AweG1pQmRBalhpclRuR2ZpQlBKeVNHM2ZRM1Vha1dHQklBX043aS1oZWVTQVJmb0dwSzByS1lNQUJyQ1FGei00NlFIcUZTaEYzZWU3VW0xVTlTeUhoX0M?oc=5",
@@ -572,9 +582,19 @@
             "kind": "unknown",
             "weeks": null
           }
+        },
+        {
+          "title": "Osimhen ruled out of Beşiktaş derby for Galatasaray through injury",
+          "source": "懂球帝",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE51UHpzMWlTTzQySzMteG5FSXRhNXNiVTZjcHRWQUlxWmNDR2JabzUyTzBSQjZZWkV6RmlqaFNGRWxFRlhoNmx4ZWNkUGlHQXM?oc=5",
+          "publishedAt": "2026-11-29T21:32:00.000Z",
+          "duration": {
+            "kind": "unknown",
+            "weeks": null
+          }
         }
       ],
-      "basis": "Lesão de semanas (6 fontes): ausência estimada de 8 semanas — \"Turkish Pundit Warns Galatasaray About Osimhen’s Injury Ahead of Besiktas Clash\"."
+      "basis": "Lesão de semanas (6 fontes): ausência estimada de 8 semanas — \"Osimhen ruled out of Beşiktaş derby for Galatasaray through injury\"."
     }
   ]
 }
