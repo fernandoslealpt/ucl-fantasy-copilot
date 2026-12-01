@@ -1,18 +1,18 @@
 # UCL Fantasy — atualização de dados
 
-**Gerado:** segunda, 30/11, 15:37 (Lisboa) · **Jornada:** 6 (por jogar) · **Fecho da equipa:** terça, 08/12, 17:45
+**Gerado:** terça, 01/12, 06:58 (Lisboa) · **Jornada:** 6 (por jogar) · **Fecho da equipa:** terça, 08/12, 17:45
 
 | Fonte | Estado | Pedidos | Registos | Último sucesso | Erro |
 |---|---|---|---|---|---|
-| uefaMatches | ✅ ok | 3 | 144 | segunda, 30/11, 15:37 |  |
-| uefaFantasy | ✅ ok | 1 | 1176 | segunda, 30/11, 15:37 |  |
-| uefaPlayerHistory | ✅ ok | 0 | 0 | segunda, 30/11, 15:37 |  |
-| uefaPrevSeason | ✅ ok | 0 | 1176 | segunda, 30/11, 15:37 |  |
-| uefaCoefficients | ✅ ok | 1 | 415 | segunda, 30/11, 15:37 |  |
+| uefaMatches | ✅ ok | 3 | 144 | terça, 01/12, 06:58 |  |
+| uefaFantasy | ✅ ok | 1 | 1176 | terça, 01/12, 06:58 |  |
+| uefaPlayerHistory | ✅ ok | 0 | 0 | terça, 01/12, 06:58 |  |
+| uefaPrevSeason | ✅ ok | 0 | 1176 | terça, 01/12, 06:58 |  |
+| uefaCoefficients | ✅ ok | 1 | 415 | terça, 01/12, 06:58 |  |
 | clubElo | ❌ falhou | 2 | — | — | fetch failed (Connect Timeout Error (attempted address: api.clubelo.com:443, timeout: 10000ms)) |
-| googleNews | ✅ ok | 36 | 271 | segunda, 30/11, 15:37 |  |
-| uefaReads | ✅ ok | 1 | 7 | segunda, 30/11, 15:37 |  |
-| rotowire | ✅ ok | 1 | 0 | segunda, 30/11, 15:37 |  |
+| googleNews | ✅ ok | 36 | 266 | terça, 01/12, 06:58 |  |
+| uefaReads | ✅ ok | 1 | 5 | terça, 01/12, 06:58 |  |
+| rotowire | ✅ ok | 1 | 0 | terça, 01/12, 06:58 |  |
 
 **Totais:** 1176 jogadores · 36 equipas (36 com coeficiente UEFA, 0 com Elo) · 144 jogos
 **Verificações:** pontos por jornada vs. feed oficial: 1888/2348 iguais · jogos do feed fantasy na API UEFA: 18/18
@@ -51,7 +51,7 @@
 | 10 | Fermín López | Barcelona | MID | 7.0 | 5.0 | 16.0 | 2.29 | 87% | vs Man City | alta |
 | 11 | S. Brunstad Fet | Bodø/Glimt | MID | 5.3 | 5.0 | 12.7 | 2.39 | 92% | @ Lens | alta |
 | 12 | K. Mbappé | Real Madrid | FWD | 11.1 | 4.9 | 22.0 | 1.99 | 95% | @ Arsenal | alta |
-| 13 | A. Gordon | Barcelona | MID | 8.0 | 4.9 | 15.9 | 1.99 | 74% | vs Man City | média |
+| 13 | A. Gordon | Barcelona | MID | 8.0 | 4.9 | 15.9 | 1.98 | 74% | vs Man City | média |
 | 14 | R. Ljubičić | LASK | MID | 5.7 | 4.9 | 13.4 | 2.36 | 74% | vs Fenerbahçe | média |
 | 15 | Z. Tripić | Viking | MID | 5.8 | 4.9 | 13.7 | 2.36 | 82% | vs Feyenoord | alta |
 | 16 | Vitinha | Paris | MID | 7.7 | 4.9 | 16.7 | 2.17 | 99% | @ Aston Villa | alta |
