@@ -1,70 +1,70 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-01T06:58:26.962Z",
+  "generatedAt": "2026-12-02T05:52:45.479Z",
   "currentGameday": 6,
   "gamedayState": "upcoming",
   "deadline": "2026-12-08T17:45:00.000Z",
   "sources": {
     "uefaMatches": {
       "status": "ok",
-      "lastAttempt": "2026-12-01T06:58:26.962Z",
-      "lastSuccess": "2026-12-01T06:58:26.962Z",
+      "lastAttempt": "2026-12-02T05:52:45.479Z",
+      "lastSuccess": "2026-12-02T05:52:45.479Z",
       "requests": 3,
       "records": 144
     },
     "uefaFantasy": {
       "status": "ok",
-      "lastAttempt": "2026-12-01T06:58:26.962Z",
-      "lastSuccess": "2026-12-01T06:58:26.962Z",
+      "lastAttempt": "2026-12-02T05:52:45.479Z",
+      "lastSuccess": "2026-12-02T05:52:45.479Z",
       "requests": 1,
       "records": 1176
     },
     "uefaPlayerHistory": {
       "status": "ok",
-      "lastAttempt": "2026-12-01T06:58:26.962Z",
-      "lastSuccess": "2026-12-01T06:58:26.962Z",
+      "lastAttempt": "2026-12-02T05:52:45.479Z",
+      "lastSuccess": "2026-12-02T05:52:45.479Z",
       "requests": 0,
       "records": 0
     },
     "uefaPrevSeason": {
       "status": "ok",
-      "lastAttempt": "2026-12-01T06:58:26.962Z",
-      "lastSuccess": "2026-12-01T06:58:26.962Z",
+      "lastAttempt": "2026-12-02T05:52:45.479Z",
+      "lastSuccess": "2026-12-02T05:52:45.479Z",
       "requests": 0,
       "records": 1176
     },
     "uefaCoefficients": {
       "status": "ok",
-      "lastAttempt": "2026-12-01T06:58:26.962Z",
-      "lastSuccess": "2026-12-01T06:58:26.962Z",
+      "lastAttempt": "2026-12-02T05:52:45.479Z",
+      "lastSuccess": "2026-12-02T05:52:45.479Z",
       "requests": 1,
       "records": 415
     },
     "clubElo": {
       "status": "failed",
-      "lastAttempt": "2026-12-01T06:58:26.962Z",
+      "lastAttempt": "2026-12-02T05:52:45.479Z",
       "lastSuccess": null,
       "requests": 2,
       "error": "fetch failed (Connect Timeout Error (attempted address: api.clubelo.com:443, timeout: 10000ms))"
     },
     "googleNews": {
       "status": "ok",
-      "lastAttempt": "2026-12-01T06:58:26.962Z",
-      "lastSuccess": "2026-12-01T06:58:26.962Z",
+      "lastAttempt": "2026-12-02T05:52:45.479Z",
+      "lastSuccess": "2026-12-02T05:52:45.479Z",
       "requests": 36,
-      "records": 266
+      "records": 274
     },
     "uefaReads": {
       "status": "ok",
-      "lastAttempt": "2026-12-01T06:58:26.962Z",
-      "lastSuccess": "2026-12-01T06:58:26.962Z",
+      "lastAttempt": "2026-12-02T05:52:45.479Z",
+      "lastSuccess": "2026-12-02T05:52:45.479Z",
       "requests": 1,
-      "records": 5
+      "records": 8
     },
     "rotowire": {
       "status": "ok",
-      "lastAttempt": "2026-12-01T06:58:26.962Z",
-      "lastSuccess": "2026-12-01T06:58:26.962Z",
+      "lastAttempt": "2026-12-02T05:52:45.479Z",
+      "lastSuccess": "2026-12-02T05:52:45.479Z",
       "requests": 1,
       "records": 0
     }
@@ -107,14 +107,14 @@
     }
   },
   "statusValues": {
-    "pStatus=∅ · qStatus=∅ · trained=In contention to start next game": 846,
+    "pStatus=∅ · qStatus=∅ · trained=In contention to start next game": 879,
     "pStatus=NIS · qStatus=∅ · trained=∅": 126,
-    "pStatus=I · qStatus=∅ · trained=Unlikely to start next game": 98,
-    "pStatus=∅ · qStatus=∅ · trained=∅": 55,
-    "pStatus=D · qStatus=∅ · trained=In contention to start next game": 25,
-    "pStatus=∅ · qStatus=∅ · trained=Unlikely to start next game": 15,
-    "pStatus=D · qStatus=∅ · trained=Unlikely to start next game": 9,
-    "pStatus=S · qStatus=∅ · trained=∅": 2
+    "pStatus=I · qStatus=∅ · trained=Unlikely to start next game": 91,
+    "pStatus=∅ · qStatus=∅ · trained=∅": 53,
+    "pStatus=∅ · qStatus=∅ · trained=Unlikely to start next game": 13,
+    "pStatus=D · qStatus=∅ · trained=In contention to start next game": 8,
+    "pStatus=S · qStatus=∅ · trained=∅": 4,
+    "pStatus=D · qStatus=∅ · trained=Unlikely to start next game": 2
   },
   "model": {
     "version": "1.4.0",
@@ -165,5 +165,5 @@
   "warnings": [
     "Pontos por jornada: 460/2348 diferem do valor oficial do feed"
   ],
-  "durationMs": 37041
+  "durationMs": 34305
 }

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T06:58:26.962Z",
+  "updatedAt": "2026-12-02T05:52:45.479Z",
   "injuries": [
     {
       "playerId": "250165363",
@@ -97,10 +97,10 @@
       "name": "K. Laimer",
       "teamId": "50037",
       "teamName": "Bayern München",
-      "since": "2026-11-29T12:41:44.000Z",
+      "since": "2026-11-29T12:45:33.000Z",
       "severity": "long",
       "status": "confirmed",
-      "expectedBack": "2027-02-28T12:41:44.000Z",
+      "expectedBack": "2027-02-28T12:45:33.000Z",
       "assumed": false,
       "outUntilGameday": 8,
       "evidence": [
@@ -166,7 +166,7 @@
           }
         }
       ],
-      "basis": "Lesão longa (7 fontes): ausência indicada de 13 semanas — \"Bayern's Konrad Laimer needs surgery after ankle tendon dislocation\"."
+      "basis": "Lesão longa (6 fontes): ausência indicada de 13 semanas — \"Bayern's Konrad Laimer needs surgery after ankle tendon dislocation\"."
     },
     {
       "playerId": "250209018",
@@ -397,10 +397,10 @@
       "name": "H. Kane",
       "teamId": "50037",
       "teamName": "Bayern München",
-      "since": "2026-11-24T12:42:15.000Z",
+      "since": "2026-11-24T21:30:00.000Z",
       "severity": "weeks",
       "status": "confirmed",
-      "expectedBack": "2027-01-19T12:42:15.000Z",
+      "expectedBack": "2027-01-19T21:30:00.000Z",
       "assumed": true,
       "outUntilGameday": 6,
       "evidence": [
@@ -465,7 +465,7 @@
           }
         }
       ],
-      "basis": "Lesão de semanas (6 fontes): ausência estimada de 8 semanas — \"Bayern eye Amine Gouiri to cover for injured Harry Kane\"."
+      "basis": "Lesão de semanas (5 fontes): ausência estimada de 8 semanas — \"Bayern eye Amine Gouiri to cover for injured Harry Kane\"."
     },
     {
       "playerId": "250106003",
@@ -592,58 +592,29 @@
       "name": "V. Osimhen",
       "teamId": "50067",
       "teamName": "Galatasaray",
-      "since": "2026-11-25T14:34:10.000Z",
+      "since": "2026-11-29T21:32:00.000Z",
       "severity": "weeks",
       "status": "confirmed",
-      "expectedBack": "2027-01-20T14:34:10.000Z",
+      "expectedBack": "2027-01-24T21:32:00.000Z",
       "assumed": true,
       "outUntilGameday": 7,
       "evidence": [
         {
-          "title": "Osimhen ruled out of Beşiktaş derby for Galatasaray through injury",
-          "source": "懂球帝",
-          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE51UHpzMWlTTzQySzMteG5FSXRhNXNiVTZjcHRWQUlxWmNDR2JabzUyTzBSQjZZWkV6RmlqaFNGRWxFRlhoNmx4ZWNkUGlHQXM?oc=5",
-          "publishedAt": "2026-11-29T21:32:00.000Z",
+          "title": "'It's been 21-22 days since his surgery' - Galatasaray coach says Osimhen wants to rejoin team ASAP",
+          "source": "AllNigeriaSoccer",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQZFpzd2Y2cVNiSk1hNU5IeXdqVllWN1AtOWVVdlRtaWx2VEVUY2g4b0tuWUZpTkt0SzdtemdCWVgzM2FQMGZwdjFXT0JmTWJBWTJqaW9MRkFVT1ZvTTd1czhQTDVnTGlfLWtiWUtwc08yVEhXOXJEcGg0TGpwRUpQeWxvSU5GY0Iyd3B5ZVhIeUsyYXZPSXVtcG1CR3JFazBianc1dGhIcXZlYVlUVUJyU3MyVEJVMV9wYkxyeVloRlN5WmNrN2c?oc=5",
+          "publishedAt": "2026-12-01T09:27:12.000Z",
           "duration": {
-            "kind": "unknown",
-            "weeks": null
+            "kind": "days",
+            "weeks": 3.1,
+            "explicit": true
           }
         },
         {
-          "title": "Saraloğlu: Osimhen had surgery and wants Galatasaray return soon",
-          "source": "懂球帝",
-          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9MVV9qb3NCaWlrQllLUXFYeDNZancteHJCdVpCS2djcnExVHZlcHNDRHlFVk1OWWFVUHljTE93dERubW9fdzRyR2FQUkFsYnM?oc=5",
-          "publishedAt": "2026-11-30T20:48:00.000Z",
-          "duration": {
-            "kind": "weeks",
-            "weeks": 8
-          }
-        },
-        {
-          "title": "Osimhen left out of Galatasaray squad for Besiktas derby after knee surgery",
-          "source": "懂球帝",
-          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1IVjJ4TmJlbkR0cVpyd0tncHhsTjdjN1UydFlBQUs0c3RRVnpnMlV5cmF5azFkSTl0R1lfaEYtSXQ3SE1Zb3N5dDdqSjZZc0E?oc=5",
-          "publishedAt": "2026-11-30T21:21:00.000Z",
-          "duration": {
-            "kind": "weeks",
-            "weeks": 8
-          }
-        },
-        {
-          "title": "Injured Osimhen misses fourth straight match as Ndidi's costly mistake gifts Galatasaray derby point",
-          "source": "Pulse Nigeria",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNQmJJUndodk5EUmZPSW53enZnNmo2bU5oV3R4eC0yR2VoUFM5TmE5LVE5SnZaN0QwLTUxX1FoQkNoOTNRWWpUa3FoZzJLTXJKX1E5QzlZcGdvMkVNZUlXeXA5Sl9NTWJRMDZxZjZTQW9lSUs3QVQ5RnduN1hMNTRNMjM1RUI0UTF5b2Z4UHY3WmJmakFqeFdwcnVGTURnMVpxX0E?oc=5",
-          "publishedAt": "2026-11-30T21:30:52.000Z",
-          "duration": {
-            "kind": "unknown",
-            "weeks": null
-          }
-        },
-        {
-          "title": "Galatasaray give update on Osimhen injury",
-          "source": "Score Nigeria",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9FNVJHU0lUSTdyaUNxbGRRMjROb2J2OUh4SXZyNC1zOTlubUZDam1tQkxDbTNTTEwwNXpTeWQxZGFZRmtQbUNQMjhrSVJYOXVoUWFUQkNnSXBJdVd2OXJGODhFbnVhWFV5c3l5LUZCUlB2TFM1cm9aSkJ3?oc=5",
-          "publishedAt": "2026-12-01T04:21:52.000Z",
+          "title": "Galatasaray Coach Provides Update on Victor Osimhen’s Injury After 1–1 Draw vs Besiktas",
+          "source": "Legit News",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxORjgtV2ZYRkhYSVA0cW90UnlKWV9lTGdndmZheUdvYklmRm5ibW9Obm9qdm5wUjYtRG9PbHdOb2ZKWmRaMk9BMUhaZVQxWFRCSnN0RVFNc2JBVFBOaGFkRjlTdVRiV3l6bEtaQS01VTI0OXlrTlBpYVR5N3ZyTUlaNG1lSWFaYjNaa2ZkbG5mRUNOUUJRWC00VVRjWnJwQlhSaUZZWHJucTc2MU9uUDU4aA?oc=5",
+          "publishedAt": "2026-12-01T11:05:37.000Z",
           "duration": {
             "kind": "unknown",
             "weeks": null
@@ -651,16 +622,46 @@
         },
         {
           "title": "Galatasaray Provide Fresh Osimhen Injury Update",
-          "source": "Complete Sports",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQOW9kVEJUX3REOFVsNnVxWk82VUQ0YXlKTXJxcFRZUkdjX3dyb3gwdVpsdkZZOW5YdUlCQmZOUUdva2xzTmZwTWczOXJxR3pHMF9WSGtSdjFTSXBVLVBnOFlhLVVwZTh4ajc4Y21NamZFR1NEbDNnRGlRbXhMaUVuaFItZTRNdw?oc=5",
-          "publishedAt": "2026-12-01T05:45:15.000Z",
+          "source": "Arise News",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1OMG1RQjZTZ0ZUQUVOMzNFRXJUbFpCR1BuTWxVeUJpNE0zNG51aVJBTV8tWmRJWVlsSUtjTGdQejE5WFlSR0hNUmRFaWlGRzY4NXY0djBoOTZFeWdhSFQ1b1NyZHd4a190WmlsbGZDVnM1VjdIaWEwdg?oc=5",
+          "publishedAt": "2026-12-01T12:36:06.000Z",
+          "duration": {
+            "kind": "unknown",
+            "weeks": null
+          }
+        },
+        {
+          "title": "Victor Osimhen: Galatasaray provide official injury update",
+          "source": "Afrik-Foot",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBEbE9xUkpvS1RISzhEdEt3Yk8tRE1xSXdyU1RxRDNYdXhUS0xxX3VsVWRfbHE5R3FweXZxbTdXakFMSjhuYlRwMDdHYm13SlZuUVZWR1JnNUNNLWpQbmJ1bTNNdnVvNlVndEUyUDR1cmVuc0cyLVh5emNsZVc?oc=5",
+          "publishedAt": "2026-12-01T14:08:39.000Z",
+          "duration": {
+            "kind": "unknown",
+            "weeks": null
+          }
+        },
+        {
+          "title": "Victor Osimhen injury update: Galatasaray set Rizespor return test",
+          "source": "Afrik-Foot",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNWUVETzhFTlo5cG8tTllyMzZrR2VQRGlSTlJXTTYwN1VNcVVvcDhFbVhWRXVtZDBVSFFrOE56N3RMWWxoUmtFQm4tWEYwbkRZdEFwSmFuWFFhVzhFbzh0WGw5aU55TjZ2VThTSVd4QzdOR3lEbVgxXzJpT3RVQXZ5TA?oc=5",
+          "publishedAt": "2026-12-01T19:00:00.000Z",
+          "duration": {
+            "kind": "unknown",
+            "weeks": null
+          }
+        },
+        {
+          "title": "Galatasaray provide fresh update on Osimhen’s injury",
+          "source": "TribalFootball",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNNHJJV1dpTGZTbVZTb3pxZWxIRkdRQ3pUcHdLZ3pLSjJzdGx4WlJNRTVta1hON0dkcmZfNTQxRXE4OGJ0dGxFc2JPY2d2R3JkX2RVRGV3ZmxBR0tzMjZhNXNLYVVmd29GeDRiZ0IzeVp2NWJ4eXlfcmt3bkllLVFERE9USFNCZF9mM0M0eFhaZ2M4RUcyVnQ5UmpxY09JSkIwcGNYbkNoR3FiNGVyanNBaXdsb2l3dFh0dWF1T0VJNkxTM0RYRk1R?oc=5",
+          "publishedAt": "2026-12-01T23:42:27.000Z",
           "duration": {
             "kind": "unknown",
             "weeks": null
           }
         }
       ],
-      "basis": "Lesão de semanas (8 fontes): ausência estimada de 8 semanas — \"Galatasaray Provide Fresh Osimhen Injury Update\"."
+      "basis": "Lesão de semanas (8 fontes): ausência estimada de 8 semanas — \"Galatasaray provide fresh update on Osimhen’s injury\"."
     }
   ]
 }
