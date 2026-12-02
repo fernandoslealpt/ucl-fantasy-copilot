@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T05:52:45.479Z",
+  "updatedAt": "2026-12-02T14:08:36.263Z",
   "injuries": [
     {
       "playerId": "250165363",
@@ -88,9 +88,19 @@
             "kind": "weeks",
             "weeks": 8
           }
+        },
+        {
+          "title": "Official | PSG’s Désiré Doué undergoes successful ACL operation",
+          "source": "Get French Football News",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNd0hBTnllNkVxNDlVNzVOc1ZPVGVWWnBTZXhBa3drbTh1Z0ptWjV4WjBEN2trNGwwS0hOOWZzeFdwV3BkenZNU0Z6cm9tSzU2LVJpblR1TUJETWszSjBZZDlaSUwwU21ZcEM2dkp1U2NEUU82TzMtVXdJWWh5MEk1VVJBMGJweTlmc0p2SlZweTdIMkRsS2ZhZXBqcHktc0Vvd00wQmRYMA?oc=5",
+          "publishedAt": "2026-11-30T16:22:05.000Z",
+          "duration": {
+            "kind": "long",
+            "weeks": 26
+          }
         }
       ],
-      "basis": "Lesão longa (4 fontes): ausência estimada de 6 meses — \"Paris Saint-Germain Forward Desire Doue to Undergo Knee Surgery\"."
+      "basis": "Lesão longa (5 fontes): ausência estimada de 6 meses — \"Official | PSG’s Désiré Doué undergoes successful ACL operation\"."
     },
     {
       "playerId": "250065413",
@@ -245,6 +255,31 @@
       "basis": "Lesão longa (6 fontes): ausência indicada de 13 semanas — \"Canadian international and Villarreal midfielder Saliba to undergo surgery to left ankle\"."
     },
     {
+      "playerId": "250089228",
+      "name": "Rafael Leão",
+      "teamId": "50067",
+      "teamName": "Galatasaray",
+      "since": "2026-12-02T09:16:00.000Z",
+      "severity": "long",
+      "status": "suspected",
+      "expectedBack": "2027-06-02T09:16:00.000Z",
+      "assumed": true,
+      "outUntilGameday": 8,
+      "evidence": [
+        {
+          "title": "The worst-case scenario for Leao at Galatasaray has come true! He’s out for the rest of the season, and his return is uncertain",
+          "source": "Fanatik",
+          "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPci1hd0RLRWNjd2JzMF82Vy14aEJVOUs1dS1FU2dQX1JqNzN1NWlFdGxPTTVLX2t4cGg0VWt0bnN6VWtjRkc5aDZrOF90ajdRMDJUOHZ1enhwUEs2VDZtZWkyelRqd1RLT3gyZGpydHJNdEowaFNxNUs5R0QzSm9RUWdvYy1TODJJZVRmd3pHNURmU2ZVSWlsWl9tT3lSMUNpekxSekF5T0dpRFZEN2xJejBBSldIRGROQkZfNkVBOGtFOHZ5aVhmYVN6cGV5cWg2RGtnSTBER3MtbUlBWUNMcUlSbmZUNU5IWTRiN2hRM0VLLUhH?oc=5",
+          "publishedAt": "2026-12-02T09:16:00.000Z",
+          "duration": {
+            "kind": "long",
+            "weeks": 26
+          }
+        }
+      ],
+      "basis": "Possível lesão longa (1 fonte): ausência estimada de 6 meses — \"The worst-case scenario for Leao at Galatasaray has come true! He’s out for the rest of the season, and his return is uncertain\"."
+    },
+    {
       "playerId": "250091199",
       "name": "A. Bastoni",
       "teamId": "50138",
@@ -391,6 +426,32 @@
         }
       ],
       "basis": "Lesão de semanas (5 fontes): ausência indicada de 4 semanas — \"Flick confirms Frenkie de Jong calf injury doubt for Barcelona vs Atlético Madrid\"."
+    },
+    {
+      "playerId": "250100013",
+      "name": "G. Lo Celso",
+      "teamId": "52265",
+      "teamName": "Real Betis",
+      "since": "2026-12-02T13:15:02.000Z",
+      "severity": "weeks",
+      "status": "suspected",
+      "expectedBack": "2027-01-06T13:15:02.000Z",
+      "assumed": false,
+      "outUntilGameday": 6,
+      "evidence": [
+        {
+          "title": "Lo Celso out four to five weeks with a knee ligament injury",
+          "source": "Tu Futbolero",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNVUtnaWRiNTZfQU5QV3cwb1BoaXRSQ0M1b1ZmZERzN2FPdmdmT0ZGSjZVTm1NeUVUWjdBOWlBSnlJNUE0RGt3SmFJNzJWTmwwX1owdG4yMjhVS0JTenpDWWV1TmtyYlZIWHRGMU96Wm1UbUxiTHYzNGFqSWpidEluNUtwYkdwUVNyV3Rpd1Q0NjF1STlWTk9seEw5VjRQeWdWLTZFSA?oc=5",
+          "publishedAt": "2026-12-02T13:15:02.000Z",
+          "duration": {
+            "kind": "weeks",
+            "weeks": 5,
+            "explicit": true
+          }
+        }
+      ],
+      "basis": "Possível lesão de semanas (1 fonte): ausência indicada de 5 semanas — \"Lo Celso out four to five weeks with a knee ligament injury\"."
     },
     {
       "playerId": "250016833",
@@ -592,44 +653,13 @@
       "name": "V. Osimhen",
       "teamId": "50067",
       "teamName": "Galatasaray",
-      "since": "2026-11-29T21:32:00.000Z",
+      "since": "2026-12-01T09:27:12.000Z",
       "severity": "weeks",
       "status": "confirmed",
-      "expectedBack": "2027-01-24T21:32:00.000Z",
+      "expectedBack": "2027-01-26T09:27:12.000Z",
       "assumed": true,
       "outUntilGameday": 7,
       "evidence": [
-        {
-          "title": "'It's been 21-22 days since his surgery' - Galatasaray coach says Osimhen wants to rejoin team ASAP",
-          "source": "AllNigeriaSoccer",
-          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQZFpzd2Y2cVNiSk1hNU5IeXdqVllWN1AtOWVVdlRtaWx2VEVUY2g4b0tuWUZpTkt0SzdtemdCWVgzM2FQMGZwdjFXT0JmTWJBWTJqaW9MRkFVT1ZvTTd1czhQTDVnTGlfLWtiWUtwc08yVEhXOXJEcGg0TGpwRUpQeWxvSU5GY0Iyd3B5ZVhIeUsyYXZPSXVtcG1CR3JFazBianc1dGhIcXZlYVlUVUJyU3MyVEJVMV9wYkxyeVloRlN5WmNrN2c?oc=5",
-          "publishedAt": "2026-12-01T09:27:12.000Z",
-          "duration": {
-            "kind": "days",
-            "weeks": 3.1,
-            "explicit": true
-          }
-        },
-        {
-          "title": "Galatasaray Coach Provides Update on Victor Osimhen’s Injury After 1–1 Draw vs Besiktas",
-          "source": "Legit News",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxORjgtV2ZYRkhYSVA0cW90UnlKWV9lTGdndmZheUdvYklmRm5ibW9Obm9qdm5wUjYtRG9PbHdOb2ZKWmRaMk9BMUhaZVQxWFRCSnN0RVFNc2JBVFBOaGFkRjlTdVRiV3l6bEtaQS01VTI0OXlrTlBpYVR5N3ZyTUlaNG1lSWFaYjNaa2ZkbG5mRUNOUUJRWC00VVRjWnJwQlhSaUZZWHJucTc2MU9uUDU4aA?oc=5",
-          "publishedAt": "2026-12-01T11:05:37.000Z",
-          "duration": {
-            "kind": "unknown",
-            "weeks": null
-          }
-        },
-        {
-          "title": "Galatasaray Provide Fresh Osimhen Injury Update",
-          "source": "Arise News",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1OMG1RQjZTZ0ZUQUVOMzNFRXJUbFpCR1BuTWxVeUJpNE0zNG51aVJBTV8tWmRJWVlsSUtjTGdQejE5WFlSR0hNUmRFaWlGRzY4NXY0djBoOTZFeWdhSFQ1b1NyZHd4a190WmlsbGZDVnM1VjdIaWEwdg?oc=5",
-          "publishedAt": "2026-12-01T12:36:06.000Z",
-          "duration": {
-            "kind": "unknown",
-            "weeks": null
-          }
-        },
         {
           "title": "Victor Osimhen: Galatasaray provide official injury update",
           "source": "Afrik-Foot",
@@ -659,9 +689,39 @@
             "kind": "unknown",
             "weeks": null
           }
+        },
+        {
+          "title": "Galatasaray Say Osimhen Still Short Of Full Fitness After Knee Surgery",
+          "source": "LEADERSHIP Newspapers",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPWnpVTlU0Y0VSc2g2N3g4TVlXZm5reUwtdThpX2JDRnEtNHlRdDZiLV9RaDIwaWtmRWdSOWRCRW1NZkw4eVdHUXFfejVlRUZjUVNZbGZ4WnNTMEkwYmFUQWlEWmRxWWMzVzVSbXU4akE4STJVRUtmcDVsM0M0SnVEbkZ4eVNUaU1uTGNLWkZScmNfVGVOaGhSbw?oc=5",
+          "publishedAt": "2026-12-02T06:02:42.000Z",
+          "duration": {
+            "kind": "weeks",
+            "weeks": 8
+          }
+        },
+        {
+          "title": "Victor Osimhen: How Galatasaray are timing his knee surgery return",
+          "source": "Soccernet.ng",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNNkhpU3F0Nk1hSnFTUmh6U005Qk1adUZ1VUZKY1ROc1NRRnIxSnJrTGloWllaOWVodUtMTnNmcmtUdTczZ0xuUnl5T0xmZ2xUSU9zVTJ3MmxUVG1QSUJ5QW5zZ0VqMkJjcmxHQ1h2djZPZ1Q2eXp1VDVCci1ZSzRxVjIyYllzTFpNZGRQczd3?oc=5",
+          "publishedAt": "2026-12-02T08:15:00.000Z",
+          "duration": {
+            "kind": "weeks",
+            "weeks": 8
+          }
+        },
+        {
+          "title": "Galatasaray Gives Fresh Update On Osimhen’s Knee Injury",
+          "source": "New Telegraph",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPWGFGNlJrc0RSUGxYTnQwdnRQVlMwWkNreEMycFdaRkFWUnlKN3REV1k3aG1IRkh3RXN6NmNCdW1QejZjREZsUVZVSWJYTlNSbFAtY000enJSc1p3Xzk2TUdtSUxvOVpWWXRqeVpfTm8wM0lBRmQycTJLc3RUdF8xdWhrd3UwUW5xbmc?oc=5",
+          "publishedAt": "2026-12-02T10:47:55.000Z",
+          "duration": {
+            "kind": "unknown",
+            "weeks": null
+          }
         }
       ],
-      "basis": "Lesão de semanas (8 fontes): ausência estimada de 8 semanas — \"Galatasaray provide fresh update on Osimhen’s injury\"."
+      "basis": "Lesão de semanas (8 fontes): ausência estimada de 8 semanas — \"Galatasaray Gives Fresh Update On Osimhen’s Knee Injury\"."
     }
   ]
 }
