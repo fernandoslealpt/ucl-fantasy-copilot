@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T07:40:26.699Z",
+  "updatedAt": "2026-12-03T18:29:29.538Z",
   "injuries": [
     {
       "playerId": "250165363",
@@ -101,6 +101,32 @@
         }
       ],
       "basis": "Lesão longa (5 fontes): ausência estimada de 6 meses — \"Official | PSG’s Désiré Doué undergoes successful ACL operation\"."
+    },
+    {
+      "playerId": "250203207",
+      "name": "G. Leoni",
+      "teamId": "7889",
+      "teamName": "Liverpool",
+      "since": "2026-12-03T14:08:00.000Z",
+      "severity": "long",
+      "status": "confirmed",
+      "expectedBack": "2028-01-27T14:08:00.000Z",
+      "assumed": false,
+      "outUntilGameday": 8,
+      "evidence": [
+        {
+          "title": "Giovanni Leoni Returns for Liverpool U21 After 14-Month ACL Absence",
+          "source": "懂球帝",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBNdDhIQzdiZjNuQWYyd0NmTXFMd0UteThkQ0RnMFdxNXlBTW5fQ2N6MGJGQkwwU3VEZTZLS3EzSnZUZVhydXV3WmFaamtfUkU?oc=5",
+          "publishedAt": "2026-12-03T14:08:00.000Z",
+          "duration": {
+            "kind": "long",
+            "weeks": 60,
+            "explicit": true
+          }
+        }
+      ],
+      "basis": "Lesão longa (1 fonte): ausência indicada de 14 meses — \"Giovanni Leoni Returns for Liverpool U21 After 14-Month ACL Absence\"."
     },
     {
       "playerId": "250065413",
@@ -322,9 +348,19 @@
             "weeks": 2.9,
             "explicit": true
           }
+        },
+        {
+          "title": "Bastoni out for Frosinone and Torino, Lecce is the target",
+          "source": "Tu Futbolero",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPLTZkU2tOVUxSRVRMSVNVbVk4X2tnb0R5UWcyUDhZcm1ldXZMZGl5dDJfTGd0OVV2LVIzWmlQaThoRkx1LWhHX1FUNDR5UlRRYmF6STduc0c4UW5iR21QYnU1aU5hRk5OVW1IODhSblBkb29DZlBNd0xTRWJZS2w5VXpud2ROLUctNnB5UGZ4TkhGQjhEVVlHdG82MWpGOW52?oc=5",
+          "publishedAt": "2026-12-03T12:05:09.000Z",
+          "duration": {
+            "kind": "unknown",
+            "weeks": null
+          }
         }
       ],
-      "basis": "Lesão de semanas (3 fontes): ausência indicada de 3 semanas — \"Inter confirms Alessandro Bastoni's injury: Defender to be out for 20 days\"."
+      "basis": "Lesão de semanas (3 fontes): ausência indicada de 3 semanas — \"Bastoni out for Frosinone and Torino, Lecce is the target\"."
     },
     {
       "playerId": "250163534",
@@ -663,33 +699,13 @@
       "name": "V. Osimhen",
       "teamId": "50067",
       "teamName": "Galatasaray",
-      "since": "2026-12-01T14:08:39.000Z",
+      "since": "2026-12-01T19:00:00.000Z",
       "severity": "weeks",
       "status": "confirmed",
-      "expectedBack": "2027-01-26T14:08:39.000Z",
+      "expectedBack": "2027-01-26T19:00:00.000Z",
       "assumed": true,
       "outUntilGameday": 7,
       "evidence": [
-        {
-          "title": "Victor Osimhen injury update: Galatasaray set Rizespor return test",
-          "source": "Afrik-Foot",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNWUVETzhFTlo5cG8tTllyMzZrR2VQRGlSTlJXTTYwN1VNcVVvcDhFbVhWRXVtZDBVSFFrOE56N3RMWWxoUmtFQm4tWEYwbkRZdEFwSmFuWFFhVzhFbzh0WGw5aU55TjZ2VThTSVd4QzdOR3lEbVgxXzJpT3RVQXZ5TA?oc=5",
-          "publishedAt": "2026-12-01T19:00:00.000Z",
-          "duration": {
-            "kind": "unknown",
-            "weeks": null
-          }
-        },
-        {
-          "title": "Galatasaray provide fresh update on Osimhen’s injury",
-          "source": "TribalFootball",
-          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNNHJJV1dpTGZTbVZTb3pxZWxIRkdRQ3pUcHdLZ3pLSjJzdGx4WlJNRTVta1hON0dkcmZfNTQxRXE4OGJ0dGxFc2JPY2d2R3JkX2RVRGV3ZmxBR0tzMjZhNXNLYVVmd29GeDRiZ0IzeVp2NWJ4eXlfcmt3bkllLVFERE9USFNCZF9mM0M0eFhaZ2M4RUcyVnQ5UmpxY09JSkIwcGNYbkNoR3FiNGVyanNBaXdsb2l3dFh0dWF1T0VJNkxTM0RYRk1R?oc=5",
-          "publishedAt": "2026-12-01T23:42:27.000Z",
-          "duration": {
-            "kind": "unknown",
-            "weeks": null
-          }
-        },
         {
           "title": "Galatasaray Say Osimhen Still Short Of Full Fitness After Knee Surgery",
           "source": "LEADERSHIP Newspapers",
@@ -729,9 +745,29 @@
             "kind": "weeks",
             "weeks": 8
           }
+        },
+        {
+          "title": "Victor Osimhen: What Galatasaray Star Told Club Official Ahead of Injury Return",
+          "source": "Legit News",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOZnpMVkpiMGtaVElrdndHU3pGWVlNYWRRamJNUDRDamFEVkZldC12eWt3LTFiZmtNc0dyM3ZVMzh4LTIyUkJ1djB6ekl1ejlUbEtsTzJwdmlULW5sbmhOcEFJaFBvU1htSWNuS01jQjgxcmJiSjhZQXJLdUpieU1pbm5kV1c3M2JUMkJOU3RHaVdKa0p3aWN2UEN1VVlYY2ZKRFFVRTJ2WGZtbFdIMmJ3anFKRzdwUQ?oc=5",
+          "publishedAt": "2026-12-03T15:58:29.000Z",
+          "duration": {
+            "kind": "unknown",
+            "weeks": null
+          }
+        },
+        {
+          "title": "Osimhen gives Galatasaray clear answer regarding his injury",
+          "source": "Daily Post Nigeria",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQdWh0aVJmSk12QnBJeC1QaGpOeDdLOGtDRHptQlRYVHFGNTNsS0J2WDhMaDIxVC1jbkpRUGZCZDFTdWxBTlpqdWtyUGNwa0tvM1BGMGk2V2hOeWRoeEh0VGlnZU9ZMVpNdjBwRlJmVnZxcnhaU0R6T2p1RVpCdkN4MUpsTlFmSWZoTC10emJ6WWRxZ3dCdkQ4?oc=5",
+          "publishedAt": "2026-12-03T17:13:46.000Z",
+          "duration": {
+            "kind": "unknown",
+            "weeks": null
+          }
         }
       ],
-      "basis": "Lesão de semanas (6 fontes): ausência estimada de 8 semanas — \"Galatasaray Provides Update On Osimhen’s Recovery After Surgery\"."
+      "basis": "Lesão de semanas (8 fontes): ausência estimada de 8 semanas — \"Osimhen gives Galatasaray clear answer regarding his injury\"."
     }
   ]
 }

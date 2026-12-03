@@ -1,18 +1,18 @@
 # UCL Fantasy — atualização de dados
 
-**Gerado:** quinta, 03/12, 07:40 (Lisboa) · **Jornada:** 6 (por jogar) · **Fecho da equipa:** terça, 08/12, 17:45
+**Gerado:** quinta, 03/12, 18:29 (Lisboa) · **Jornada:** 6 (por jogar) · **Fecho da equipa:** terça, 08/12, 17:45
 
 | Fonte | Estado | Pedidos | Registos | Último sucesso | Erro |
 |---|---|---|---|---|---|
-| uefaMatches | ✅ ok | 3 | 144 | quinta, 03/12, 07:40 |  |
-| uefaFantasy | ✅ ok | 1 | 1176 | quinta, 03/12, 07:40 |  |
-| uefaPlayerHistory | ✅ ok | 0 | 0 | quinta, 03/12, 07:40 |  |
-| uefaPrevSeason | ✅ ok | 0 | 1176 | quinta, 03/12, 07:40 |  |
-| uefaCoefficients | ✅ ok | 1 | 415 | quinta, 03/12, 07:40 |  |
+| uefaMatches | ✅ ok | 3 | 144 | quinta, 03/12, 18:29 |  |
+| uefaFantasy | ✅ ok | 1 | 1176 | quinta, 03/12, 18:29 |  |
+| uefaPlayerHistory | ✅ ok | 0 | 0 | quinta, 03/12, 18:29 |  |
+| uefaPrevSeason | ✅ ok | 0 | 1176 | quinta, 03/12, 18:29 |  |
+| uefaCoefficients | ✅ ok | 1 | 415 | quinta, 03/12, 18:29 |  |
 | clubElo | ❌ falhou | 2 | — | — | fetch failed (Connect Timeout Error (attempted address: api.clubelo.com:443, timeout: 10000ms)) |
-| googleNews | ✅ ok | 36 | 273 | quinta, 03/12, 07:40 |  |
-| uefaReads | ✅ ok | 1 | 10 | quinta, 03/12, 07:40 |  |
-| rotowire | ✅ ok | 1 | 0 | quinta, 03/12, 07:40 |  |
+| googleNews | ✅ ok | 36 | 276 | quinta, 03/12, 18:29 |  |
+| uefaReads | ✅ ok | 1 | 5 | quinta, 03/12, 18:29 |  |
+| rotowire | ✅ ok | 1 | 36 | quinta, 03/12, 18:29 |  |
 
 **Totais:** 1176 jogadores · 36 equipas (36 com coeficiente UEFA, 0 com Elo) · 144 jogos
 **Verificações:** pontos por jornada vs. feed oficial: 1888/2348 iguais · jogos do feed fantasy na API UEFA: 18/18
@@ -39,26 +39,26 @@
 
 | # | Jogador | Equipa | Pos | €M | xP J | xP 3J | xP/€M | P(titular) | Adversário | Confiança |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 1 | S. Mouriño | Villarreal | DEF | 4.3 | 6.3 | 14.4 | 3.34 | 93% | vs Sabah | alta |
-| 2 | Bruno Fernandes | Man Utd | MID | 9.0 | 6.3 | 16.6 | 1.85 | 86% | vs Leipzig | alta |
-| 3 | Isco | Real Betis | MID | 6.8 | 6.1 | 13.6 | 2.00 | 70% | vs Como | média |
-| 4 | S. McTominay | Napoli | MID | 7.5 | 5.2 | 18.3 | 2.44 | 97% | vs Club Brugge | alta |
-| 5 | M. Greenwood | Fenerbahçe | MID | 7.5 | 5.2 | 14.4 | 1.93 | 94% | @ LASK | alta |
-| 6 | L. Karl | Bayern München | MID | 5.9 | 5.1 | 13.3 | 2.25 | 66% | vs Slavia Praha | média |
-| 7 | N. Tresoldi | Club Brugge | FWD | 7.3 | 5.1 | 15.9 | 2.17 | 89% | @ Napoli | alta |
-| 8 | Raphinha | Barcelona | MID | 9.6 | 5.0 | 16.2 | 1.69 | 67% | vs Man City | média |
-| 9 | Fermín López | Barcelona | MID | 7.0 | 5.0 | 16.0 | 2.29 | 87% | vs Man City | alta |
-| 10 | S. Brunstad Fet | Bodø/Glimt | MID | 5.3 | 5.0 | 12.7 | 2.39 | 92% | @ Lens | alta |
-| 11 | K. Mbappé | Real Madrid | FWD | 11.1 | 4.9 | 22.0 | 1.99 | 95% | @ Arsenal | alta |
-| 12 | A. Gordon | Barcelona | MID | 8.0 | 4.9 | 15.9 | 1.98 | 74% | vs Man City | média |
-| 13 | R. Ljubičić | LASK | MID | 5.7 | 4.9 | 13.4 | 2.36 | 74% | vs Fenerbahçe | média |
-| 14 | Z. Tripić | Viking | MID | 5.8 | 4.9 | 13.7 | 2.36 | 82% | vs Feyenoord | alta |
-| 15 | Vitinha | Paris | MID | 7.7 | 4.9 | 16.7 | 2.17 | 99% | @ Aston Villa | alta |
-| 16 | A. Grimaldo | Atleti | DEF | 5.5 | 4.8 | 15.5 | 2.83 | 92% | @ PSV | alta |
-| 17 | F. Sjøvold | Bodø/Glimt | DEF | 4.8 | 4.8 | 12.1 | 2.52 | 97% | @ Lens | alta |
-| 18 | Carlos Forbs | Club Brugge | MID | 6.4 | 4.8 | 14.8 | 2.32 | 93% | @ Napoli | alta |
-| 19 | Ayoze Pérez | Villarreal | FWD | 6.0 | 4.7 | 11.3 | 1.88 | 60% | vs Sabah | média |
-| 20 | M. Hermoso | Roma | DEF | 4.7 | 4.7 | 15.0 | 3.19 | 77% | vs Sporting CP | média |
+| 1 | Isco | Real Betis | MID | 6.8 | 6.7 | 14.1 | 2.08 | 80% | vs Como | média |
+| 2 | Bruno Fernandes | Man Utd | MID | 9.0 | 6.2 | 16.6 | 1.84 | 85% | vs Leipzig | alta |
+| 3 | S. Mouriño | Villarreal | DEF | 4.3 | 6.0 | 14.0 | 3.26 | 88% | vs Sabah | alta |
+| 4 | Ayoze Pérez | Villarreal | FWD | 6.0 | 5.6 | 12.1 | 2.02 | 77% | vs Sabah | média |
+| 5 | M. Olise | Bayern München | MID | 9.1 | 5.5 | 12.7 | 1.39 | 80% | vs Slavia Praha | média |
+| 6 | Raphinha | Barcelona | MID | 9.6 | 5.4 | 16.6 | 1.73 | 80% | vs Man City | média |
+| 7 | R. Ljubičić | LASK | MID | 5.7 | 5.3 | 13.8 | 2.43 | 82% | vs Fenerbahçe | média |
+| 8 | T. Oluwaseyi | Villarreal | FWD | 5.0 | 5.1 | 10.5 | 2.10 | 71% | vs Sabah | média |
+| 9 | A. Gordon | Barcelona | MID | 8.0 | 5.1 | 16.1 | 2.01 | 82% | vs Man City | média |
+| 10 | E. Demirović | Stuttgart | FWD | 6.3 | 5.1 | 13.1 | 2.08 | 78% | vs Lille | média |
+| 11 | D. Upamecano | Bayern München | DEF | 5.6 | 5.1 | 14.5 | 2.59 | 73% | vs Slavia Praha | alta |
+| 12 | M. Hermoso | Roma | DEF | 4.7 | 5.0 | 15.3 | 3.25 | 83% | vs Sporting CP | média |
+| 13 | Z. Tripić | Viking | MID | 5.8 | 5.0 | 13.8 | 2.38 | 84% | vs Feyenoord | alta |
+| 14 | A. Batrakov | Galatasaray | MID | 4.8 | 5.0 | 13.0 | 2.70 | 80% | @ AEK Athens | média |
+| 15 | N. Tresoldi | Club Brugge | FWD | 7.3 | 5.0 | 15.7 | 2.15 | 86% | @ Napoli | alta |
+| 16 | A. Brown | Fenerbahçe | DEF | 4.6 | 5.0 | 12.9 | 2.81 | 83% | @ LASK | média |
+| 17 | M. Greenwood | Fenerbahçe | MID | 7.5 | 5.0 | 14.2 | 1.89 | 88% | @ LASK | alta |
+| 18 | Luis Díaz | Bayern München | MID | 7.9 | 4.9 | 10.2 | 1.29 | 72% | vs Slavia Praha | média |
+| 19 | N. Paz | Como | MID | 7.2 | 4.9 | 13.8 | 1.92 | 80% | @ Real Betis | média |
+| 20 | S. McTominay | Napoli | MID | 7.5 | 4.9 | 17.9 | 2.39 | 89% | vs Club Brugge | alta |
 
 ## Top 15 por pontos
 
@@ -67,7 +67,7 @@
 | 1 | K. Mbappé | Real Madrid | FWD | 11.1 | 48 | 16 (J5) | 447 | 66 | disponível | J6 @ Arsenal · quarta, 09/12, 20:00 |
 | 2 | N. Paz | Como | MID | 7.2 | 45 | 2 (J5) | 408 | 29 | disponível | J6 @ Real Betis · quarta, 09/12, 17:45 |
 | 3 | Carlos Augusto | Inter | DEF | 4.4 | 42 | 8 (J5) | 353 | 9 | disponível | J6 @ B. Dortmund · quarta, 09/12, 20:00 |
-| 4 | L. Yamal | Barcelona | MID | 10.2 | 41 | 8 (J4) | 360 | 36 | disponível | J6 vs Man City · terça, 08/12, 20:00 |
+| 4 | L. Yamal | Barcelona | MID | 10.2 | 41 | 8 (J4) | 360 | 36 | fora | J6 vs Man City · terça, 08/12, 20:00 |
 | 5 | Bruno Fernandes | Man Utd | MID | 9.0 | 41 | 16 (J5) | 414 | 11 | disponível | J6 vs Leipzig · terça, 08/12, 20:00 |
 | 6 | Fabián Ruiz | Paris | MID | 7.0 | 40 | 3 (J5) | 444 | 6 | disponível | J6 @ Aston Villa · terça, 08/12, 20:00 |
 | 7 | H. Kane | Bayern München | FWD | 11.2 | 39 | 5 (J4) | 360 | 32 | fora | J6 vs Slavia Praha · terça, 08/12, 20:00 |
@@ -97,13 +97,13 @@
 
 <details><summary>Valores de estado no feed</summary>
 
-- 879 × pStatus=∅ · qStatus=∅ · trained=In contention to start next game
+- 881 × pStatus=∅ · qStatus=∅ · trained=In contention to start next game
 - 126 × pStatus=NIS · qStatus=∅ · trained=∅
-- 91 × pStatus=I · qStatus=∅ · trained=Unlikely to start next game
+- 90 × pStatus=I · qStatus=∅ · trained=Unlikely to start next game
 - 53 × pStatus=∅ · qStatus=∅ · trained=∅
 - 13 × pStatus=∅ · qStatus=∅ · trained=Unlikely to start next game
 - 8 × pStatus=D · qStatus=∅ · trained=In contention to start next game
 - 4 × pStatus=S · qStatus=∅ · trained=∅
-- 2 × pStatus=D · qStatus=∅ · trained=Unlikely to start next game
+- 1 × pStatus=D · qStatus=∅ · trained=Unlikely to start next game
 
 </details>
