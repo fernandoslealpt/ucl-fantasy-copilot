@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T14:08:36.263Z",
+  "updatedAt": "2026-12-03T07:40:26.699Z",
   "injuries": [
     {
       "playerId": "250165363",
@@ -434,7 +434,7 @@
       "teamName": "Real Betis",
       "since": "2026-12-02T13:15:02.000Z",
       "severity": "weeks",
-      "status": "suspected",
+      "status": "confirmed",
       "expectedBack": "2027-01-06T13:15:02.000Z",
       "assumed": false,
       "outUntilGameday": 6,
@@ -449,9 +449,19 @@
             "weeks": 5,
             "explicit": true
           }
+        },
+        {
+          "title": "Giovani Lo Celso injury keeps Real Betis midfielder out",
+          "source": "KarloBag.eu",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQMGFSVjVHYjZnd0Rua256LWtVcy1xdnNydGEtaVhDaDJ0NDhHdVhmODU1RjZzQi1kQ3VJenFuZmJqRmRidnVpbGZHTTVlQVNqczRIajdTOC1nWmJtcXhlQ3M0TTkwSFZGRUFHa0ZzUjkyblduSDFqTjc3WERDZVNFcktqVGVobUJYa0hlSjliSVluN1ZHZ2RkaXZNN0pPQ1d5bjB6dFE1LU9VbTluc2xnclJLRlB1WlJo?oc=5",
+          "publishedAt": "2026-12-02T22:12:58.000Z",
+          "duration": {
+            "kind": "unknown",
+            "weeks": null
+          }
         }
       ],
-      "basis": "Possível lesão de semanas (1 fonte): ausência indicada de 5 semanas — \"Lo Celso out four to five weeks with a knee ligament injury\"."
+      "basis": "Lesão de semanas (2 fontes): ausência indicada de 5 semanas — \"Giovani Lo Celso injury keeps Real Betis midfielder out\"."
     },
     {
       "playerId": "250016833",
@@ -653,23 +663,13 @@
       "name": "V. Osimhen",
       "teamId": "50067",
       "teamName": "Galatasaray",
-      "since": "2026-12-01T09:27:12.000Z",
+      "since": "2026-12-01T14:08:39.000Z",
       "severity": "weeks",
       "status": "confirmed",
-      "expectedBack": "2027-01-26T09:27:12.000Z",
+      "expectedBack": "2027-01-26T14:08:39.000Z",
       "assumed": true,
       "outUntilGameday": 7,
       "evidence": [
-        {
-          "title": "Victor Osimhen: Galatasaray provide official injury update",
-          "source": "Afrik-Foot",
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBEbE9xUkpvS1RISzhEdEt3Yk8tRE1xSXdyU1RxRDNYdXhUS0xxX3VsVWRfbHE5R3FweXZxbTdXakFMSjhuYlRwMDdHYm13SlZuUVZWR1JnNUNNLWpQbmJ1bTNNdnVvNlVndEUyUDR1cmVuc0cyLVh5emNsZVc?oc=5",
-          "publishedAt": "2026-12-01T14:08:39.000Z",
-          "duration": {
-            "kind": "unknown",
-            "weeks": null
-          }
-        },
         {
           "title": "Victor Osimhen injury update: Galatasaray set Rizespor return test",
           "source": "Afrik-Foot",
@@ -719,9 +719,19 @@
             "kind": "unknown",
             "weeks": null
           }
+        },
+        {
+          "title": "Galatasaray Provides Update On Osimhen’s Recovery After Surgery",
+          "source": "New National Star",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPWGdOQ2lsaUFwWEdacWFablRWODlkLXZ5ckgyY3hXcGhsYko2OHQ2aklOSTd1bFYwZ3c1WUhGWlJka0xXR1NLcXRSTVVSMi1pMFN0TkFyZ3dCOXU1SzJ0SzNEeGw0ZDdWeER3bHpySlQzOWlQdFhjX0hkMFczTnF5bmIzU1diRlNYMHZiMkJBVndEakViLUE?oc=5",
+          "publishedAt": "2026-12-02T23:57:33.000Z",
+          "duration": {
+            "kind": "weeks",
+            "weeks": 8
+          }
         }
       ],
-      "basis": "Lesão de semanas (8 fontes): ausência estimada de 8 semanas — \"Galatasaray Gives Fresh Update On Osimhen’s Knee Injury\"."
+      "basis": "Lesão de semanas (6 fontes): ausência estimada de 8 semanas — \"Galatasaray Provides Update On Osimhen’s Recovery After Surgery\"."
     }
   ]
 }
