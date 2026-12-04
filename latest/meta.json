@@ -1,70 +1,70 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T06:51:42.619Z",
+  "generatedAt": "2026-12-04T17:05:02.044Z",
   "currentGameday": 6,
   "gamedayState": "upcoming",
   "deadline": "2026-12-08T17:45:00.000Z",
   "sources": {
     "uefaMatches": {
       "status": "ok",
-      "lastAttempt": "2026-12-04T06:51:42.619Z",
-      "lastSuccess": "2026-12-04T06:51:42.619Z",
+      "lastAttempt": "2026-12-04T17:05:02.044Z",
+      "lastSuccess": "2026-12-04T17:05:02.044Z",
       "requests": 3,
       "records": 144
     },
     "uefaFantasy": {
       "status": "ok",
-      "lastAttempt": "2026-12-04T06:51:42.619Z",
-      "lastSuccess": "2026-12-04T06:51:42.619Z",
+      "lastAttempt": "2026-12-04T17:05:02.044Z",
+      "lastSuccess": "2026-12-04T17:05:02.044Z",
       "requests": 1,
       "records": 1176
     },
     "uefaPlayerHistory": {
       "status": "ok",
-      "lastAttempt": "2026-12-04T06:51:42.619Z",
-      "lastSuccess": "2026-12-04T06:51:42.619Z",
+      "lastAttempt": "2026-12-04T17:05:02.044Z",
+      "lastSuccess": "2026-12-04T17:05:02.044Z",
       "requests": 0,
       "records": 0
     },
     "uefaPrevSeason": {
       "status": "ok",
-      "lastAttempt": "2026-12-04T06:51:42.619Z",
-      "lastSuccess": "2026-12-04T06:51:42.619Z",
+      "lastAttempt": "2026-12-04T17:05:02.044Z",
+      "lastSuccess": "2026-12-04T17:05:02.044Z",
       "requests": 0,
       "records": 1176
     },
     "uefaCoefficients": {
       "status": "ok",
-      "lastAttempt": "2026-12-04T06:51:42.619Z",
-      "lastSuccess": "2026-12-04T06:51:42.619Z",
+      "lastAttempt": "2026-12-04T17:05:02.044Z",
+      "lastSuccess": "2026-12-04T17:05:02.044Z",
       "requests": 1,
       "records": 415
     },
     "clubElo": {
       "status": "failed",
-      "lastAttempt": "2026-12-04T06:51:42.619Z",
+      "lastAttempt": "2026-12-04T17:05:02.044Z",
       "lastSuccess": null,
       "requests": 2,
       "error": "fetch failed (Connect Timeout Error (attempted address: api.clubelo.com:443, timeout: 10000ms))"
     },
     "googleNews": {
       "status": "ok",
-      "lastAttempt": "2026-12-04T06:51:42.619Z",
-      "lastSuccess": "2026-12-04T06:51:42.619Z",
-      "requests": 41,
-      "records": 274
+      "lastAttempt": "2026-12-04T17:05:02.044Z",
+      "lastSuccess": "2026-12-04T17:05:02.044Z",
+      "requests": 36,
+      "records": 275
     },
     "uefaReads": {
       "status": "ok",
-      "lastAttempt": "2026-12-04T06:51:42.619Z",
-      "lastSuccess": "2026-12-04T06:51:42.619Z",
+      "lastAttempt": "2026-12-04T17:05:02.044Z",
+      "lastSuccess": "2026-12-04T17:05:02.044Z",
       "requests": 1,
-      "records": 6
+      "records": 8
     },
     "rotowire": {
       "status": "ok",
-      "lastAttempt": "2026-12-04T06:51:42.619Z",
-      "lastSuccess": "2026-12-04T06:51:42.619Z",
+      "lastAttempt": "2026-12-04T17:05:02.044Z",
+      "lastSuccess": "2026-12-04T17:05:02.044Z",
       "requests": 1,
       "records": 36
     }
@@ -165,5 +165,5 @@
   "warnings": [
     "Pontos por jornada: 460/2348 diferem do valor oficial do feed"
   ],
-  "durationMs": 44950
+  "durationMs": 37446
 }

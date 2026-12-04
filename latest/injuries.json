@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T06:51:42.619Z",
+  "updatedAt": "2026-12-04T17:05:02.044Z",
   "injuries": [
     {
       "playerId": "250165363",
@@ -103,42 +103,6 @@
       "basis": "Lesão longa (5 fontes): ausência estimada de 6 meses — \"Official | PSG’s Désiré Doué undergoes successful ACL operation\"."
     },
     {
-      "playerId": "250203207",
-      "name": "G. Leoni",
-      "teamId": "7889",
-      "teamName": "Liverpool",
-      "since": "2026-12-03T14:08:00.000Z",
-      "severity": "long",
-      "status": "confirmed",
-      "expectedBack": "2028-01-27T14:08:00.000Z",
-      "assumed": false,
-      "outUntilGameday": 8,
-      "evidence": [
-        {
-          "title": "Giovanni Leoni Returns for Liverpool U21 After 14-Month ACL Absence",
-          "source": "懂球帝",
-          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBNdDhIQzdiZjNuQWYyd0NmTXFMd0UteThkQ0RnMFdxNXlBTW5fQ2N6MGJGQkwwU3VEZTZLS3EzSnZUZVhydXV3WmFaamtfUkU?oc=5",
-          "publishedAt": "2026-12-03T14:08:00.000Z",
-          "duration": {
-            "kind": "long",
-            "weeks": 60,
-            "explicit": true
-          }
-        },
-        {
-          "title": "Giovanni Leoni returns for Liverpool U21 after cruciate injury, plays 45 minutes",
-          "source": "懂球帝",
-          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9HVThCRmw5T3hRbW5faldRWVJQOFB4NTdRRmdCWHlfQ0M1MGREajFPSmd3RG9kRHpPLV95cXRFemJnMVVDUC01MWRhQ2xlaGs?oc=5",
-          "publishedAt": "2026-12-03T21:18:00.000Z",
-          "duration": {
-            "kind": "long",
-            "weeks": 26
-          }
-        }
-      ],
-      "basis": "Lesão longa (1 fonte): ausência indicada de 14 meses — \"Giovanni Leoni returns for Liverpool U21 after cruciate injury, plays 45 minutes\"."
-    },
-    {
       "playerId": "250101808",
       "name": "K. Kvaratskhelia",
       "teamId": "52747",
@@ -238,6 +202,42 @@
         }
       ],
       "basis": "Lesão longa (6 fontes): ausência indicada de 13 semanas — \"Bayern's Konrad Laimer needs surgery after ankle tendon dislocation\"."
+    },
+    {
+      "playerId": "250176450",
+      "name": "L. Yamal",
+      "teamId": "50080",
+      "teamName": "Barcelona",
+      "since": "2026-12-04T13:55:00.000Z",
+      "severity": "long",
+      "status": "confirmed",
+      "expectedBack": "2027-03-05T13:55:00.000Z",
+      "assumed": false,
+      "outUntilGameday": 8,
+      "evidence": [
+        {
+          "title": "Lamine Yamal injury absence 'not easy' for Barcelona - Hansi Flick",
+          "source": "ESPN",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOWUxQUWIxSlQ5MU9vd1Fkbm5NbXdJaHZXSzBPRXJMVlpYRzR2MXNUTjBrQUZXZXdPRGtvZ3FBb2g0NHoxU1ZUV1RueVhLa2dUWTJwQlNEang3UDJqTWpSclY1V3VJM2F2cnl5aEdMM0p5TmlUNms5bnd4OEVLWkJMeEd1UmxEb1pnYmZURE1OUEdvcnU3N0ZjOUw1WmJFdw?oc=5",
+          "publishedAt": "2026-12-04T13:55:00.000Z",
+          "duration": {
+            "kind": "unknown",
+            "weeks": null
+          }
+        },
+        {
+          "title": "‘We can’t risk losing him for two or three months’ - Hansi Flick discusses Lamine Yamal’s injury at Barcelona",
+          "source": "Barca Blaugranes",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNY1docE9UU0xNY29IdDZveXhUWTNrUVlVMnBSd214ZldwdXd5WVFtRVdNWlkyZjdKQ3lsa290cGcwUzZ2SHR1QnpucUluc2N5LS1PaVJBUlEtbEhXelBPY3hvdkNkWDQ2RFZjSEZWUUppUnoxZFZJdmhHcFV1bDk3dXFCY280WGRlc0R1ZHZHYjJaY05yd3FjWHFsX25SS3NENl9JR09oWFVFRTBtRDkw?oc=5",
+          "publishedAt": "2026-12-04T14:00:00.000Z",
+          "duration": {
+            "kind": "long",
+            "weeks": 13,
+            "explicit": true
+          }
+        }
+      ],
+      "basis": "Lesão longa (2 fontes): ausência indicada de 13 semanas — \"‘We can’t risk losing him for two or three months’ - Hansi Flick discusses Lamine Yamal’s injury at Barcelona\"."
     },
     {
       "playerId": "250209018",
@@ -547,26 +547,6 @@
       "outUntilGameday": 6,
       "evidence": [
         {
-          "title": "Max Eberl gives estimate for Harry Kane’s injury layoff",
-          "source": "Bavarian Football Works",
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOQUlTY2Y3Q3JGdFEwd2loMVZaRWFxVGhacHR4V1hWZ3QzMTVNTjVHcVdjSUFGYzctTm5xSFFZVXJiNGRERFJjZE9KMWtSRGhQNU9DczhpZHQzcFlfNE94dzA1WTBLTnBsU2pOZk9jcjhTc0VvNlFVanZsMC13ajBLaUcxUi13V0dCQ2V4ZUg1Vi1hSlZxMjlhOWx1LU5YUURFQmtad0d2bUpYZFJIUndadE5sWEJnTjhrelVnTE5YRQ?oc=5",
-          "publishedAt": "2026-11-24T21:30:00.000Z",
-          "duration": {
-            "kind": "unknown",
-            "weeks": null
-          }
-        },
-        {
-          "title": "Bild: Kane returns to Bayern training ground for rehab after ankle surgery",
-          "source": "AllFootball",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQYUFqbno0X3BuUmR0Qm9VZFdKMW1WV19CLUVtMWhIUFFIOGczVFJ4Vk5EUXRCYldLUzBEWVpzRlotMzZkd3gxR3FFYmJyUUFnal8tRnhGcEJNQkdZX283cVZxeVZWNVpTTXEtYmEzNDNBYkVRWU5qc3k4NlNnUXhza0xVSDNYWnF3Q3hsbGFKaDhoUQ?oc=5",
-          "publishedAt": "2026-11-25T15:52:50.000Z",
-          "duration": {
-            "kind": "weeks",
-            "weeks": 8
-          }
-        },
-        {
           "title": "Borussia Dortmund president Hans-Joachim Watzke concerned by Harry Kane’s injury",
           "source": "Bavarian Football Works",
           "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNczRpakptN1JMQjU4V05aTGVLckRJWGNWM0FacjdpclRWbjc2ODdTMkI0dmpfbTM3Y2ZBakNpVW1pT1plWUR3bHRZQmo4cmowNFN5bnFEdEloU1JVVmVFMEExNTVyLVBXTmtONGJSYVBlQUE0SEQ0MEZzT0dxY3I4aEUyY09ESm5NaVNhelc3cWUxdnVoSUU4Nk5GajRZSWp1bkVrSXM1LWNnRHZVaUlzQXhZR0NGdWpwS0ZkRk8zSEJWYWkwT2FNdl9HcURqa2NzV3ZpM1c2NUFsWEtfUFVRWg?oc=5",
@@ -605,9 +585,29 @@
             "kind": "unknown",
             "weeks": null
           }
+        },
+        {
+          "title": "Lewandowski open to Bayern return to cover Kane injury",
+          "source": "Tu Futbolero",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNbEJsTnhhR0xMcmxBSU0wbFlaSGxZbDlUMHhfNjBwNFd6cmtTd0hacHZReVdVUnZjSU1fdlROWWJwTVN3eVRRSm5rSFFrSllaNms1U2ozSFZvcWRuaXRETHY5TnJsVTRUR2pTblY1Y0ZGUjNIV0IzQVNXRTU4RU5BV1oySWs2dlhKX0FoYTRJWVdBMTFXcHV3cVRDLTNuQQ?oc=5",
+          "publishedAt": "2026-12-04T10:00:27.000Z",
+          "duration": {
+            "kind": "unknown",
+            "weeks": null
+          }
+        },
+        {
+          "title": "Lewandowski open to Bayern return as Kane injury leaves striker gap",
+          "source": "懂球帝",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1xaDNxd3FjaHQxMm9aZ1dJa3Z2aTJ2XzdIcWZNbDI2bXJ2ZElkMGhUeDliY1VvY2h4TEZtMkFnVGdoV2NYaVAxeTg1QlU0OUk?oc=5",
+          "publishedAt": "2026-12-04T11:21:00.000Z",
+          "duration": {
+            "kind": "unknown",
+            "weeks": null
+          }
         }
       ],
-      "basis": "Lesão de semanas (5 fontes): ausência estimada de 8 semanas — \"Bayern eye Amine Gouiri to cover for injured Harry Kane\"."
+      "basis": "Lesão de semanas (6 fontes): ausência estimada de 8 semanas — \"Lewandowski open to Bayern return as Kane injury leaves striker gap\"."
     },
     {
       "playerId": "250106003",
