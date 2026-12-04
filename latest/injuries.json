@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T18:29:29.538Z",
+  "updatedAt": "2026-12-04T06:51:42.619Z",
   "injuries": [
     {
       "playerId": "250165363",
@@ -124,9 +124,44 @@
             "weeks": 60,
             "explicit": true
           }
+        },
+        {
+          "title": "Giovanni Leoni returns for Liverpool U21 after cruciate injury, plays 45 minutes",
+          "source": "懂球帝",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9HVThCRmw5T3hRbW5faldRWVJQOFB4NTdRRmdCWHlfQ0M1MGREajFPSmd3RG9kRHpPLV95cXRFemJnMVVDUC01MWRhQ2xlaGs?oc=5",
+          "publishedAt": "2026-12-03T21:18:00.000Z",
+          "duration": {
+            "kind": "long",
+            "weeks": 26
+          }
         }
       ],
-      "basis": "Lesão longa (1 fonte): ausência indicada de 14 meses — \"Giovanni Leoni Returns for Liverpool U21 After 14-Month ACL Absence\"."
+      "basis": "Lesão longa (1 fonte): ausência indicada de 14 meses — \"Giovanni Leoni returns for Liverpool U21 after cruciate injury, plays 45 minutes\"."
+    },
+    {
+      "playerId": "250101808",
+      "name": "K. Kvaratskhelia",
+      "teamId": "52747",
+      "teamName": "Paris",
+      "since": "2026-12-04T00:42:37.000Z",
+      "severity": "long",
+      "status": "confirmed",
+      "expectedBack": "2027-06-04T00:42:37.000Z",
+      "assumed": true,
+      "outUntilGameday": 8,
+      "evidence": [
+        {
+          "title": "Good News for PSG as Khvicha Kvaratskhelia Recovers From ACL",
+          "source": "roundtable.io",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOandzV3FweTZWX3AyV1VicWNjckZySjVqZ1I0cjMybjJTOWNyODFXU29zUUNyMXVjRFpZUUJDeXI1dVZMMHUxbTdYMlNSQlhET3FvcjRSbnZGcHRpN0Ryby1OSGVwRVdrY3QyODVUQzFfZ0twTEZsczJvTEdZaE9qMTV3eVZOdVVEaU1nOC1aX1o3djJpRnowaUdIdXZQZ21tMXp5ZzVTbnQyRW1EcU1DbWVsanp0VnJzdk5BanZCSVVlU3RT?oc=5",
+          "publishedAt": "2026-12-04T00:42:37.000Z",
+          "duration": {
+            "kind": "long",
+            "weeks": 26
+          }
+        }
+      ],
+      "basis": "Lesão longa (1 fonte): ausência estimada de 6 meses — \"Good News for PSG as Khvicha Kvaratskhelia Recovers From ACL\"."
     },
     {
       "playerId": "250065413",
@@ -699,10 +734,10 @@
       "name": "V. Osimhen",
       "teamId": "50067",
       "teamName": "Galatasaray",
-      "since": "2026-12-01T19:00:00.000Z",
+      "since": "2026-12-02T06:02:42.000Z",
       "severity": "weeks",
       "status": "confirmed",
-      "expectedBack": "2027-01-26T19:00:00.000Z",
+      "expectedBack": "2027-01-27T06:02:42.000Z",
       "assumed": true,
       "outUntilGameday": 7,
       "evidence": [
@@ -767,7 +802,7 @@
           }
         }
       ],
-      "basis": "Lesão de semanas (8 fontes): ausência estimada de 8 semanas — \"Osimhen gives Galatasaray clear answer regarding his injury\"."
+      "basis": "Lesão de semanas (6 fontes): ausência estimada de 8 semanas — \"Osimhen gives Galatasaray clear answer regarding his injury\"."
     }
   ]
 }
