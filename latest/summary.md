@@ -1,18 +1,18 @@
 # UCL Fantasy — atualização de dados
 
-**Gerado:** sábado, 05/12, 01:02 (Lisboa) · **Jornada:** 6 (por jogar) · **Fecho da equipa:** terça, 08/12, 17:45
+**Gerado:** sábado, 05/12, 10:51 (Lisboa) · **Jornada:** 6 (por jogar) · **Fecho da equipa:** terça, 08/12, 17:45
 
 | Fonte | Estado | Pedidos | Registos | Último sucesso | Erro |
 |---|---|---|---|---|---|
-| uefaMatches | ✅ ok | 3 | 144 | sábado, 05/12, 01:02 |  |
-| uefaFantasy | ✅ ok | 1 | 1176 | sábado, 05/12, 01:02 |  |
-| uefaPlayerHistory | ✅ ok | 0 | 0 | sábado, 05/12, 01:02 |  |
-| uefaPrevSeason | ✅ ok | 0 | 1176 | sábado, 05/12, 01:02 |  |
-| uefaCoefficients | ✅ ok | 1 | 415 | sábado, 05/12, 01:02 |  |
+| uefaMatches | ✅ ok | 3 | 144 | sábado, 05/12, 10:51 |  |
+| uefaFantasy | ✅ ok | 1 | 1176 | sábado, 05/12, 10:51 |  |
+| uefaPlayerHistory | ✅ ok | 0 | 0 | sábado, 05/12, 10:51 |  |
+| uefaPrevSeason | ✅ ok | 0 | 1176 | sábado, 05/12, 10:51 |  |
+| uefaCoefficients | ✅ ok | 1 | 415 | sábado, 05/12, 10:51 |  |
 | clubElo | ❌ falhou | 2 | — | — | fetch failed (Connect Timeout Error (attempted address: api.clubelo.com:443, timeout: 10000ms)) |
-| googleNews | ✅ ok | 36 | 275 | sábado, 05/12, 01:02 |  |
-| uefaReads | ✅ ok | 1 | 8 | sábado, 05/12, 01:02 |  |
-| rotowire | ✅ ok | 1 | 36 | sábado, 05/12, 01:02 |  |
+| googleNews | ✅ ok | 36 | 275 | sábado, 05/12, 10:51 |  |
+| uefaReads | ✅ ok | 1 | 6 | sábado, 05/12, 10:51 |  |
+| rotowire | ✅ ok | 1 | 36 | sábado, 05/12, 10:51 |  |
 
 **Totais:** 1176 jogadores · 36 equipas (36 com coeficiente UEFA, 0 com Elo) · 144 jogos
 **Verificações:** pontos por jornada vs. feed oficial: 1888/2348 iguais · jogos do feed fantasy na API UEFA: 18/18
@@ -42,23 +42,23 @@
 | 1 | Isco | Real Betis | MID | 6.8 | 6.7 | 14.1 | 2.08 | 80% | vs Como | média |
 | 2 | Bruno Fernandes | Man Utd | MID | 9.0 | 6.2 | 16.6 | 1.84 | 85% | vs Leipzig | alta |
 | 3 | S. Mouriño | Villarreal | DEF | 4.3 | 6.0 | 14.0 | 3.26 | 88% | vs Sabah | alta |
-| 4 | Ayoze Pérez | Villarreal | FWD | 6.0 | 5.6 | 12.1 | 2.02 | 77% | vs Sabah | média |
-| 5 | M. Olise | Bayern München | MID | 9.1 | 5.5 | 12.7 | 1.39 | 80% | vs Slavia Praha | média |
-| 6 | Raphinha | Barcelona | MID | 9.6 | 5.4 | 16.6 | 1.73 | 80% | vs Man City | média |
-| 7 | D. Malen | Roma | FWD | 6.9 | 5.4 | 15.1 | 2.19 | 75% | vs Sporting CP | média |
-| 8 | R. Ljubičić | LASK | MID | 5.7 | 5.3 | 13.8 | 2.43 | 82% | vs Fenerbahçe | média |
-| 9 | T. Oluwaseyi | Villarreal | FWD | 5.0 | 5.1 | 10.5 | 2.10 | 71% | vs Sabah | média |
-| 10 | A. Gordon | Barcelona | MID | 8.0 | 5.1 | 16.1 | 2.01 | 82% | vs Man City | média |
-| 11 | E. Demirović | Stuttgart | FWD | 6.3 | 5.1 | 13.1 | 2.08 | 78% | vs Lille | média |
-| 12 | D. Upamecano | Bayern München | DEF | 5.6 | 5.1 | 14.5 | 2.59 | 73% | vs Slavia Praha | alta |
-| 13 | M. Hermoso | Roma | DEF | 4.7 | 5.0 | 15.3 | 3.25 | 83% | vs Sporting CP | média |
-| 14 | Z. Tripić | Viking | MID | 5.8 | 5.0 | 13.8 | 2.38 | 84% | vs Feyenoord | alta |
-| 15 | A. Batrakov | Galatasaray | MID | 4.8 | 5.0 | 12.9 | 2.70 | 80% | @ AEK Athens | média |
-| 16 | N. Tresoldi | Club Brugge | FWD | 7.3 | 5.0 | 15.7 | 2.15 | 86% | @ Napoli | alta |
-| 17 | M. Greenwood | Fenerbahçe | MID | 7.5 | 5.0 | 14.2 | 1.89 | 88% | @ LASK | alta |
-| 18 | A. Brown | Fenerbahçe | DEF | 4.6 | 5.0 | 12.9 | 2.81 | 83% | @ LASK | média |
-| 19 | Luis Díaz | Bayern München | MID | 7.9 | 4.9 | 10.2 | 1.29 | 72% | vs Slavia Praha | média |
-| 20 | N. Paz | Como | MID | 7.2 | 4.9 | 13.8 | 1.92 | 80% | @ Real Betis | média |
+| 4 | L. Karl | Bayern München | MID | 5.9 | 5.7 | 13.8 | 2.34 | 79% | vs Slavia Praha | média |
+| 5 | Ayoze Pérez | Villarreal | FWD | 6.0 | 5.6 | 12.1 | 2.02 | 77% | vs Sabah | média |
+| 6 | M. Olise | Bayern München | MID | 9.1 | 5.5 | 12.7 | 1.39 | 80% | vs Slavia Praha | média |
+| 7 | Raphinha | Barcelona | MID | 9.6 | 5.4 | 16.6 | 1.73 | 80% | vs Man City | média |
+| 8 | D. Malen | Roma | FWD | 6.9 | 5.4 | 15.1 | 2.19 | 75% | vs Sporting CP | média |
+| 9 | R. Ljubičić | LASK | MID | 5.7 | 5.3 | 13.8 | 2.43 | 82% | vs Fenerbahçe | média |
+| 10 | T. Oluwaseyi | Villarreal | FWD | 5.0 | 5.1 | 10.5 | 2.10 | 71% | vs Sabah | média |
+| 11 | A. Gordon | Barcelona | MID | 8.0 | 5.1 | 16.1 | 2.01 | 82% | vs Man City | média |
+| 12 | E. Demirović | Stuttgart | FWD | 6.3 | 5.1 | 13.1 | 2.08 | 78% | vs Lille | média |
+| 13 | D. Upamecano | Bayern München | DEF | 5.6 | 5.1 | 14.5 | 2.59 | 73% | vs Slavia Praha | alta |
+| 14 | M. Hermoso | Roma | DEF | 4.7 | 5.0 | 15.3 | 3.25 | 83% | vs Sporting CP | média |
+| 15 | Z. Tripić | Viking | MID | 5.8 | 5.0 | 13.8 | 2.38 | 84% | vs Feyenoord | alta |
+| 16 | A. Batrakov | Galatasaray | MID | 4.8 | 5.0 | 12.9 | 2.70 | 80% | @ AEK Athens | média |
+| 17 | N. Tresoldi | Club Brugge | FWD | 7.3 | 5.0 | 15.7 | 2.15 | 86% | @ Napoli | alta |
+| 18 | M. Greenwood | Fenerbahçe | MID | 7.5 | 5.0 | 14.2 | 1.89 | 88% | @ LASK | alta |
+| 19 | A. Brown | Fenerbahçe | DEF | 4.6 | 5.0 | 12.9 | 2.81 | 83% | @ LASK | média |
+| 20 | Luis Díaz | Bayern München | MID | 7.9 | 4.9 | 10.2 | 1.29 | 72% | vs Slavia Praha | média |
 
 ## Top 15 por pontos
 
