@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T10:51:27.081Z",
+  "updatedAt": "2026-12-05T20:38:12.240Z",
   "injuries": [
     {
       "playerId": "250165363",
@@ -268,6 +268,32 @@
         }
       ],
       "basis": "Lesão longa (5 fontes): ausência indicada de 13 semanas — \"Could injuries derail Yamal's career? Barcelona sensation suffers latest blow\"."
+    },
+    {
+      "playerId": "250201740",
+      "name": "M. Catovic",
+      "teamId": "50107",
+      "teamName": "Stuttgart",
+      "since": "2026-12-05T16:30:18.000Z",
+      "severity": "long",
+      "status": "suspected",
+      "expectedBack": "2027-04-03T16:30:18.000Z",
+      "assumed": false,
+      "outUntilGameday": 8,
+      "evidence": [
+        {
+          "title": "Barcelona make Mirza Catovic decision after midfielder suffers four-month injury - report",
+          "source": "Tribuna.com",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPUE45Y0FVZHVSYUxwWjg3dUk4OGF6VUVaanlablZOOWlFc2RkVGo3aU5oMXd0aFNkMWRGT2t3MmRFT3NyNnZpWmR2cTdoSjhXcVhNVlNoWnBHYTFDYzY0RG1oR0lfaEk1a3phc2NlVFFWcS13YjFXdUlabUtGWkNMdWtxdUlKMTh5RjJFMXdETzFpZVdhcGJWbEJzeE9NQnhfczNMUEUySjVmLWpwMHlIQmxMMDhIZ2J0MDl5ZTlORnh0Wndz0gHKAUFVX3lxTFBRT3FpOUlZd0NvY2xLX2k4VnVDcHNsYTRXVjJhc0Y2Q3Q3amVrOXlwdkdJR1JQQ0FmOUVtSFRwQmNKZEU3QzJ4d0NYT3ZaWkJTV3IyV2RRblpOaHVoZ3VySWVZYzhxdDhrNFRwdHJIMF9icTVkY21DWF96dDBuLTBES0lvSlp2Ym8tMkZsTGhtY1M3NmlLR0tXekktZ2EtV1gxVzVIWS1qQWNVelI0NFU4cjF4RmR6c0JCY2NxNVhlZVcwVmc1VlNKWGc?oc=5",
+          "publishedAt": "2026-12-05T16:30:18.000Z",
+          "duration": {
+            "kind": "long",
+            "weeks": 17,
+            "explicit": true
+          }
+        }
+      ],
+      "basis": "Possível lesão longa (1 fonte): ausência indicada de 17 semanas — \"Barcelona make Mirza Catovic decision after midfielder suffers four-month injury - report\"."
     },
     {
       "playerId": "250209018",
@@ -707,36 +733,6 @@
       "outUntilGameday": 7,
       "evidence": [
         {
-          "title": "Galatasaray Say Osimhen Still Short Of Full Fitness After Knee Surgery",
-          "source": "LEADERSHIP Newspapers",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPWnpVTlU0Y0VSc2g2N3g4TVlXZm5reUwtdThpX2JDRnEtNHlRdDZiLV9RaDIwaWtmRWdSOWRCRW1NZkw4eVdHUXFfejVlRUZjUVNZbGZ4WnNTMEkwYmFUQWlEWmRxWWMzVzVSbXU4akE4STJVRUtmcDVsM0M0SnVEbkZ4eVNUaU1uTGNLWkZScmNfVGVOaGhSbw?oc=5",
-          "publishedAt": "2026-12-02T06:02:42.000Z",
-          "duration": {
-            "kind": "weeks",
-            "weeks": 8
-          }
-        },
-        {
-          "title": "Victor Osimhen: How Galatasaray are timing his knee surgery return",
-          "source": "Soccernet.ng",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNNkhpU3F0Nk1hSnFTUmh6U005Qk1adUZ1VUZKY1ROc1NRRnIxSnJrTGloWllaOWVodUtMTnNmcmtUdTczZ0xuUnl5T0xmZ2xUSU9zVTJ3MmxUVG1QSUJ5QW5zZ0VqMkJjcmxHQ1h2djZPZ1Q2eXp1VDVCci1ZSzRxVjIyYllzTFpNZGRQczd3?oc=5",
-          "publishedAt": "2026-12-02T08:15:00.000Z",
-          "duration": {
-            "kind": "weeks",
-            "weeks": 8
-          }
-        },
-        {
-          "title": "Galatasaray Gives Fresh Update On Osimhen’s Knee Injury",
-          "source": "New Telegraph",
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPWGFGNlJrc0RSUGxYTnQwdnRQVlMwWkNreEMycFdaRkFWUnlKN3REV1k3aG1IRkh3RXN6NmNCdW1QejZjREZsUVZVSWJYTlNSbFAtY000enJSc1p3Xzk2TUdtSUxvOVpWWXRqeVpfTm8wM0lBRmQycTJLc3RUdF8xdWhrd3UwUW5xbmc?oc=5",
-          "publishedAt": "2026-12-02T10:47:55.000Z",
-          "duration": {
-            "kind": "unknown",
-            "weeks": null
-          }
-        },
-        {
           "title": "Galatasaray Provides Update On Osimhen’s Recovery After Surgery",
           "source": "New National Star",
           "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPWGdOQ2lsaUFwWEdacWFablRWODlkLXZ5ckgyY3hXcGhsYko2OHQ2aklOSTd1bFYwZ3c1WUhGWlJka0xXR1NLcXRSTVVSMi1pMFN0TkFyZ3dCOXU1SzJ0SzNEeGw0ZDdWeER3bHpySlQzOWlQdFhjX0hkMFczTnF5bmIzU1diRlNYMHZiMkJBVndEakViLUE?oc=5",
@@ -765,9 +761,39 @@
             "kind": "unknown",
             "weeks": null
           }
+        },
+        {
+          "title": "Galatasaray boss reveals when Osimhen will play again amidst lingering injury",
+          "source": "Pulse Nigeria",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQZ2k5bERLZTRtVGY0dExWRTdlM2EwMHR0RVZaRC1wN200T2VyQ3dnalN5a01ac3pBZ2NOeWItVGgydlF4ZHp3Ty1YRUo4QVdWSXBEdW9waVZIelpVdEQtdF9IUHVzV3FxZ3JFVFRQbFVYOTNlRVY0d2ROTTU4RjdiNXY1OEVZaW1zbDhKejRadTVBXzJXQ3AxZE9YYzVkOFU?oc=5",
+          "publishedAt": "2026-12-05T12:01:19.000Z",
+          "duration": {
+            "kind": "unknown",
+            "weeks": null
+          }
+        },
+        {
+          "title": "Galatasaray Coach States Condition for Victor Osimhen to Return to Action From Injury",
+          "source": "Legit.ng",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOa3FpUHo4VjBOWW83dWJSVGJlWWhqTThsQ255b0ZtQkg1NzJNTTBmbUgwQVJwNnpTbV9IY3gwUERmOU1vRF9wSTN2UGhWTUIzemlPV3IzSkFDd1BvQXRmeXR0VlhaYlRpYU5KTHlDeUZaTUJjalJ4QktWV3NFVk1WenB6bkZmcnBzazlMbHh2X01yR3NhLUY3ay10WDBnZlp5MmVuWWJNVF80VWd4dnBzWnB4QTRicUE?oc=5",
+          "publishedAt": "2026-12-05T18:49:21.000Z",
+          "duration": {
+            "kind": "unknown",
+            "weeks": null
+          }
+        },
+        {
+          "title": "Galatasaray: Rushing him back risks career-threatening knee injury - Osimhen’s camp issues stern warning",
+          "source": "Daily Post Nigeria",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOdzRvMjYwSVQtbU5sQ0huU0V6dnY2MHcyMEFtVDFKSEJ5elljQkZIem5RaGczMkNWdThhNFRNY09wN3V3VVZzUjRVOVpUMWR4cGhSeURzUmM0MW03ZXRpcmZ2WUNTVWcwNE96YWpaMUxRMW5GQmt0dFF1cWJ0Ql9JZ1JtaFpLcTQtVWxIOEtHMWRxaHRkVzNLVXFGVmljX08zc1dpNVhLY0lQdmF1LTVCblZsV2tkbFhJWGplSXJaNjVmYU9NZm9xN0lrSlRqdw?oc=5",
+          "publishedAt": "2026-12-05T19:24:52.000Z",
+          "duration": {
+            "kind": "unknown",
+            "weeks": null
+          }
         }
       ],
-      "basis": "Lesão de semanas (6 fontes): ausência estimada de 8 semanas — \"Osimhen gives Galatasaray clear answer regarding his injury\"."
+      "basis": "Lesão de semanas (8 fontes): ausência estimada de 8 semanas — \"Galatasaray: Rushing him back risks career-threatening knee injury - Osimhen’s camp issues stern warning\"."
     }
   ]
 }
