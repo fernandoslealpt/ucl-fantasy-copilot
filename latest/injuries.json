@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T17:05:02.044Z",
+  "updatedAt": "2026-12-05T01:02:15.755Z",
   "injuries": [
     {
       "playerId": "250165363",
@@ -235,9 +235,19 @@
             "weeks": 13,
             "explicit": true
           }
+        },
+        {
+          "title": "When will Lamine Yamal return for Barcelona? Hansi Flick details latest injury news for Ballon d'Or finalist",
+          "source": "NBC Sports",
+          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQQ05aVDFlZlJYRWhCZ0taaDE0dDhqSGdyd2I4S1VTejdTSTdDMkxNU0ltQ29oNGIzVUFqUGFWSnFKal82NktfbDVTTUdsNmlISnhyV1p5UFlwazBZamMzUXNOaHlSVllqU3VsVlVzS2gwNVhDa3BzTWw2QlI0bGJqVHlraG9KcnJkNklsRXVnMXVGajVZdDhZSXQzZ0FIVWJ5TmJxQzNkSmtCSUJoMDV5XzYtV004MHR0NHl6cWFrSDRqalVMQ1F2LW5UVFJtS2NpRU55Q1U0UmVNSE1T?oc=5",
+          "publishedAt": "2026-12-04T20:31:20.000Z",
+          "duration": {
+            "kind": "unknown",
+            "weeks": null
+          }
         }
       ],
-      "basis": "Lesão longa (2 fontes): ausência indicada de 13 semanas — \"‘We can’t risk losing him for two or three months’ - Hansi Flick discusses Lamine Yamal’s injury at Barcelona\"."
+      "basis": "Lesão longa (3 fontes): ausência indicada de 13 semanas — \"When will Lamine Yamal return for Barcelona? Hansi Flick details latest injury news for Ballon d'Or finalist\"."
     },
     {
       "playerId": "250209018",
@@ -533,81 +543,6 @@
         }
       ],
       "basis": "Lesão de semanas (2 fontes): ausência indicada de 5 semanas — \"Giovani Lo Celso injury keeps Real Betis midfielder out\"."
-    },
-    {
-      "playerId": "250016833",
-      "name": "H. Kane",
-      "teamId": "50037",
-      "teamName": "Bayern München",
-      "since": "2026-11-24T21:30:00.000Z",
-      "severity": "weeks",
-      "status": "confirmed",
-      "expectedBack": "2027-01-19T21:30:00.000Z",
-      "assumed": true,
-      "outUntilGameday": 6,
-      "evidence": [
-        {
-          "title": "Borussia Dortmund president Hans-Joachim Watzke concerned by Harry Kane’s injury",
-          "source": "Bavarian Football Works",
-          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNczRpakptN1JMQjU4V05aTGVLckRJWGNWM0FacjdpclRWbjc2ODdTMkI0dmpfbTM3Y2ZBakNpVW1pT1plWUR3bHRZQmo4cmowNFN5bnFEdEloU1JVVmVFMEExNTVyLVBXTmtONGJSYVBlQUE0SEQ0MEZzT0dxY3I4aEUyY09ESm5NaVNhelc3cWUxdnVoSUU4Nk5GajRZSWp1bkVrSXM1LWNnRHZVaUlzQXhZR0NGdWpwS0ZkRk8zSEJWYWkwT2FNdl9HcURqa2NzV3ZpM1c2NUFsWEtfUFVRWg?oc=5",
-          "publishedAt": "2026-11-25T19:00:00.000Z",
-          "duration": {
-            "kind": "unknown",
-            "weeks": null
-          }
-        },
-        {
-          "title": "Bayern Munich chief Christoph Freund shuts down January transfer spree despite brutal Harry Kane injury crisis",
-          "source": "Yahoo Sports",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOaGgxYkFBblBoOFh1bWsyYnN4NWxFSHllanp1dXB0WXlEWkJVakFuTHhrcXlXdkVIUHY4VnEwOHRwS0FvZS1JbTRvZWxlZjdoQWd5bjg5M0lBa1YxSzh3M3VESjk0bFJSdXNCckE2Vm1najFTdnh6Sk9GZDkxek5TY1V6NXZRdTRYdVhBNjNKM0dyNVBkUzVn?oc=5",
-          "publishedAt": "2026-11-26T15:53:09.000Z",
-          "duration": {
-            "kind": "unknown",
-            "weeks": null
-          }
-        },
-        {
-          "title": "Former Bayern Munich striker 'open to transfer return' to replace Harry Kane after England star's injury",
-          "source": "The Irish Sun",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPSXlwcUVZTElQYTI0YUdIVnpXcW5NTXZQVVVhSXVuWVJMVDZDSnBwbjc2VkU3VWJVSV9ua3B5d0cwRFROSVByY0xXWHVxME1HNzAwblZ4aHliUHhUS25RNnVJeGZCTGQ2alNHc2pnN1BoT05qRmR1b3FPWE14Q2V2MFUzQ1NFNThFRUlZa3pn?oc=5",
-          "publishedAt": "2026-11-29T13:56:30.000Z",
-          "duration": {
-            "kind": "unknown",
-            "weeks": null
-          }
-        },
-        {
-          "title": "Bayern eye Amine Gouiri to cover for injured Harry Kane",
-          "source": "Tu Futbolero",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNVzctbGhjOGIyd1pmMW5aTUNNeGNXWVQzUkVNQS1PTVBDMUhhNFY3Z2E2Sm1wbV93UFpCRmpWOVNQa25vS2hnM3Vta0Q1NXdYTlJ0Wk1NRFF4VXY2alJ5UFZLcmhiNUVtX0tHSjVpUTM2ZTZ1T2x3LUNaMW9icVlWeTVVcjZwTUNvcC1BenNsQmItaFF3dUNMNHRjN1pzaFk?oc=5",
-          "publishedAt": "2026-11-30T23:52:51.000Z",
-          "duration": {
-            "kind": "unknown",
-            "weeks": null
-          }
-        },
-        {
-          "title": "Lewandowski open to Bayern return to cover Kane injury",
-          "source": "Tu Futbolero",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNbEJsTnhhR0xMcmxBSU0wbFlaSGxZbDlUMHhfNjBwNFd6cmtTd0hacHZReVdVUnZjSU1fdlROWWJwTVN3eVRRSm5rSFFrSllaNms1U2ozSFZvcWRuaXRETHY5TnJsVTRUR2pTblY1Y0ZGUjNIV0IzQVNXRTU4RU5BV1oySWs2dlhKX0FoYTRJWVdBMTFXcHV3cVRDLTNuQQ?oc=5",
-          "publishedAt": "2026-12-04T10:00:27.000Z",
-          "duration": {
-            "kind": "unknown",
-            "weeks": null
-          }
-        },
-        {
-          "title": "Lewandowski open to Bayern return as Kane injury leaves striker gap",
-          "source": "懂球帝",
-          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1xaDNxd3FjaHQxMm9aZ1dJa3Z2aTJ2XzdIcWZNbDI2bXJ2ZElkMGhUeDliY1VvY2h4TEZtMkFnVGdoV2NYaVAxeTg1QlU0OUk?oc=5",
-          "publishedAt": "2026-12-04T11:21:00.000Z",
-          "duration": {
-            "kind": "unknown",
-            "weeks": null
-          }
-        }
-      ],
-      "basis": "Lesão de semanas (6 fontes): ausência estimada de 8 semanas — \"Lewandowski open to Bayern return as Kane injury leaves striker gap\"."
     },
     {
       "playerId": "250106003",
