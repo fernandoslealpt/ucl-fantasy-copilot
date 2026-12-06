@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T20:38:12.240Z",
+  "updatedAt": "2026-12-06T03:18:24.247Z",
   "injuries": [
     {
       "playerId": "250165363",
@@ -265,9 +265,19 @@
             "kind": "unknown",
             "weeks": null
           }
+        },
+        {
+          "title": "Yamal out until new year with hamstring injury: Barcelona",
+          "source": "The Daily Star",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxONlNwV1JWUGxQVWRKSUQzX0lFQXpBdEdSNHg1LS1UZFFNMkxXVnVzdGJxM1Ezc2JqT0U3XzMyaGFaSldxTm1HNTlVTEtKV1ljZFhneXBUZDFCY19OazdTd2tCcmRjb1ZtM0hNZmZwbFBHaWUzaFB2YlRiREJ4dllNXzlTTm1QVVJsSzZTM1hobHlhMTg3bnlGdVlwb2xRMmIyQ2U3ZGZRc0ZLY1k5YXc?oc=5",
+          "publishedAt": "2026-12-05T23:07:22.000Z",
+          "duration": {
+            "kind": "unknown",
+            "weeks": null
+          }
         }
       ],
-      "basis": "Lesão longa (5 fontes): ausência indicada de 13 semanas — \"Could injuries derail Yamal's career? Barcelona sensation suffers latest blow\"."
+      "basis": "Lesão longa (6 fontes): ausência indicada de 13 semanas — \"Yamal out until new year with hamstring injury: Barcelona\"."
     },
     {
       "playerId": "250201740",
@@ -725,23 +735,13 @@
       "name": "V. Osimhen",
       "teamId": "50067",
       "teamName": "Galatasaray",
-      "since": "2026-12-02T06:02:42.000Z",
+      "since": "2026-12-02T23:57:33.000Z",
       "severity": "weeks",
       "status": "confirmed",
-      "expectedBack": "2027-01-27T06:02:42.000Z",
+      "expectedBack": "2027-01-27T23:57:33.000Z",
       "assumed": true,
-      "outUntilGameday": 7,
+      "outUntilGameday": 8,
       "evidence": [
-        {
-          "title": "Galatasaray Provides Update On Osimhen’s Recovery After Surgery",
-          "source": "New National Star",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPWGdOQ2lsaUFwWEdacWFablRWODlkLXZ5ckgyY3hXcGhsYko2OHQ2aklOSTd1bFYwZ3c1WUhGWlJka0xXR1NLcXRSTVVSMi1pMFN0TkFyZ3dCOXU1SzJ0SzNEeGw0ZDdWeER3bHpySlQzOWlQdFhjX0hkMFczTnF5bmIzU1diRlNYMHZiMkJBVndEakViLUE?oc=5",
-          "publishedAt": "2026-12-02T23:57:33.000Z",
-          "duration": {
-            "kind": "weeks",
-            "weeks": 8
-          }
-        },
         {
           "title": "Victor Osimhen: What Galatasaray Star Told Club Official Ahead of Injury Return",
           "source": "Legit News",
@@ -791,9 +791,19 @@
             "kind": "unknown",
             "weeks": null
           }
+        },
+        {
+          "title": "Gala coach sets conditions for Osimhen injury return",
+          "source": "Punch Newspapers",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBaQ19WYjhpcXVudVpsajdOalZGV1dzQXlhTFVZWVZhZ1c2X05sbWpjeEVGcElXVTBlWjNvNzJMQngxX0F0ZW5NOHdaeUpfRjR4eG8zOEItRTFGbHZaWFZ5OG00bFlCQXZxd25YcnhvWlBnX0ZXbTR4VlZVcDh0QQ?oc=5",
+          "publishedAt": "2026-12-05T23:34:47.000Z",
+          "duration": {
+            "kind": "unknown",
+            "weeks": null
+          }
         }
       ],
-      "basis": "Lesão de semanas (8 fontes): ausência estimada de 8 semanas — \"Galatasaray: Rushing him back risks career-threatening knee injury - Osimhen’s camp issues stern warning\"."
+      "basis": "Lesão de semanas (6 fontes): ausência estimada de 8 semanas — \"Gala coach sets conditions for Osimhen injury return\"."
     }
   ]
 }
