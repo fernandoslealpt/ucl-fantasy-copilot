@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T13:37:41.388Z",
+  "updatedAt": "2026-12-06T21:55:39.574Z",
   "injuries": [
     {
       "playerId": "250165363",
@@ -735,23 +735,13 @@
       "name": "V. Osimhen",
       "teamId": "50067",
       "teamName": "Galatasaray",
-      "since": "2026-12-03T15:58:29.000Z",
+      "since": "2026-12-05T12:01:19.000Z",
       "severity": "weeks",
       "status": "confirmed",
-      "expectedBack": "2027-01-28T15:58:29.000Z",
+      "expectedBack": "2027-01-30T12:01:19.000Z",
       "assumed": true,
       "outUntilGameday": 8,
       "evidence": [
-        {
-          "title": "Galatasaray boss reveals when Osimhen will play again amidst lingering injury",
-          "source": "Pulse Nigeria",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQZ2k5bERLZTRtVGY0dExWRTdlM2EwMHR0RVZaRC1wN200T2VyQ3dnalN5a01ac3pBZ2NOeWItVGgydlF4ZHp3Ty1YRUo4QVdWSXBEdW9waVZIelpVdEQtdF9IUHVzV3FxZ3JFVFRQbFVYOTNlRVY0d2ROTTU4RjdiNXY1OEVZaW1zbDhKejRadTVBXzJXQ3AxZE9YYzVkOFU?oc=5",
-          "publishedAt": "2026-12-05T12:01:19.000Z",
-          "duration": {
-            "kind": "unknown",
-            "weeks": null
-          }
-        },
         {
           "title": "Galatasaray Coach States Condition for Victor Osimhen to Return to Action From Injury",
           "source": "Legit.ng",
@@ -801,9 +791,19 @@
             "kind": "unknown",
             "weeks": null
           }
+        },
+        {
+          "title": "Victor Osimhen out for Süper Lig first half, travels to France for injury treatment",
+          "source": "懂球帝",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5jdDBWOEI4RVVwNS01UXp0STNadE5qTEJOYVA4dXI1a3h4dkxibVd6NjdKVzVBeU9HdFJrT2pPYnl3NXROc1Z1TXF5S0d1aWs?oc=5",
+          "publishedAt": "2026-12-06T19:02:00.000Z",
+          "duration": {
+            "kind": "unknown",
+            "weeks": null
+          }
         }
       ],
-      "basis": "Lesão de semanas (7 fontes): ausência estimada de 8 semanas — \"Victor Osimhen injury: How many more games will he miss?\"."
+      "basis": "Lesão de semanas (7 fontes): ausência estimada de 8 semanas — \"Victor Osimhen out for Süper Lig first half, travels to France for injury treatment\"."
     },
     {
       "playerId": "250143693",
@@ -857,9 +857,19 @@
             "kind": "unknown",
             "weeks": null
           }
+        },
+        {
+          "title": "How Many Games Will Pedri Miss After Suffering Another Injury?",
+          "source": "beIN SPORTS",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNclhFZXRrRjZHQUM0cnVtOVBlRkVUbU9ZUGhRWmJHQWNCVGsxOHBoazZQS01Zc3FkRzl1MW82V2g2TnVIWjB4MVNrTkNyOE9tTXNIVTh4QnVRYUMzMExEd20zZlFNVFU2Vmxtell6WHJVSWlKLXhEc1ZMay1KcW5TLUZLdkJtVlhLa1ZxdTViempyLVdiSUg2Zk8xT3h3eHpZZjhBOUQyZHVaX2RrWGFXeXU1UVlKSlR1U0lzX085SmdPM05GUkU3WA?oc=5",
+          "publishedAt": "2026-12-06T20:35:40.000Z",
+          "duration": {
+            "kind": "unknown",
+            "weeks": null
+          }
         }
       ],
-      "basis": "Lesão curta (3 fontes): ausência indicada de 2 semanas — \"Pedri to miss Barcelona’s match against Manchester City due to injury — Interia Sport\"."
+      "basis": "Lesão curta (4 fontes): ausência indicada de 2 semanas — \"How Many Games Will Pedri Miss After Suffering Another Injury?\"."
     }
   ]
 }
