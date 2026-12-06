@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T03:18:24.247Z",
+  "updatedAt": "2026-12-06T13:37:41.388Z",
   "injuries": [
     {
       "playerId": "250165363",
@@ -735,33 +735,13 @@
       "name": "V. Osimhen",
       "teamId": "50067",
       "teamName": "Galatasaray",
-      "since": "2026-12-02T23:57:33.000Z",
+      "since": "2026-12-03T15:58:29.000Z",
       "severity": "weeks",
       "status": "confirmed",
-      "expectedBack": "2027-01-27T23:57:33.000Z",
+      "expectedBack": "2027-01-28T15:58:29.000Z",
       "assumed": true,
       "outUntilGameday": 8,
       "evidence": [
-        {
-          "title": "Victor Osimhen: What Galatasaray Star Told Club Official Ahead of Injury Return",
-          "source": "Legit News",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOZnpMVkpiMGtaVElrdndHU3pGWVlNYWRRamJNUDRDamFEVkZldC12eWt3LTFiZmtNc0dyM3ZVMzh4LTIyUkJ1djB6ekl1ejlUbEtsTzJwdmlULW5sbmhOcEFJaFBvU1htSWNuS01jQjgxcmJiSjhZQXJLdUpieU1pbm5kV1c3M2JUMkJOU3RHaVdKa0p3aWN2UEN1VVlYY2ZKRFFVRTJ2WGZtbFdIMmJ3anFKRzdwUQ?oc=5",
-          "publishedAt": "2026-12-03T15:58:29.000Z",
-          "duration": {
-            "kind": "unknown",
-            "weeks": null
-          }
-        },
-        {
-          "title": "Osimhen gives Galatasaray clear answer regarding his injury",
-          "source": "Daily Post Nigeria",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQdWh0aVJmSk12QnBJeC1QaGpOeDdLOGtDRHptQlRYVHFGNTNsS0J2WDhMaDIxVC1jbkpRUGZCZDFTdWxBTlpqdWtyUGNwa0tvM1BGMGk2V2hOeWRoeEh0VGlnZU9ZMVpNdjBwRlJmVnZxcnhaU0R6T2p1RVpCdkN4MUpsTlFmSWZoTC10emJ6WWRxZ3dCdkQ4?oc=5",
-          "publishedAt": "2026-12-03T17:13:46.000Z",
-          "duration": {
-            "kind": "unknown",
-            "weeks": null
-          }
-        },
         {
           "title": "Galatasaray boss reveals when Osimhen will play again amidst lingering injury",
           "source": "Pulse Nigeria",
@@ -801,9 +781,85 @@
             "kind": "unknown",
             "weeks": null
           }
+        },
+        {
+          "title": "'The man had surgery' - Galatasaray insider insists Osimhen's absence is not about unpaid wages",
+          "source": "AllNigeriaSoccer",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOeDNmOFVpM0phMGRwc3BRTUZVdGU4UlQxNUM5aTNnSlNiWW05TmpDT05qakhmZm9fUGhaQ2habTRxTXJRNVI4OFowaEsyaVNjZHBtX1oyR2ZZbDdTVFBLNUhhLTNMb0RFZ1I5WXNMQWx6YkYzUURSR0tYZFR0QTZjY3EwY2puZm5OdHNQOHNIY2ZZSGtzbzFGQ3p3XzRmdE5uOVpJTFk5am42MmRGSjBtMTZNQUdxbWVJcVkwZ1JDVE8?oc=5",
+          "publishedAt": "2026-12-06T11:53:07.000Z",
+          "duration": {
+            "kind": "weeks",
+            "weeks": 8
+          }
+        },
+        {
+          "title": "Victor Osimhen injury: How many more games will he miss?",
+          "source": "Afrik-Foot",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1YaElDRWVyUFRlVGVXVUVqV1YtSndTVl9iV0ZtaEJ5RG9IWmdBc2I4WEQyUkE4dXFiaDUweGdOMmQwaXh0T2FDRjNXcGV0cW5DR1QwZ3o2bGQyNXZTRzVBWmVmU0F6Mi1KQ2wtOEt3Z1lXdnB3eFJicmZBLXJIR1k?oc=5",
+          "publishedAt": "2026-12-06T12:14:11.000Z",
+          "duration": {
+            "kind": "unknown",
+            "weeks": null
+          }
         }
       ],
-      "basis": "Lesão de semanas (6 fontes): ausência estimada de 8 semanas — \"Gala coach sets conditions for Osimhen injury return\"."
+      "basis": "Lesão de semanas (7 fontes): ausência estimada de 8 semanas — \"Victor Osimhen injury: How many more games will he miss?\"."
+    },
+    {
+      "playerId": "250143693",
+      "name": "Pedri",
+      "teamId": "50080",
+      "teamName": "Barcelona",
+      "since": "2026-12-06T12:42:16.000Z",
+      "severity": "days",
+      "status": "confirmed",
+      "expectedBack": "2026-12-21T05:30:16.000Z",
+      "assumed": false,
+      "outUntilGameday": 6,
+      "evidence": [
+        {
+          "title": "Injured Pedri set to miss Barcelona’s Champions League tie with Man City",
+          "source": "Yahoo Sports",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOZW1Gem1ScUVpbHRkY2NrZjBWUXF0MTdiUmJ2eGdOcDc5VHZja2w5alVKLTZOX1duc29qcml4ZFZWdnNPVU1HT0stWnNWNkhiZHB6dFhJd0Vtemg2XzQ3UjJVU3BoWlBWNEdDbTIwUXVyY3ZKQ1BhSFlTY1RGQWdoN1VtX2MxVDlBaGgyLVhvbWRqQQ?oc=5",
+          "publishedAt": "2026-12-06T12:42:16.000Z",
+          "duration": {
+            "kind": "unknown",
+            "weeks": null
+          }
+        },
+        {
+          "title": "Just in: Barcelona midfielder Pedri out for 10-15 days; will miss Manchester City, Malaga clashes",
+          "source": "Yahoo Sports",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOUS1rVURHQmNuN255Y2hDbVJqWE15QkVzaHNXVHB2NUFuMEdOWWdqM1d4YVZyX3hOak4wejVpMmVRMnNKeERTQ2lMR19PV0xrVjdXZWc2TVYyNS1jN19ZQXdXTkVYZXdYUHZpNGFfUzdRaHdZSHFyTTVEcUgyalY4OThkMElHQXlvTjVzbVozTW5ENHFL?oc=5",
+          "publishedAt": "2026-12-06T12:47:00.000Z",
+          "duration": {
+            "kind": "days",
+            "weeks": 2.1,
+            "explicit": true
+          }
+        },
+        {
+          "title": "Barcelona confirm Pedri injury ahead of Man City clash",
+          "source": "Barca Blaugranes",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQY3V4bGthRHVZSmc5M3lLd3Zmb0thTmxhejlqYV9vVDJxTkhUY1lMNUpvR2hRSjFrbFlxTWFicENzYUF1VlY1ZWdwM1A4RkpQTndMMW9tbU5xSjV1dXRoRXZPdjdYakx5cFd5MjlJRDMweGt2SXh6UGJMRWw0RzdlX3JOWUZwZGdNZ21NRnhpV1hHN2F5MHlycm5FQUtwWWNnOGtaNVhDU0R0Q21vRDZuS3A2dw?oc=5",
+          "publishedAt": "2026-12-06T13:18:01.000Z",
+          "duration": {
+            "kind": "unknown",
+            "weeks": null
+          }
+        },
+        {
+          "title": "Pedri to miss Barcelona’s match against Manchester City due to injury — Interia Sport",
+          "source": "UA.NEWS",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNU3RRSi14QVoySFlDenAwX0M0Tnk5SmhJWHV3aUZ0dUNqb3NDNWJ0MjBmajVKMm5mVEhwRG5iQ09pbnY5aEZ6VFdZTFNfdWRZQVlwYWlzbFRkbGduUjJQb1ZqbVkxZmM1NDJhajdwSEVRdGpsLWdfaEllMGp2OWpuME1jeVNIOTRWcUJZREhjVVBQa3JwcXBfNFBXcC0ycGEtQkl4Zw?oc=5",
+          "publishedAt": "2026-12-06T13:19:29.000Z",
+          "duration": {
+            "kind": "unknown",
+            "weeks": null
+          }
+        }
+      ],
+      "basis": "Lesão curta (3 fontes): ausência indicada de 2 semanas — \"Pedri to miss Barcelona’s match against Manchester City due to injury — Interia Sport\"."
     }
   ]
 }
