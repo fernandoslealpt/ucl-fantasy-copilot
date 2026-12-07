@@ -1,18 +1,18 @@
 # UCL Fantasy — atualização de dados
 
-**Gerado:** domingo, 06/12, 21:55 (Lisboa) · **Jornada:** 6 (por jogar) · **Fecho da equipa:** terça, 08/12, 17:45
+**Gerado:** segunda, 07/12, 03:34 (Lisboa) · **Jornada:** 6 (por jogar) · **Fecho da equipa:** terça, 08/12, 17:45
 
 | Fonte | Estado | Pedidos | Registos | Último sucesso | Erro |
 |---|---|---|---|---|---|
-| uefaMatches | ✅ ok | 3 | 144 | domingo, 06/12, 21:55 |  |
-| uefaFantasy | ✅ ok | 1 | 1176 | domingo, 06/12, 21:55 |  |
-| uefaPlayerHistory | ✅ ok | 0 | 0 | domingo, 06/12, 21:55 |  |
-| uefaPrevSeason | ✅ ok | 0 | 1176 | domingo, 06/12, 21:55 |  |
-| uefaCoefficients | ✅ ok | 1 | 415 | domingo, 06/12, 21:55 |  |
+| uefaMatches | ✅ ok | 3 | 144 | segunda, 07/12, 03:34 |  |
+| uefaFantasy | ✅ ok | 1 | 1176 | segunda, 07/12, 03:34 |  |
+| uefaPlayerHistory | ✅ ok | 0 | 0 | segunda, 07/12, 03:34 |  |
+| uefaPrevSeason | ✅ ok | 0 | 1176 | segunda, 07/12, 03:34 |  |
+| uefaCoefficients | ✅ ok | 1 | 415 | segunda, 07/12, 03:34 |  |
 | clubElo | ❌ falhou | 2 | — | — | fetch failed (Connect Timeout Error (attempted address: api.clubelo.com:443, timeout: 10000ms)) |
-| googleNews | ✅ ok | 36 | 275 | domingo, 06/12, 21:55 |  |
-| uefaReads | ✅ ok | 1 | 4 | domingo, 06/12, 21:55 |  |
-| rotowire | ✅ ok | 1 | 36 | domingo, 06/12, 21:55 |  |
+| googleNews | ✅ ok | 36 | 274 | segunda, 07/12, 03:34 |  |
+| uefaReads | ✅ ok | 1 | 4 | segunda, 07/12, 03:34 |  |
+| rotowire | ✅ ok | 1 | 36 | segunda, 07/12, 03:34 |  |
 
 **Totais:** 1176 jogadores · 36 equipas (36 com coeficiente UEFA, 0 com Elo) · 144 jogos
 **Verificações:** pontos por jornada vs. feed oficial: 1888/2348 iguais · jogos do feed fantasy na API UEFA: 18/18
@@ -68,7 +68,7 @@
 | 2 | N. Paz | Como | MID | 7.2 | 45 | 2 (J5) | 408 | 29 | disponível | J6 @ Real Betis · quarta, 09/12, 17:45 |
 | 3 | Carlos Augusto | Inter | DEF | 4.4 | 42 | 8 (J5) | 353 | 9 | disponível | J6 @ B. Dortmund · quarta, 09/12, 20:00 |
 | 4 | L. Yamal | Barcelona | MID | 10.2 | 41 | 8 (J4) | 360 | 35 | fora | J6 vs Man City · terça, 08/12, 20:00 |
-| 5 | Bruno Fernandes | Man Utd | MID | 9.0 | 41 | 16 (J5) | 414 | 11 | disponível | J6 vs Leipzig · terça, 08/12, 20:00 |
+| 5 | Bruno Fernandes | Man Utd | MID | 9.0 | 41 | 16 (J5) | 414 | 12 | disponível | J6 vs Leipzig · terça, 08/12, 20:00 |
 | 6 | Fabián Ruiz | Paris | MID | 7.0 | 40 | 3 (J5) | 444 | 6 | disponível | J6 @ Aston Villa · terça, 08/12, 20:00 |
 | 7 | H. Kane | Bayern München | FWD | 11.2 | 39 | 5 (J4) | 360 | 31 | fora | J6 vs Slavia Praha · terça, 08/12, 20:00 |
 | 8 | T. Douvikas | Como | FWD | 6.8 | 39 | 2 (J5) | 336 | 9 | disponível | J6 @ Real Betis · quarta, 09/12, 17:45 |

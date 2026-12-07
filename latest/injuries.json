@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T21:55:39.574Z",
+  "updatedAt": "2026-12-07T03:34:16.994Z",
   "injuries": [
     {
       "playerId": "250165363",
@@ -216,16 +216,6 @@
       "outUntilGameday": 8,
       "evidence": [
         {
-          "title": "Lamine Yamal injury absence 'not easy' for Barcelona - Hansi Flick",
-          "source": "ESPN",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOWUxQUWIxSlQ5MU9vd1Fkbm5NbXdJaHZXSzBPRXJMVlpYRzR2MXNUTjBrQUZXZXdPRGtvZ3FBb2g0NHoxU1ZUV1RueVhLa2dUWTJwQlNEang3UDJqTWpSclY1V3VJM2F2cnl5aEdMM0p5TmlUNms5bnd4OEVLWkJMeEd1UmxEb1pnYmZURE1OUEdvcnU3N0ZjOUw1WmJFdw?oc=5",
-          "publishedAt": "2026-12-04T13:55:00.000Z",
-          "duration": {
-            "kind": "unknown",
-            "weeks": null
-          }
-        },
-        {
           "title": "‘We can’t risk losing him for two or three months’ - Hansi Flick discusses Lamine Yamal’s injury at Barcelona",
           "source": "Barca Blaugranes",
           "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNY1docE9UU0xNY29IdDZveXhUWTNrUVlVMnBSd214ZldwdXd5WVFtRVdNWlkyZjdKQ3lsa290cGcwUzZ2SHR1QnpucUluc2N5LS1PaVJBUlEtbEhXelBPY3hvdkNkWDQ2RFZjSEZWUUppUnoxZFZJdmhHcFV1bDk3dXFCY280WGRlc0R1ZHZHYjJaY05yd3FjWHFsX25SS3NENl9JR09oWFVFRTBtRDkw?oc=5",
@@ -275,9 +265,19 @@
             "kind": "unknown",
             "weeks": null
           }
+        },
+        {
+          "title": "Lamine Yamal turns Barcelona injury frustration into a hilarious moment with sarcastic Camp Nou joke",
+          "source": "MARCA",
+          "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQVG1LaXhDcU0wcTJ5V29kTTZFNGdwaUFDRFR3QjNhVkdWcVVNVGZPY1EyWjRNQURhbldyaUw0cGxHdEtSVHYzdWhYTGZ6dkdOSzZYTjhNUjcyQkg0TGhISWp3ZEI1Y2FyeXNUWjE0bFdOZDVtcU0ta0VIZlo2ekRfa1lKdjBuV3hYeVFwc1VxQ3hicW9mS21ieGowSXVTVEVYQWVJLXg4OGhmYVNrbkNQNm1xdnJYMnRYN3RObVZieUt0UlJJTzdFS1RGS3F3SzdLVjZzX1hVRnF5d3IyUHB2LU9IaGFrNkVm0gHoAUFVX3lxTE1jNUhnaWVFdmhNcTNrREp2REVBWXppNm5VR0hSdkktX3ZoSThPYWp2VXRWZHNPamVKQzFKdi0zY20wTkFVMF91NDh1TDlrRzZJd0p4V2VEV2luUURabThvemo2NmNrUFdOeUtMMTFEUzFaTGRUcTVHalhaTkxHeUsxWU9NUnJFc1hsN0RwYUhHRHM4RUcwNGhDREc0bmJJdTZNUVp3bXJDeVdSVng4VldRV3U1U0x4Z3QwZnBZaDQydUQ5WjFYYzB0SUJuRi1GeVVZUUVOVlZGZ2d0eE5ra29fZXNGV1d3VVA?oc=5",
+          "publishedAt": "2026-12-06T23:37:33.000Z",
+          "duration": {
+            "kind": "unknown",
+            "weeks": null
+          }
         }
       ],
-      "basis": "Lesão longa (6 fontes): ausência indicada de 13 semanas — \"Yamal out until new year with hamstring injury: Barcelona\"."
+      "basis": "Lesão longa (7 fontes): ausência indicada de 13 semanas — \"Lamine Yamal turns Barcelona injury frustration into a hilarious moment with sarcastic Camp Nou joke\"."
     },
     {
       "playerId": "250201740",
@@ -735,33 +735,13 @@
       "name": "V. Osimhen",
       "teamId": "50067",
       "teamName": "Galatasaray",
-      "since": "2026-12-05T12:01:19.000Z",
+      "since": "2026-12-05T18:49:21.000Z",
       "severity": "weeks",
       "status": "confirmed",
-      "expectedBack": "2027-01-30T12:01:19.000Z",
+      "expectedBack": "2027-01-30T18:49:21.000Z",
       "assumed": true,
       "outUntilGameday": 8,
       "evidence": [
-        {
-          "title": "Galatasaray Coach States Condition for Victor Osimhen to Return to Action From Injury",
-          "source": "Legit.ng",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOa3FpUHo4VjBOWW83dWJSVGJlWWhqTThsQ255b0ZtQkg1NzJNTTBmbUgwQVJwNnpTbV9IY3gwUERmOU1vRF9wSTN2UGhWTUIzemlPV3IzSkFDd1BvQXRmeXR0VlhaYlRpYU5KTHlDeUZaTUJjalJ4QktWV3NFVk1WenB6bkZmcnBzazlMbHh2X01yR3NhLUY3ay10WDBnZlp5MmVuWWJNVF80VWd4dnBzWnB4QTRicUE?oc=5",
-          "publishedAt": "2026-12-05T18:49:21.000Z",
-          "duration": {
-            "kind": "unknown",
-            "weeks": null
-          }
-        },
-        {
-          "title": "Galatasaray: Rushing him back risks career-threatening knee injury - Osimhen’s camp issues stern warning",
-          "source": "Daily Post Nigeria",
-          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOdzRvMjYwSVQtbU5sQ0huU0V6dnY2MHcyMEFtVDFKSEJ5elljQkZIem5RaGczMkNWdThhNFRNY09wN3V3VVZzUjRVOVpUMWR4cGhSeURzUmM0MW03ZXRpcmZ2WUNTVWcwNE96YWpaMUxRMW5GQmt0dFF1cWJ0Ql9JZ1JtaFpLcTQtVWxIOEtHMWRxaHRkVzNLVXFGVmljX08zc1dpNVhLY0lQdmF1LTVCblZsV2tkbFhJWGplSXJaNjVmYU9NZm9xN0lrSlRqdw?oc=5",
-          "publishedAt": "2026-12-05T19:24:52.000Z",
-          "duration": {
-            "kind": "unknown",
-            "weeks": null
-          }
-        },
         {
           "title": "Gala coach sets conditions for Osimhen injury return",
           "source": "Punch Newspapers",
@@ -793,6 +773,26 @@
           }
         },
         {
+          "title": "Victor Osimhen to miss Galatasaray's next three games with knee injury",
+          "source": "懂球帝",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBjbDBaclVBQ2I0VEVWRU5Ea0lMamFKc21QNEZsMXA0SVk3TmtzVjNoclFMLXRFNHhuUGduaU1RajBiTXlLY0NiN0VaWFFNdW05TXc?oc=5",
+          "publishedAt": "2026-12-06T18:12:00.000Z",
+          "duration": {
+            "kind": "unknown",
+            "weeks": null
+          }
+        },
+        {
+          "title": "Victor Osimhen out for rest of Süper Lig first half, heads to France for treatment",
+          "source": "懂球帝",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFA3T1BlR1RtQzQtd1BicGtvamVBU01hcWo3cG5IWml4MUxxR25IMGxIT1FrS3M0OVg3RmZrR1lPNk9LdlBJSGh6SlYyZmIyN28?oc=5",
+          "publishedAt": "2026-12-06T18:47:00.000Z",
+          "duration": {
+            "kind": "unknown",
+            "weeks": null
+          }
+        },
+        {
           "title": "Victor Osimhen out for Süper Lig first half, travels to France for injury treatment",
           "source": "懂球帝",
           "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5jdDBWOEI4RVVwNS01UXp0STNadE5qTEJOYVA4dXI1a3h4dkxibVd6NjdKVzVBeU9HdFJrT2pPYnl3NXROc1Z1TXF5S0d1aWs?oc=5",
@@ -803,7 +803,7 @@
           }
         }
       ],
-      "basis": "Lesão de semanas (7 fontes): ausência estimada de 8 semanas — \"Victor Osimhen out for Süper Lig first half, travels to France for injury treatment\"."
+      "basis": "Lesão de semanas (6 fontes): ausência estimada de 8 semanas — \"Victor Osimhen out for Süper Lig first half, travels to France for injury treatment\"."
     },
     {
       "playerId": "250143693",
@@ -867,9 +867,19 @@
             "kind": "unknown",
             "weeks": null
           }
+        },
+        {
+          "title": "Pedri Out of Barcelona's Champions League Clash With Manchester City Due to Groin Injury",
+          "source": "懂球帝",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1tSmp0aWZ3NXZGdXY4bm95N1MwQ09sSlpQR3cxZXVVUGZJanBtS1lCLVhaNmRTRTJHdHM3ZlVTWmUtR2NQLUgtMDVoc3pNVGs?oc=5",
+          "publishedAt": "2026-12-06T21:47:00.000Z",
+          "duration": {
+            "kind": "unknown",
+            "weeks": null
+          }
         }
       ],
-      "basis": "Lesão curta (4 fontes): ausência indicada de 2 semanas — \"How Many Games Will Pedri Miss After Suffering Another Injury?\"."
+      "basis": "Lesão curta (5 fontes): ausência indicada de 2 semanas — \"Pedri Out of Barcelona's Champions League Clash With Manchester City Due to Groin Injury\"."
     }
   ]
 }
