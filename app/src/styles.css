@@ -436,29 +436,54 @@ select {
   margin: 0 0 12px;
 }
 
-/* Estado: cartões de árbitro */
+/* Estado: ícones próprios (cartão = castigo, kit = lesão, setas = rotação) */
 .status {
   display: inline-flex;
   align-items: center;
   gap: 6px;
 }
-.status-card {
-  width: 9px;
-  height: 13px;
-  border-radius: 2px;
-  background: var(--green);
+.status-icon {
+  width: 15px;
+  height: 15px;
   flex: none;
+  display: block;
 }
-.status-doubtful .status-card,
-.status-unknown .status-card {
-  background: var(--yellow);
+.status-available {
+  color: var(--green);
 }
-.status-out .status-card {
-  background: var(--red);
+.status-injuredDoubt,
+.status-rotation {
+  color: var(--yellow);
 }
-.status-inactive .status-card {
-  background: transparent;
-  border: 2px solid var(--ink-2);
+.status-injuredOut,
+.status-suspended {
+  color: var(--red);
+}
+.status-notInSquad,
+.status-unknown {
+  color: #8a958e;
+}
+.filter-count {
+  font-size: 0.8rem;
+  margin-left: auto;
+}
+.token-status,
+.ftoken-status {
+  position: absolute;
+  display: flex;
+  padding: 1px;
+  border-radius: 50%;
+  background: #fff;
+  box-shadow: 0 1px 2px rgb(0 0 0 / 0.35);
+  z-index: 1;
+}
+.token-status {
+  top: -6px;
+  right: -5px;
+}
+.ftoken-status {
+  top: 5px;
+  right: 5px;
 }
 
 /* Dificuldade 1–5 */
@@ -724,27 +749,6 @@ select {
   font-weight: 600;
   border-radius: 3px;
   padding: 0 4px;
-}
-.token-doubtful::after,
-.token-unknown::after,
-.token-out::after,
-.token-inactive::after {
-  content: '';
-  position: absolute;
-  top: -4px;
-  right: -3px;
-  width: 11px;
-  height: 15px;
-  border-radius: 2px;
-  background: var(--yellow);
-  transform: rotate(12deg);
-  box-shadow: 0 1px 2px rgb(0 0 0 / 0.35);
-}
-.token-out::after {
-  background: var(--red);
-}
-.token-inactive::after {
-  background: #9aa59e;
 }
 .bench {
   display: flex;

@@ -65,7 +65,7 @@ export function PlayerSheet({ row, data, onClose, extra }: { row: Row; data: Dat
         </header>
 
         <p className="sheet-status">
-          <StatusMark a={row.availability} label />
+          <StatusMark p={row} label />
           {row.status.note ? <span className="muted"> {noteOf(row.status.note)}</span> : null}
         </p>
 
