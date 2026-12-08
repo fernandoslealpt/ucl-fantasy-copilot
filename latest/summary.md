@@ -1,18 +1,18 @@
 # UCL Fantasy — atualização de dados
 
-**Gerado:** terça, 08/12, 05:07 (Lisboa) · **Jornada:** 6 (por jogar) · **Fecho da equipa:** terça, 08/12, 17:45
+**Gerado:** terça, 08/12, 11:08 (Lisboa) · **Jornada:** 6 (por jogar) · **Fecho da equipa:** terça, 08/12, 17:45
 
 | Fonte | Estado | Pedidos | Registos | Último sucesso | Erro |
 |---|---|---|---|---|---|
-| uefaMatches | ✅ ok | 3 | 144 | terça, 08/12, 05:07 |  |
-| uefaFantasy | ✅ ok | 1 | 1176 | terça, 08/12, 05:07 |  |
-| uefaPlayerHistory | ✅ ok | 0 | 0 | terça, 08/12, 05:07 |  |
-| uefaPrevSeason | ✅ ok | 0 | 1176 | terça, 08/12, 05:07 |  |
-| uefaCoefficients | ✅ ok | 1 | 415 | terça, 08/12, 05:07 |  |
+| uefaMatches | ✅ ok | 3 | 144 | terça, 08/12, 11:08 |  |
+| uefaFantasy | ✅ ok | 1 | 1176 | terça, 08/12, 11:08 |  |
+| uefaPlayerHistory | ✅ ok | 0 | 0 | terça, 08/12, 11:08 |  |
+| uefaPrevSeason | ✅ ok | 0 | 1176 | terça, 08/12, 11:08 |  |
+| uefaCoefficients | ✅ ok | 1 | 415 | terça, 08/12, 11:08 |  |
 | clubElo | ❌ falhou | 2 | — | — | fetch failed (Connect Timeout Error (attempted address: api.clubelo.com:443, timeout: 10000ms)) |
-| googleNews | ✅ ok | 36 | 274 | terça, 08/12, 05:07 |  |
-| uefaReads | ✅ ok | 1 | 9 | terça, 08/12, 05:07 |  |
-| rotowire | ✅ ok | 1 | 36 | terça, 08/12, 05:07 |  |
+| googleNews | ✅ ok | 36 | 274 | terça, 08/12, 11:08 |  |
+| uefaReads | ✅ ok | 1 | 11 | terça, 08/12, 11:08 |  |
+| rotowire | ✅ ok | 1 | 36 | terça, 08/12, 11:08 |  |
 
 **Totais:** 1176 jogadores · 36 equipas (36 com coeficiente UEFA, 0 com Elo) · 144 jogos
 **Verificações:** pontos por jornada vs. feed oficial: 1888/2348 iguais · jogos do feed fantasy na API UEFA: 18/18
@@ -64,17 +64,17 @@
 
 | # | Jogador | Equipa | Pos | €M | Pts | Últ. J | Min | % sel. | Estado | Próximo jogo |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 1 | K. Mbappé | Real Madrid | FWD | 11.1 | 48 | 16 (J5) | 447 | 66 | disponível | J6 @ Arsenal · quarta, 09/12, 20:00 |
+| 1 | K. Mbappé | Real Madrid | FWD | 11.1 | 48 | 16 (J5) | 447 | 66 | dúvida | J6 @ Arsenal · quarta, 09/12, 20:00 |
 | 2 | N. Paz | Como | MID | 7.2 | 45 | 2 (J5) | 408 | 29 | disponível | J6 @ Real Betis · quarta, 09/12, 17:45 |
-| 3 | Carlos Augusto | Inter | DEF | 4.4 | 42 | 8 (J5) | 353 | 9 | disponível | J6 @ B. Dortmund · quarta, 09/12, 20:00 |
-| 4 | L. Yamal | Barcelona | MID | 10.2 | 41 | 8 (J4) | 360 | 33 | fora | J6 vs Man City · terça, 08/12, 20:00 |
-| 5 | Bruno Fernandes | Man Utd | MID | 9.0 | 41 | 16 (J5) | 414 | 12 | disponível | J6 vs Leipzig · terça, 08/12, 20:00 |
-| 6 | Fabián Ruiz | Paris | MID | 7.0 | 40 | 3 (J5) | 444 | 5 | dúvida | J6 @ Aston Villa · terça, 08/12, 20:00 |
+| 3 | Carlos Augusto | Inter | DEF | 4.4 | 42 | 8 (J5) | 353 | 9 | fora | J6 @ B. Dortmund · quarta, 09/12, 20:00 |
+| 4 | L. Yamal | Barcelona | MID | 10.2 | 41 | 8 (J4) | 360 | 32 | fora | J6 vs Man City · terça, 08/12, 20:00 |
+| 5 | Bruno Fernandes | Man Utd | MID | 9.0 | 41 | 16 (J5) | 414 | 13 | disponível | J6 vs Leipzig · terça, 08/12, 20:00 |
+| 6 | Fabián Ruiz | Paris | MID | 7.0 | 40 | 3 (J5) | 444 | 5 | fora | J6 @ Aston Villa · terça, 08/12, 20:00 |
 | 7 | H. Kane | Bayern München | FWD | 11.2 | 39 | 5 (J4) | 360 | 30 | fora | J6 vs Slavia Praha · terça, 08/12, 20:00 |
 | 8 | T. Douvikas | Como | FWD | 6.8 | 39 | 2 (J5) | 336 | 9 | disponível | J6 @ Real Betis · quarta, 09/12, 17:45 |
 | 9 | L. Suárez | Sporting CP | FWD | 7.4 | 37 | 8 (J5) | 425 | 12 | disponível | J6 @ Roma · terça, 08/12, 20:00 |
 | 10 | N. Tresoldi | Club Brugge | FWD | 7.3 | 37 | 3 (J5) | 426 | 4 | disponível | J6 @ Napoli · terça, 08/12, 20:00 |
-| 11 | M. Hermoso | Roma | DEF | 4.7 | 37 | 14 (J5) | 414 | 2 | disponível | J6 vs Sporting CP · terça, 08/12, 20:00 |
+| 11 | M. Hermoso | Roma | DEF | 4.7 | 37 | 14 (J5) | 414 | 3 | disponível | J6 vs Sporting CP · terça, 08/12, 20:00 |
 | 12 | Vitinha | Paris | MID | 7.7 | 36 | 4 (J5) | 434 | 21 | disponível | J6 @ Aston Villa · terça, 08/12, 20:00 |
 | 13 | D. Malen | Roma | FWD | 6.9 | 36 | 5 (J5) | 337 | 14 | disponível | J6 vs Sporting CP · terça, 08/12, 20:00 |
 | 14 | K. Jørgensen | LASK | DEF | 4.7 | 36 | 6 (J5) | 365 | 1 | disponível | J6 vs Fenerbahçe · quarta, 09/12, 20:00 |
@@ -97,11 +97,11 @@
 
 <details><summary>Valores de estado no feed</summary>
 
-- 859 × pStatus=∅ · qStatus=∅ · trained=In contention to start next game
+- 862 × pStatus=∅ · qStatus=∅ · trained=In contention to start next game
 - 126 × pStatus=NIS · qStatus=∅ · trained=∅
-- 86 × pStatus=I · qStatus=∅ · trained=Unlikely to start next game
-- 53 × pStatus=∅ · qStatus=∅ · trained=∅
-- 35 × pStatus=D · qStatus=∅ · trained=In contention to start next game
+- 87 × pStatus=I · qStatus=∅ · trained=Unlikely to start next game
+- 52 × pStatus=∅ · qStatus=∅ · trained=∅
+- 32 × pStatus=D · qStatus=∅ · trained=In contention to start next game
 - 13 × pStatus=∅ · qStatus=∅ · trained=Unlikely to start next game
 - 4 × pStatus=S · qStatus=∅ · trained=∅
 
