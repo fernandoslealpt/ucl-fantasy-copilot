@@ -7,6 +7,7 @@ import { makeCtx, squadValue } from '../advice/engine';
 import { useI18n } from '../i18n';
 import type { Dataset, Position, Row } from '../types';
 import { StatusMark, teamCode } from './ui';
+import { isStrictlyAvailable } from '../status';
 import { Crest } from './Field';
 
 type SortKey = 'gain' | 'price' | 'points' | 'last' | 'avg' | 'xp' | 'xp3' | 'sel' | 'ppm';
@@ -96,15 +97,13 @@ export function Catalog({
     [all, inSquad, bankLeft, gainOf],
   );
   const qf = fold(q.trim());
-  const rows = all
-    .filter(
-      (r) =>
-        (!team || r.teamId === team) &&
-        (!maxPrice || r.price <= maxPrice) &&
-        (!onlyAvail || r.availability === 'available' || r.availability === 'doubtful') &&
-        (!qf || fold(`${r.fullName} ${r.name} ${r.teamName}`).includes(qf)),
-    )
-    .sort((a, b) => (val(a, sort.k) - val(b, sort.k)) * sort.dir);
+  const pool = all.filter(
+    (r) =>
+      (!team || r.teamId === team) &&
+      (!maxPrice || r.price <= maxPrice) &&
+      (!qf || fold(`${r.fullName} ${r.name} ${r.teamName}`).includes(qf)),
+  );
+  const rows = (onlyAvail ? pool.filter(isStrictlyAvailable) : pool).sort((a, b) => (val(a, sort.k) - val(b, sort.k)) * sort.dir);
   const shown = rows.slice(0, limit);
   const teams = [...data.teams].sort((a, b) => a.name.localeCompare(b.name));
   const cols: { k: SortKey; label: string; tip: string }[] = [
@@ -142,7 +141,7 @@ export function Catalog({
     const f = r.xp?.fixtures.find((x) => x.gameday === gd);
     return (
       <span className="player-cell">
-        <StatusMark a={r.availability} />
+        <StatusMark p={r} />
         <Crest data={data} teamId={r.teamId} size={20} />
         <span>
           <span className="player-name">
@@ -199,6 +198,9 @@ export function Catalog({
             <input type="checkbox" checked={onlyAvail} onChange={(e) => setOnlyAvail(e.target.checked)} />
             {t('onlyAvailable')}
           </label>
+          <span className="muted filter-count" aria-live="polite">
+            {t('showingCount', { n: rows.length, total: pool.length })}
+          </span>
         </div>
       </div>
       <div className="table-wrap">

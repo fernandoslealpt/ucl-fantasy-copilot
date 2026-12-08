@@ -732,7 +732,7 @@ function PlayerCell({ r, pos = false, data }: { r: Row; pos?: boolean; data?: Da
   const { d } = useI18n();
   return (
     <span className="player-cell">
-      <StatusMark a={r.availability} />
+      <StatusMark p={r} />
       {data ? <Crest data={data} teamId={r.teamId} size={20} /> : null}
       <span>
         <span className="player-name">{r.name}</span>

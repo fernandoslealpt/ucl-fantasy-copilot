@@ -230,7 +230,7 @@ function PlanCard({
               <button type="button" className="swap-p out" onClick={() => onOpen(sw.out)}>
                 <span className="swap-tag">{t('swapOut')}</span>
                 <span className="swap-name">
-                  <StatusMark a={sw.out.availability} />
+                  <StatusMark p={sw.out} />
                   <span className="player-name">{sw.out.name}</span>
                 </span>
                 <span className="muted">
@@ -243,7 +243,7 @@ function PlanCard({
               <button type="button" className="swap-p in" onClick={() => onOpen(sw.in)}>
                 <span className="swap-tag">{t('swapIn')}</span>
                 <span className="swap-name">
-                  <StatusMark a={sw.in.availability} />
+                  <StatusMark p={sw.in} />
                   <span className="player-name">{sw.in.name}</span>
                 </span>
                 <span className="muted">

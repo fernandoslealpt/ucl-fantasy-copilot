@@ -2,6 +2,8 @@
 
 export type Position = 'GK' | 'DEF' | 'MID' | 'FWD';
 export type Availability = 'available' | 'doubtful' | 'out' | 'inactive' | 'unknown';
+/** Estado detalhado para os ícones: separa castigo, lesão e rotação. */
+export type StatusKind = 'available' | 'injuredDoubt' | 'rotation' | 'injuredOut' | 'suspended' | 'notInSquad' | 'unknown';
 export type GamedayState = 'upcoming' | 'live' | 'finished';
 export type Confidence = 'alta' | 'média' | 'baixa';
 

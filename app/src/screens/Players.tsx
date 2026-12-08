@@ -5,6 +5,7 @@ import { Difficulty, Opponent, pct, StatusMark, teamCode } from '../components/u
 import { useI18n } from '../i18n';
 import { POSITIONS } from '../team';
 import type { Dataset, Position, Row } from '../types';
+import { isStrictlyAvailable } from '../status';
 
 const PRICES = [5, 6, 7, 8, 10];
 
@@ -19,17 +20,18 @@ export function PlayersScreen({ data, onOpen }: { data: Dataset; onOpen: (r: Row
   const gd = data.targets[0] ?? data.meta.currentGameday ?? '';
 
   const fold = (s: string) => s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
-  const rows = useMemo(() => {
+  // `base` = todos os filtros exceto disponibilidade (para o contador "A mostrar X de Y")
+  const base = useMemo(() => {
     const q = fold(query.trim());
     return data.rows.filter(
       (r) =>
         (pos === 'ALL' || r.position === pos) &&
         (!team || r.teamId === team) &&
         (!maxPrice || r.price <= maxPrice) &&
-        (!onlyAvail || r.availability === 'available' || r.availability === 'doubtful') &&
         (!q || fold(`${r.fullName} ${r.name} ${r.teamName}`).includes(q)),
     );
-  }, [data.rows, pos, team, maxPrice, onlyAvail, query]);
+  }, [data.rows, pos, team, maxPrice, query]);
+  const rows = useMemo(() => (onlyAvail ? base.filter(isStrictlyAvailable) : base), [base, onlyAvail]);
 
   const cols: Column<Row>[] = [
     {
@@ -40,7 +42,7 @@ export function PlayersScreen({ data, onOpen }: { data: Dataset; onOpen: (r: Row
       value: (r) => r.name,
       render: (r) => (
         <span className="player-cell">
-          <StatusMark a={r.availability} />
+          <StatusMark p={r} />
           <Crest data={data} teamId={r.teamId} size={20} />
           <span>
             <span className="player-name">{r.name}</span>
@@ -113,6 +115,9 @@ export function PlayersScreen({ data, onOpen }: { data: Dataset; onOpen: (r: Row
             <input type="checkbox" checked={onlyAvail} onChange={(e) => setOnlyAvail(e.target.checked)} />
             {t('onlyAvailable')}
           </label>
+          <span className="muted filter-count" aria-live="polite">
+            {t('showingCount', { n: rows.length, total: base.length })}
+          </span>
         </div>
       </div>
       <SortTable

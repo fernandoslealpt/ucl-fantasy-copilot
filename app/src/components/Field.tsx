@@ -5,7 +5,8 @@
 import { useState } from 'react';
 import { useI18n } from '../i18n';
 import type { Dataset, Position, Row } from '../types';
-import { surnameOf, teamCode } from './ui';
+import { StatusIcon, surnameOf, teamCode } from './ui';
+import { statusKind } from '../status';
 
 export type LabelMode = 'points' | 'xp' | 'price' | 'next' | 'opp' | 'day';
 export const LABEL_MODES: LabelMode[] = ['day', 'points', 'xp', 'price', 'next', 'opp'];
@@ -105,7 +106,7 @@ function Token({
   onTap: (s: FieldSlot) => void;
   onOverlay: (s: FieldSlot) => void;
 }) {
-  const { t } = useI18n();
+  const { t, d } = useI18n();
   const label = useSlotLabel(data, gd);
   const r = s.row;
   if (!r) {
@@ -128,9 +129,20 @@ function Token({
     );
   }
   const l = label(r, mode, s.badge === 'C');
+  const kind = statusKind(r);
   return (
     <div className={`ftoken token-${r.availability} ${s.state ?? ''}`}>
-      <button type="button" className="ftoken-body" onClick={() => onTap(s)} aria-label={r.name}>
+      <button
+        type="button"
+        className="ftoken-body"
+        onClick={() => onTap(s)}
+        aria-label={kind === 'available' ? r.name : `${r.name}, ${d.statusKind[kind]}`}
+      >
+        {kind !== 'available' ? (
+          <span className={`ftoken-status status-${kind}`} title={d.statusKind[kind]}>
+            <StatusIcon kind={kind} />
+          </span>
+        ) : null}
         <Crest data={data} teamId={r.teamId} />
         <span className="ftoken-name">{surnameOf(r)}</span>
         <span className={`ftoken-label ${l.diff ? `diff-${l.diff}` : ''}`}>

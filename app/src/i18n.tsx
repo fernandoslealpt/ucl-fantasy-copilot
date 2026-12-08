@@ -1,5 +1,5 @@
 import { createContext, useContext, useState, type ReactNode } from 'react';
-import type { Availability, NewsKind, Position, XpComponents } from './types';
+import type { Availability, NewsKind, Position, StatusKind, XpComponents } from './types';
 
 export type Lang = 'pt' | 'en';
 
@@ -141,6 +141,7 @@ const PT = {
   maxPrice: 'Até €{p}M',
   anyPrice: 'Qualquer preço',
   onlyAvailable: 'Só disponíveis',
+  showingCount: 'A mostrar {n} de {total}',
   showMore: 'Mostrar mais',
   colPlayer: 'Jogador',
   colPos: 'Pos',
@@ -544,6 +545,15 @@ const PT = {
     Availability,
     string
   >,
+  statusKind: {
+    available: 'Disponível',
+    injuredDoubt: 'Dúvida: lesão',
+    rotation: 'Dúvida: rotação',
+    injuredOut: 'Fora: lesão',
+    suspended: 'Fora: castigo',
+    notInSquad: 'Não convocado',
+    unknown: 'Por confirmar',
+  } as Record<StatusKind, string>,
   kind: { injury: 'Lesão', doubt: 'Dúvida', return: 'Regresso', other: 'Notícia' } as Record<NewsKind, string>,
   conf: { alta: 'alta', média: 'média', baixa: 'baixa' } as Record<string, string>,
   notes: {
@@ -686,6 +696,7 @@ const EN: Dict = {
   maxPrice: 'Up to €{p}M',
   anyPrice: 'Any price',
   onlyAvailable: 'Available only',
+  showingCount: 'Showing {n} of {total}',
   showMore: 'Show more',
   colPlayer: 'Player',
   colXp: 'xP GD{gd}',
@@ -1073,6 +1084,15 @@ const EN: Dict = {
   },
   pos: { GK: 'GK', DEF: 'DEF', MID: 'MID', FWD: 'FWD' },
   avail: { available: 'Available', doubtful: 'Doubt', out: 'Out', inactive: 'Not in squad', unknown: 'Unconfirmed' },
+  statusKind: {
+    available: 'Available',
+    injuredDoubt: 'Doubt: injury',
+    rotation: 'Doubt: rotation',
+    injuredOut: 'Out: injury',
+    suspended: 'Out: suspended',
+    notInSquad: 'Not in squad',
+    unknown: 'Unconfirmed',
+  },
   kind: { injury: 'Injury', doubt: 'Doubt', return: 'Return', other: 'News' },
   conf: { alta: 'high', média: 'medium', baixa: 'low' },
   notes: {},
