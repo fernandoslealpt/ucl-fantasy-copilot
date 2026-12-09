@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-09T08:19:06.089Z",
+  "updatedAt": "2026-12-09T08:19:09.369Z",
   "players": [
     "250076574",
     "250088061",
@@ -25,8 +25,9 @@
     "wildcard": 0
   },
   "decisions": {
-    "gameday": 7,
-    "transfers": true
+    "gameday": 6,
+    "captain": "250112880",
+    "vice": "250134138"
   },
   "lineup": {
     "gameday": 6,
