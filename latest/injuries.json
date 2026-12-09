@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T11:08:32.515Z",
+  "updatedAt": "2026-12-09T02:08:51.669Z",
   "injuries": [
     {
       "playerId": "250162177",
@@ -73,7 +73,7 @@
       "teamName": "Paris",
       "since": "2026-12-04T00:42:37.000Z",
       "severity": "long",
-      "status": "confirmed",
+      "status": "suspected",
       "expectedBack": "2027-06-04T00:42:37.000Z",
       "assumed": true,
       "outUntilGameday": 8,
@@ -89,7 +89,7 @@
           }
         }
       ],
-      "basis": "Lesão longa (1 fonte): ausência estimada de 6 meses — \"Good News for PSG as Khvicha Kvaratskhelia Recovers From ACL\"."
+      "basis": "Possível lesão longa (1 fonte): ausência estimada de 6 meses — \"Good News for PSG as Khvicha Kvaratskhelia Recovers From ACL\"."
     },
     {
       "playerId": "250065413",
@@ -270,14 +270,90 @@
       "basis": "Possível lesão longa (1 fonte): ausência indicada de 17 semanas — \"Barcelona make Mirza Catovic decision after midfielder suffers four-month injury - report\"."
     },
     {
+      "playerId": "250209018",
+      "name": "N. Saliba",
+      "teamId": "70691",
+      "teamName": "Villarreal",
+      "since": "2026-11-24T11:01:30.000Z",
+      "severity": "long",
+      "status": "confirmed",
+      "expectedBack": "2027-02-23T11:01:30.000Z",
+      "assumed": false,
+      "outUntilGameday": 8,
+      "evidence": [
+        {
+          "title": "Nathan Saliba to undergo ankle surgery: three months out",
+          "source": "Tu Futbolero",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQYW1ZR200VXZoajVNeUxlcU5NeFIyZXFWUmdZdm5PNHd5MzEwRHBpTFA2VzRvWERGN29LZkdnekptYm94SXh2WXlVN1hOd3VQN05jeUNULTh2MW1scl90eVFGOFotdnhuS25ySklvRWxIalJfQWc5dE5USkhuZGtvemFyUXR3akJXUkJyQ252cXhnajF2V1RXdTl2NHAzTms?oc=5",
+          "publishedAt": "2026-11-24T11:01:30.000Z",
+          "duration": {
+            "kind": "long",
+            "weeks": 13,
+            "explicit": true
+          }
+        },
+        {
+          "title": "Canadian MF Saliba set for ankle surgery, Villareal announces",
+          "source": "CP24",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNVjllNjVHV0dQU0xKeG5KZXRYMUU0TUJSY3c5ZjljRTV3RFFXQ3RGTDBCc2QzU19OTWVLMnZvUmVfcmVIYlhqVWVnN2dfN1k4UW9ieVpSZlJhd1l4NkZHN240R2swYVJKTmNJZE9wZ1lnbkR6anZobjVjekVpQzhlSDdHUkhmOTQwUnRKUkF3UFRvVkhoWkRHajVuaDBuV01Hc0NEMmZ0Q28?oc=5",
+          "publishedAt": "2026-11-24T13:29:32.000Z",
+          "duration": {
+            "kind": "weeks",
+            "weeks": 8
+          }
+        },
+        {
+          "title": "Canada’s Nathan Saliba suffers ankle injury in Villarreal training, will require surgery",
+          "source": "Canadian Soccer Daily -",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPR3dxZ0RhUkg4OVp6RjQwZUt5YWRyTXVYVjYyMFZxR3JyVXlkWWNCME5xR0VOQkRKbHFvSTVoVW8tQkM2cUdlS3hQR29rRU9mZ051YzRvdnZaRm1PMWdRUVRfdmwtNGM3WjlwMm9mRmlNT0V2cFVjTUx5S2dwZFZyTXRtN3IzeU1qUEZ0a3ZuaW1pU3pfajhuOTBBOVNtQTBEX0ZvREdNckthZ1BwTmQzemtXYThaWDBsUWJ2SXlMVERIMU1qMzBkUW9n?oc=5",
+          "publishedAt": "2026-11-24T16:07:51.000Z",
+          "duration": {
+            "kind": "weeks",
+            "weeks": 8
+          }
+        },
+        {
+          "title": "Canada’s Nathan Saliba set for ankle surgery as national team’s injury list grows",
+          "source": "CKPG Today",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNTHAzZy0zRUMtNmNDX0ZGWXU0T01Ea2RsZ0JJSGNyTEVxX1BUMzdEWlNvdHBoSFpPWEZndjIwUWxENjh3SnNCaFFJYWVWVHJBeXZiTzkxNzhwdmxXOW9NaWt2NF9zQVptb3UzMjEtTGlaSndTOFJxTi1adGVJSlRCMEpNMk5ZbHJxUVJhZDgwRnUyQUJ3bzNZV3NINXpaWlRXR2U1ZXRsRVJZUDNNaV9pRXdR?oc=5",
+          "publishedAt": "2026-11-24T16:21:00.000Z",
+          "duration": {
+            "kind": "weeks",
+            "weeks": 8
+          }
+        },
+        {
+          "title": "Midfielder Nathan Saliba needs ankle surgery, adding to Canadian national team's injury list",
+          "source": "CBC",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPSHFYczVxNFE4ekJSUVlCdTgtU1FZcTRLZmlSb1lPT3l0azloVE0yYlhUN1ZkVUktWTZneWNydjZ6enRHcHpETkVFNk5DY0RNTVdsR3NvRlVaR3NMXzRsc0U1LWhYTTdiLXh0N2I3ckdlMW54MWNOWjNiWlFKdXdudlpHWG5vTURBTXdDdXQyYlV4Qmt1U2hLdDFJMA?oc=5",
+          "publishedAt": "2026-11-24T18:42:47.000Z",
+          "duration": {
+            "kind": "weeks",
+            "weeks": 8
+          }
+        },
+        {
+          "title": "Canadian international and Villarreal midfielder Saliba to undergo surgery to left ankle",
+          "source": "TSN",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOb1Y1SFBxSlkzeUQ4bUI2QlNpT2oyVTczY1dGcnFGcE9jcGF4MWJMUVl0R2JMVjdEUGRtNW1TUUZMMWFzLXVLX3pmckNvQWQxRnlQYlFUOUpKa0RxRHJkQnNOSlR1Q21lU09YMG1ia3pFRXNKWGVQM1dqaEpfR1B0M0JybDFYUFJoRXZPdDVuQjVsdXhyTEl5RUJLQlpDZXMzOVBLc01MaDEzMGhFSEIzM3I2YUFKaFl4c25OaE02WjFUMmItbUR5aVlXZHc?oc=5",
+          "publishedAt": "2026-11-25T00:26:00.000Z",
+          "duration": {
+            "kind": "weeks",
+            "weeks": 8
+          }
+        }
+      ],
+      "basis": "Lesão longa (6 fontes): ausência indicada de 13 semanas — \"Canadian international and Villarreal midfielder Saliba to undergo surgery to left ankle\"."
+    },
+    {
       "playerId": "250143693",
       "name": "Pedri",
       "teamId": "50080",
       "teamName": "Barcelona",
-      "since": "2026-12-06T13:18:01.000Z",
+      "since": "2026-12-06T13:19:29.000Z",
       "severity": "long",
       "status": "confirmed",
-      "expectedBack": "2027-05-09T13:18:01.000Z",
+      "expectedBack": "2027-05-09T13:19:29.000Z",
       "assumed": false,
       "outUntilGameday": 8,
       "evidence": [
@@ -343,7 +419,7 @@
           }
         }
       ],
-      "basis": "Lesão longa (5 fontes): ausência indicada de 5 meses — \"Pedri out for City clash with groin injury, leaving Barcelona thin in midfield\"."
+      "basis": "Lesão longa (4 fontes): ausência indicada de 5 meses — \"Pedri out for City clash with groin injury, leaving Barcelona thin in midfield\"."
     },
     {
       "playerId": "250089228",
@@ -352,7 +428,7 @@
       "teamName": "Galatasaray",
       "since": "2026-12-02T09:16:00.000Z",
       "severity": "long",
-      "status": "confirmed",
+      "status": "suspected",
       "expectedBack": "2027-06-02T09:16:00.000Z",
       "assumed": true,
       "outUntilGameday": 8,
@@ -368,7 +444,7 @@
           }
         }
       ],
-      "basis": "Lesão longa (1 fonte): ausência estimada de 6 meses — \"The worst-case scenario for Leao at Galatasaray has come true! He’s out for the rest of the season, and his return is uncertain\"."
+      "basis": "Possível lesão longa (1 fonte): ausência estimada de 6 meses — \"The worst-case scenario for Leao at Galatasaray has come true! He’s out for the rest of the season, and his return is uncertain\"."
     },
     {
       "playerId": "250091199",
@@ -684,82 +760,6 @@
         }
       ],
       "basis": "Lesão de semanas (6 fontes): ausência estimada de 8 semanas — \"Villarreal blast 'false' claims that former Arsenal record signing Nicolas Pepe required eye surgery after watching solar eclipse\"."
-    },
-    {
-      "playerId": "250209018",
-      "name": "N. Saliba",
-      "teamId": "70691",
-      "teamName": "Villarreal",
-      "since": "2026-11-24T11:01:30.000Z",
-      "severity": "weeks",
-      "status": "confirmed",
-      "expectedBack": "2027-01-19T11:01:30.000Z",
-      "assumed": true,
-      "outUntilGameday": 6,
-      "evidence": [
-        {
-          "title": "Nathan Saliba to undergo ankle surgery: three months out",
-          "source": "Tu Futbolero",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQYW1ZR200VXZoajVNeUxlcU5NeFIyZXFWUmdZdm5PNHd5MzEwRHBpTFA2VzRvWERGN29LZkdnekptYm94SXh2WXlVN1hOd3VQN05jeUNULTh2MW1scl90eVFGOFotdnhuS25ySklvRWxIalJfQWc5dE5USkhuZGtvemFyUXR3akJXUkJyQ252cXhnajF2V1RXdTl2NHAzTms?oc=5",
-          "publishedAt": "2026-11-24T11:01:30.000Z",
-          "duration": {
-            "kind": "long",
-            "weeks": 13,
-            "explicit": true
-          }
-        },
-        {
-          "title": "Canadian MF Saliba set for ankle surgery, Villareal announces",
-          "source": "CP24",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNVjllNjVHV0dQU0xKeG5KZXRYMUU0TUJSY3c5ZjljRTV3RFFXQ3RGTDBCc2QzU19OTWVLMnZvUmVfcmVIYlhqVWVnN2dfN1k4UW9ieVpSZlJhd1l4NkZHN240R2swYVJKTmNJZE9wZ1lnbkR6anZobjVjekVpQzhlSDdHUkhmOTQwUnRKUkF3UFRvVkhoWkRHajVuaDBuV01Hc0NEMmZ0Q28?oc=5",
-          "publishedAt": "2026-11-24T13:29:32.000Z",
-          "duration": {
-            "kind": "weeks",
-            "weeks": 8
-          }
-        },
-        {
-          "title": "Canada’s Nathan Saliba suffers ankle injury in Villarreal training, will require surgery",
-          "source": "Canadian Soccer Daily -",
-          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPR3dxZ0RhUkg4OVp6RjQwZUt5YWRyTXVYVjYyMFZxR3JyVXlkWWNCME5xR0VOQkRKbHFvSTVoVW8tQkM2cUdlS3hQR29rRU9mZ051YzRvdnZaRm1PMWdRUVRfdmwtNGM3WjlwMm9mRmlNT0V2cFVjTUx5S2dwZFZyTXRtN3IzeU1qUEZ0a3ZuaW1pU3pfajhuOTBBOVNtQTBEX0ZvREdNckthZ1BwTmQzemtXYThaWDBsUWJ2SXlMVERIMU1qMzBkUW9n?oc=5",
-          "publishedAt": "2026-11-24T16:07:51.000Z",
-          "duration": {
-            "kind": "weeks",
-            "weeks": 8
-          }
-        },
-        {
-          "title": "Canada’s Nathan Saliba set for ankle surgery as national team’s injury list grows",
-          "source": "CKPG Today",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNTHAzZy0zRUMtNmNDX0ZGWXU0T01Ea2RsZ0JJSGNyTEVxX1BUMzdEWlNvdHBoSFpPWEZndjIwUWxENjh3SnNCaFFJYWVWVHJBeXZiTzkxNzhwdmxXOW9NaWt2NF9zQVptb3UzMjEtTGlaSndTOFJxTi1adGVJSlRCMEpNMk5ZbHJxUVJhZDgwRnUyQUJ3bzNZV3NINXpaWlRXR2U1ZXRsRVJZUDNNaV9pRXdR?oc=5",
-          "publishedAt": "2026-11-24T16:21:00.000Z",
-          "duration": {
-            "kind": "weeks",
-            "weeks": 8
-          }
-        },
-        {
-          "title": "Midfielder Nathan Saliba needs ankle surgery, adding to Canadian national team's injury list",
-          "source": "CBC",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPSHFYczVxNFE4ekJSUVlCdTgtU1FZcTRLZmlSb1lPT3l0azloVE0yYlhUN1ZkVUktWTZneWNydjZ6enRHcHpETkVFNk5DY0RNTVdsR3NvRlVaR3NMXzRsc0U1LWhYTTdiLXh0N2I3ckdlMW54MWNOWjNiWlFKdXdudlpHWG5vTURBTXdDdXQyYlV4Qmt1U2hLdDFJMA?oc=5",
-          "publishedAt": "2026-11-24T18:42:47.000Z",
-          "duration": {
-            "kind": "weeks",
-            "weeks": 8
-          }
-        },
-        {
-          "title": "Canadian international and Villarreal midfielder Saliba to undergo surgery to left ankle",
-          "source": "TSN",
-          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOb1Y1SFBxSlkzeUQ4bUI2QlNpT2oyVTczY1dGcnFGcE9jcGF4MWJMUVl0R2JMVjdEUGRtNW1TUUZMMWFzLXVLX3pmckNvQWQxRnlQYlFUOUpKa0RxRHJkQnNOSlR1Q21lU09YMG1ia3pFRXNKWGVQM1dqaEpfR1B0M0JybDFYUFJoRXZPdDVuQjVsdXhyTEl5RUJLQlpDZXMzOVBLc01MaDEzMGhFSEIzM3I2YUFKaFl4c25OaE02WjFUMmItbUR5aVlXZHc?oc=5",
-          "publishedAt": "2026-11-25T00:26:00.000Z",
-          "duration": {
-            "kind": "weeks",
-            "weeks": 8
-          }
-        }
-      ],
-      "basis": "Lesão de semanas (6 fontes): ausência estimada de 8 semanas — \"Canadian international and Villarreal midfielder Saliba to undergo surgery to left ankle\"."
     },
     {
       "playerId": "250164215",
