@@ -1,48 +1,48 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-09T02:08:51.669Z",
+  "generatedAt": "2026-12-09T04:51:00.165Z",
   "currentGameday": 6,
   "gamedayState": "live",
   "deadline": "2026-12-08T17:45:00.000Z",
   "sources": {
     "uefaMatches": {
       "status": "ok",
-      "lastAttempt": "2026-12-09T02:08:51.669Z",
-      "lastSuccess": "2026-12-09T02:08:51.669Z",
+      "lastAttempt": "2026-12-09T04:51:00.165Z",
+      "lastSuccess": "2026-12-09T04:51:00.165Z",
       "requests": 3,
       "records": 144
     },
     "uefaFantasy": {
       "status": "ok",
-      "lastAttempt": "2026-12-09T02:08:51.669Z",
-      "lastSuccess": "2026-12-09T02:08:51.669Z",
+      "lastAttempt": "2026-12-09T04:51:00.165Z",
+      "lastSuccess": "2026-12-09T04:51:00.165Z",
       "requests": 1,
       "records": 1177
     },
     "uefaPlayerHistory": {
       "status": "ok",
-      "lastAttempt": "2026-12-09T02:08:51.669Z",
-      "lastSuccess": "2026-12-09T02:08:51.669Z",
-      "requests": 275,
-      "records": 275
+      "lastAttempt": "2026-12-09T04:51:00.165Z",
+      "lastSuccess": "2026-12-09T04:51:00.165Z",
+      "requests": 0,
+      "records": 0
     },
     "uefaPrevSeason": {
       "status": "ok",
-      "lastAttempt": "2026-12-09T02:08:51.669Z",
-      "lastSuccess": "2026-12-09T02:08:51.669Z",
-      "requests": 1,
+      "lastAttempt": "2026-12-09T04:51:00.165Z",
+      "lastSuccess": "2026-12-09T04:51:00.165Z",
+      "requests": 0,
       "records": 1177
     },
     "uefaCoefficients": {
       "status": "ok",
-      "lastAttempt": "2026-12-09T02:08:51.669Z",
-      "lastSuccess": "2026-12-09T02:08:51.669Z",
+      "lastAttempt": "2026-12-09T04:51:00.165Z",
+      "lastSuccess": "2026-12-09T04:51:00.165Z",
       "requests": 1,
       "records": 415
     },
     "clubElo": {
       "status": "failed",
-      "lastAttempt": "2026-12-09T02:08:51.669Z",
+      "lastAttempt": "2026-12-09T04:51:00.165Z",
       "lastSuccess": null,
       "requests": 2,
       "error": "fetch failed (Connect Timeout Error (attempted address: api.clubelo.com:443, timeout: 10000ms))"
@@ -51,20 +51,13 @@
       "status": "ok",
       "lastAttempt": "2026-12-09T02:08:51.669Z",
       "lastSuccess": "2026-12-09T02:08:51.669Z",
-      "requests": 36,
+      "requests": 0,
       "records": 274
-    },
-    "uefaReads": {
-      "status": "ok",
-      "lastAttempt": "2026-12-09T02:08:51.669Z",
-      "lastSuccess": "2026-12-09T02:08:51.669Z",
-      "requests": 1,
-      "records": 12
     },
     "rotowire": {
       "status": "ok",
-      "lastAttempt": "2026-12-09T02:08:51.669Z",
-      "lastSuccess": "2026-12-09T02:08:51.669Z",
+      "lastAttempt": "2026-12-09T04:51:00.165Z",
+      "lastSuccess": "2026-12-09T04:51:00.165Z",
       "requests": 1,
       "records": 18
     }
@@ -85,7 +78,7 @@
     "history": {
       "official": {
         "players": 1177,
-        "fetched": 275,
+        "fetched": 0,
         "failed": 0,
         "sumMatchesTotal": 1177,
         "sumMismatch": 0
@@ -164,5 +157,5 @@
   "warnings": [
     "Pontos por jornada: 460/3525 diferem do valor oficial do feed"
   ],
-  "durationMs": 48011
+  "durationMs": 32230
 }

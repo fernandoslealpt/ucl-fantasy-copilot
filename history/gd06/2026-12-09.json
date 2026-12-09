@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T02:08:51.669Z",
+  "generatedAt": "2026-12-09T04:51:00.165Z",
   "season": 2027,
   "gameday": 6,
   "fields": ["id","price","selectedPct","points","minutes","availability"],
