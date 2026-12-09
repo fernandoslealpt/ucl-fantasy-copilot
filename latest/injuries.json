@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T04:51:00.165Z",
+  "updatedAt": "2026-12-09T21:14:49.135Z",
   "injuries": [
     {
       "playerId": "250162177",
@@ -65,6 +65,31 @@
         }
       ],
       "basis": "Lesão longa (5 fontes): ausência estimada de 6 meses — \"Official | PSG’s Désiré Doué undergoes successful ACL operation\"."
+    },
+    {
+      "playerId": "250203207",
+      "name": "G. Leoni",
+      "teamId": "7889",
+      "teamName": "Liverpool",
+      "since": "2026-12-09T18:36:36.000Z",
+      "severity": "long",
+      "status": "suspected",
+      "expectedBack": "2027-06-09T18:36:36.000Z",
+      "assumed": true,
+      "outUntilGameday": 8,
+      "evidence": [
+        {
+          "title": "Liverpool defender Giovanni Leoni in final stages of ACL recovery",
+          "source": "Soccer News",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPQXlsbHBZV1AzcFhSRnRPUUVRMlRqMDFjd1MwSEhheDdLeGdEbEJSLWRpaFZnamdrUmpIcmlJNGlyOXlrWlFoT04ycHdlQzRpeDNPdWxSVnNTUXJzd3hXSWMwZ2pCV3NuTHBBMEpKRUZSV0NLV2syYzdyeG12ZVZrZWU3R3BiYUJ2Zy10TjRIaXlHQnFSNmcyNjlVSHRLMmVJQmc?oc=5",
+          "publishedAt": "2026-12-09T18:36:36.000Z",
+          "duration": {
+            "kind": "long",
+            "weeks": 26
+          }
+        }
+      ],
+      "basis": "Possível lesão longa (1 fonte): ausência estimada de 6 meses — \"Liverpool defender Giovanni Leoni in final stages of ACL recovery\"."
     },
     {
       "playerId": "250101808",
@@ -520,7 +545,7 @@
       "teamName": "Inter",
       "since": "2026-12-07T22:32:00.000Z",
       "severity": "weeks",
-      "status": "confirmed",
+      "status": "suspected",
       "expectedBack": "2027-01-04T22:32:00.000Z",
       "assumed": false,
       "outUntilGameday": 6,
@@ -547,7 +572,7 @@
           }
         }
       ],
-      "basis": "Lesão de semanas (1 fonte): ausência indicada de 4 semanas — \"Rabiot out at least a month for Milan, Carlos Augusto injured for Inter\"."
+      "basis": "Possível lesão de semanas (1 fonte): ausência indicada de 4 semanas — \"Rabiot out at least a month for Milan, Carlos Augusto injured for Inter\"."
     },
     {
       "playerId": "250163534",

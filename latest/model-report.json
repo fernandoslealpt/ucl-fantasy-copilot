@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T04:51:00.165Z",
+  "generatedAt": "2026-12-09T21:14:49.135Z",
   "season": 2027,
   "gameday": 6,
   "targets": [
@@ -84,7 +84,7 @@
         "mae": 1.95,
         "rmse": 2.76,
         "spearman": 0.39,
-        "top20Actual": 6.15,
+        "top20Actual": 6.1,
         "top50Actual": 5.18,
         "meanPred": 2.33,
         "meanActual": 2.27
@@ -129,7 +129,7 @@
       "gameday": 5,
       "model": {
         "n": 748,
-        "mae": 1.93,
+        "mae": 1.94,
         "rmse": 2.66,
         "spearman": 0.32,
         "top20Actual": 4.65,
@@ -152,10 +152,10 @@
   ],
   "ratings": {
     "mu": 0.45,
-    "home": 0.23,
-    "beta": 0.15,
-    "gamma": 0.21,
-    "observations": 288
+    "home": 0.21,
+    "beta": 0.16,
+    "gamma": 0.2,
+    "observations": 290
   },
   "ratingsTuning": {
     "chosen": {
@@ -170,18 +170,18 @@
       5,
       6
     ],
-    "matches": 189,
+    "matches": 191,
     "chosenScore": {
-      "logLik": -1.672,
-      "mae": 1.136,
+      "logLik": -1.673,
+      "mae": 1.14,
       "meanPred": 1.804,
-      "meanActual": 1.751
+      "meanActual": 1.741
     },
     "defaultScore": {
-      "logLik": -1.688,
-      "mae": 1.153,
-      "meanPred": 1.79,
-      "meanActual": 1.751
+      "logLik": -1.689,
+      "mae": 1.157,
+      "meanPred": 1.789,
+      "meanActual": 1.741
     },
     "grid": [
       {
@@ -190,17 +190,8 @@
           "halfLifeDays": 90,
           "prevWeight": 1
         },
-        "logLik": -1.672,
-        "mae": 1.136
-      },
-      {
-        "params": {
-          "sigma": 0.15,
-          "halfLifeDays": 180,
-          "prevWeight": 0.5
-        },
         "logLik": -1.673,
-        "mae": 1.134
+        "mae": 1.14
       },
       {
         "params": {
@@ -208,17 +199,8 @@
           "halfLifeDays": 180,
           "prevWeight": 1
         },
-        "logLik": -1.673,
-        "mae": 1.132
-      },
-      {
-        "params": {
-          "sigma": 0.15,
-          "halfLifeDays": 365,
-          "prevWeight": 0.5
-        },
-        "logLik": -1.673,
-        "mae": 1.133
+        "logLik": -1.674,
+        "mae": 1.138
       },
       {
         "params": {
@@ -226,8 +208,8 @@
           "halfLifeDays": 180,
           "prevWeight": 0.5
         },
-        "logLik": -1.673,
-        "mae": 1.135
+        "logLik": -1.674,
+        "mae": 1.14
       },
       {
         "params": {
@@ -235,8 +217,8 @@
           "halfLifeDays": 180,
           "prevWeight": 1
         },
-        "logLik": -1.673,
-        "mae": 1.134
+        "logLik": -1.674,
+        "mae": 1.139
       },
       {
         "params": {
@@ -244,17 +226,26 @@
           "halfLifeDays": 90,
           "prevWeight": 1
         },
-        "logLik": -1.674,
-        "mae": 1.136
+        "logLik": -1.675,
+        "mae": 1.141
+      },
+      {
+        "params": {
+          "sigma": 0.15,
+          "halfLifeDays": 180,
+          "prevWeight": 0.5
+        },
+        "logLik": -1.675,
+        "mae": 1.14
       },
       {
         "params": {
           "sigma": 0.15,
           "halfLifeDays": 365,
-          "prevWeight": 0.25
+          "prevWeight": 0.5
         },
-        "logLik": -1.674,
-        "mae": 1.135
+        "logLik": -1.675,
+        "mae": 1.138
       },
       {
         "params": {
@@ -262,25 +253,34 @@
           "halfLifeDays": 365,
           "prevWeight": 1
         },
-        "logLik": -1.674,
-        "mae": 1.131
+        "logLik": -1.675,
+        "mae": 1.137
       },
       {
         "params": {
-          "sigma": 0.15,
-          "halfLifeDays": null,
+          "sigma": 0.2,
+          "halfLifeDays": 90,
+          "prevWeight": 0.5
+        },
+        "logLik": -1.675,
+        "mae": 1.142
+      },
+      {
+        "params": {
+          "sigma": 0.2,
+          "halfLifeDays": 180,
           "prevWeight": 0.25
         },
-        "logLik": -1.674,
-        "mae": 1.133
+        "logLik": -1.675,
+        "mae": 1.141
       }
     ]
   },
   "spikyCalibration": {
     "factor": 0.94,
     "relative": 0.94,
-    "spiky": 208,
-    "normal": 367,
+    "spiky": 210,
+    "normal": 366,
     "gamedays": [
       3,
       4,

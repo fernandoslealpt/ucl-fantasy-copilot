@@ -1,65 +1,72 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-09T04:51:00.165Z",
+  "generatedAt": "2026-12-09T21:14:49.135Z",
   "currentGameday": 6,
   "gamedayState": "live",
   "deadline": "2026-12-08T17:45:00.000Z",
   "sources": {
     "uefaMatches": {
       "status": "ok",
-      "lastAttempt": "2026-12-09T04:51:00.165Z",
-      "lastSuccess": "2026-12-09T04:51:00.165Z",
+      "lastAttempt": "2026-12-09T21:14:49.135Z",
+      "lastSuccess": "2026-12-09T21:14:49.135Z",
       "requests": 3,
       "records": 144
     },
     "uefaFantasy": {
       "status": "ok",
-      "lastAttempt": "2026-12-09T04:51:00.165Z",
-      "lastSuccess": "2026-12-09T04:51:00.165Z",
+      "lastAttempt": "2026-12-09T21:14:49.135Z",
+      "lastSuccess": "2026-12-09T21:14:49.135Z",
       "requests": 1,
       "records": 1177
     },
     "uefaPlayerHistory": {
       "status": "ok",
-      "lastAttempt": "2026-12-09T04:51:00.165Z",
-      "lastSuccess": "2026-12-09T04:51:00.165Z",
+      "lastAttempt": "2026-12-09T21:14:49.135Z",
+      "lastSuccess": "2026-12-09T21:14:49.135Z",
       "requests": 0,
       "records": 0
     },
     "uefaPrevSeason": {
       "status": "ok",
-      "lastAttempt": "2026-12-09T04:51:00.165Z",
-      "lastSuccess": "2026-12-09T04:51:00.165Z",
+      "lastAttempt": "2026-12-09T21:14:49.135Z",
+      "lastSuccess": "2026-12-09T21:14:49.135Z",
       "requests": 0,
       "records": 1177
     },
     "uefaCoefficients": {
       "status": "ok",
-      "lastAttempt": "2026-12-09T04:51:00.165Z",
-      "lastSuccess": "2026-12-09T04:51:00.165Z",
+      "lastAttempt": "2026-12-09T21:14:49.135Z",
+      "lastSuccess": "2026-12-09T21:14:49.135Z",
       "requests": 1,
       "records": 415
     },
     "clubElo": {
       "status": "failed",
-      "lastAttempt": "2026-12-09T04:51:00.165Z",
+      "lastAttempt": "2026-12-09T21:14:49.135Z",
       "lastSuccess": null,
       "requests": 2,
       "error": "fetch failed (Connect Timeout Error (attempted address: api.clubelo.com:443, timeout: 10000ms))"
     },
     "googleNews": {
       "status": "ok",
-      "lastAttempt": "2026-12-09T02:08:51.669Z",
-      "lastSuccess": "2026-12-09T02:08:51.669Z",
-      "requests": 0,
-      "records": 274
+      "lastAttempt": "2026-12-09T21:14:49.135Z",
+      "lastSuccess": "2026-12-09T21:14:49.135Z",
+      "requests": 36,
+      "records": 277
+    },
+    "uefaReads": {
+      "status": "ok",
+      "lastAttempt": "2026-12-09T21:14:49.135Z",
+      "lastSuccess": "2026-12-09T21:14:49.135Z",
+      "requests": 1,
+      "records": 12
     },
     "rotowire": {
       "status": "ok",
-      "lastAttempt": "2026-12-09T04:51:00.165Z",
-      "lastSuccess": "2026-12-09T04:51:00.165Z",
+      "lastAttempt": "2026-12-09T21:14:49.135Z",
+      "lastSuccess": "2026-12-09T21:14:49.135Z",
       "requests": 1,
-      "records": 18
+      "records": 0
     }
   },
   "counts": {
@@ -105,8 +112,9 @@
     "pStatus=NIS · qStatus=∅ · trained=∅": 125,
     "pStatus=I · qStatus=∅ · trained=Unlikely to start next game": 96,
     "pStatus=∅ · qStatus=∅ · trained=∅": 52,
-    "pStatus=D · qStatus=∅ · trained=In contention to start next game": 29,
-    "pStatus=∅ · qStatus=∅ · trained=Unlikely to start next game": 16
+    "pStatus=D · qStatus=∅ · trained=In contention to start next game": 28,
+    "pStatus=∅ · qStatus=∅ · trained=Unlikely to start next game": 16,
+    "pStatus=U · qStatus=∅ · trained=Unlikely to start next game": 1
   },
   "model": {
     "version": "1.4.0",
@@ -135,7 +143,7 @@
         "gameday": 3,
         "modelMae": 1.95,
         "baselineMae": 2.1,
-        "modelTop20": 6.15,
+        "modelTop20": 6.1,
         "baselineTop20": 4.4
       },
       {
@@ -147,7 +155,7 @@
       },
       {
         "gameday": 5,
-        "modelMae": 1.93,
+        "modelMae": 1.94,
         "baselineMae": 2.04,
         "modelTop20": 4.65,
         "baselineTop20": 3.25
@@ -157,5 +165,5 @@
   "warnings": [
     "Pontos por jornada: 460/3525 diferem do valor oficial do feed"
   ],
-  "durationMs": 32230
+  "durationMs": 40831
 }
