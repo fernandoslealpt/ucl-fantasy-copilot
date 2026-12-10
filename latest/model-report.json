@@ -1,9 +1,8 @@
 {
-  "generatedAt": "2026-12-09T21:14:49.135Z",
+  "generatedAt": "2026-12-10T06:27:51.803Z",
   "season": 2027,
-  "gameday": 6,
+  "gameday": 7,
   "targets": [
-    6,
     7,
     8
   ],
@@ -32,24 +31,24 @@
     {
       "gameday": 1,
       "model": {
-        "n": 948,
-        "mae": 1.92,
-        "rmse": 2.71,
-        "spearman": 0.15,
+        "n": 945,
+        "mae": 1.93,
+        "rmse": 2.72,
+        "spearman": 0.14,
         "top20Actual": 6.65,
-        "top50Actual": 5.04,
-        "meanPred": 1.94,
-        "meanActual": 1.81
+        "top50Actual": 5.08,
+        "meanPred": 1.93,
+        "meanActual": 1.82
       },
       "baseline": {
-        "n": 948,
+        "n": 945,
         "mae": 1.98,
-        "rmse": 3.09,
+        "rmse": 3.1,
         "spearman": 0.13,
         "top20Actual": 5.05,
         "top50Actual": 4.22,
         "meanPred": 1.31,
-        "meanActual": 1.81
+        "meanActual": 1.82
       },
       "population": "jogadores com minutos na jornada ou previsão ≥ 1 ponto"
     },
@@ -62,7 +61,7 @@
         "spearman": 0.39,
         "top20Actual": 4.25,
         "top50Actual": 4.32,
-        "meanPred": 2.19,
+        "meanPred": 2.18,
         "meanActual": 2.14
       },
       "baseline": {
@@ -70,7 +69,7 @@
         "mae": 2.23,
         "rmse": 3.77,
         "spearman": 0.35,
-        "top20Actual": 2.6,
+        "top20Actual": 2.55,
         "top50Actual": 2.56,
         "meanPred": 1.95,
         "meanActual": 2.14
@@ -80,24 +79,24 @@
     {
       "gameday": 3,
       "model": {
-        "n": 799,
+        "n": 796,
         "mae": 1.95,
-        "rmse": 2.76,
+        "rmse": 2.77,
         "spearman": 0.39,
-        "top20Actual": 6.1,
+        "top20Actual": 6.7,
         "top50Actual": 5.18,
         "meanPred": 2.33,
-        "meanActual": 2.27
+        "meanActual": 2.28
       },
       "baseline": {
-        "n": 799,
-        "mae": 2.1,
+        "n": 796,
+        "mae": 2.11,
         "rmse": 3.25,
-        "spearman": 0.39,
+        "spearman": 0.38,
         "top20Actual": 4.4,
-        "top50Actual": 4.14,
-        "meanPred": 2.25,
-        "meanActual": 2.27
+        "top50Actual": 4.06,
+        "meanPred": 2.26,
+        "meanActual": 2.28
       },
       "population": "jogadores com minutos na jornada ou previsão ≥ 1 ponto"
     },
@@ -105,10 +104,10 @@
       "gameday": 4,
       "model": {
         "n": 752,
-        "mae": 2.05,
+        "mae": 2.04,
         "rmse": 2.98,
         "spearman": 0.41,
-        "top20Actual": 6,
+        "top20Actual": 6.15,
         "top50Actual": 5.32,
         "meanPred": 2.34,
         "meanActual": 2.52
@@ -118,8 +117,8 @@
         "mae": 2.19,
         "rmse": 3.25,
         "spearman": 0.37,
-        "top20Actual": 4.35,
-        "top50Actual": 4.64,
+        "top20Actual": 4.45,
+        "top50Actual": 4.6,
         "meanPred": 2.38,
         "meanActual": 2.52
       },
@@ -129,12 +128,12 @@
       "gameday": 5,
       "model": {
         "n": 748,
-        "mae": 1.94,
-        "rmse": 2.66,
+        "mae": 1.93,
+        "rmse": 2.65,
         "spearman": 0.32,
         "top20Actual": 4.65,
         "top50Actual": 4.12,
-        "meanPred": 2.38,
+        "meanPred": 2.37,
         "meanActual": 2.37
       },
       "baseline": {
@@ -142,20 +141,44 @@
         "mae": 2.04,
         "rmse": 2.88,
         "spearman": 0.33,
-        "top20Actual": 3.25,
+        "top20Actual": 3.55,
         "top50Actual": 4.02,
         "meanPred": 2.42,
         "meanActual": 2.37
       },
       "population": "jogadores com minutos na jornada ou previsão ≥ 1 ponto"
+    },
+    {
+      "gameday": 6,
+      "model": {
+        "n": 734,
+        "mae": 2.01,
+        "rmse": 2.79,
+        "spearman": 0.3,
+        "top20Actual": 4.55,
+        "top50Actual": 4.2,
+        "meanPred": 2.38,
+        "meanActual": 2.41
+      },
+      "baseline": {
+        "n": 734,
+        "mae": 2.13,
+        "rmse": 2.98,
+        "spearman": 0.27,
+        "top20Actual": 3.95,
+        "top50Actual": 3.86,
+        "meanPred": 2.45,
+        "meanActual": 2.41
+      },
+      "population": "jogadores com minutos na jornada ou previsão ≥ 1 ponto"
     }
   ],
   "ratings": {
-    "mu": 0.45,
-    "home": 0.21,
-    "beta": 0.16,
-    "gamma": 0.2,
-    "observations": 290
+    "mu": 0.44,
+    "home": 0.22,
+    "beta": 0.15,
+    "gamma": 0.18,
+    "observations": 297
   },
   "ratingsTuning": {
     "chosen": {
@@ -170,18 +193,18 @@
       5,
       6
     ],
-    "matches": 191,
+    "matches": 198,
     "chosenScore": {
       "logLik": -1.673,
-      "mae": 1.14,
-      "meanPred": 1.804,
-      "meanActual": 1.741
+      "mae": 1.136,
+      "meanPred": 1.8,
+      "meanActual": 1.737
     },
     "defaultScore": {
-      "logLik": -1.689,
-      "mae": 1.157,
-      "meanPred": 1.789,
-      "meanActual": 1.741
+      "logLik": -1.69,
+      "mae": 1.153,
+      "meanPred": 1.784,
+      "meanActual": 1.737
     },
     "grid": [
       {
@@ -191,34 +214,7 @@
           "prevWeight": 1
         },
         "logLik": -1.673,
-        "mae": 1.14
-      },
-      {
-        "params": {
-          "sigma": 0.15,
-          "halfLifeDays": 180,
-          "prevWeight": 1
-        },
-        "logLik": -1.674,
-        "mae": 1.138
-      },
-      {
-        "params": {
-          "sigma": 0.2,
-          "halfLifeDays": 180,
-          "prevWeight": 0.5
-        },
-        "logLik": -1.674,
-        "mae": 1.14
-      },
-      {
-        "params": {
-          "sigma": 0.2,
-          "halfLifeDays": 180,
-          "prevWeight": 1
-        },
-        "logLik": -1.674,
-        "mae": 1.139
+        "mae": 1.136
       },
       {
         "params": {
@@ -226,8 +222,8 @@
           "halfLifeDays": 90,
           "prevWeight": 1
         },
-        "logLik": -1.675,
-        "mae": 1.141
+        "logLik": -1.674,
+        "mae": 1.138
       },
       {
         "params": {
@@ -235,26 +231,17 @@
           "halfLifeDays": 180,
           "prevWeight": 0.5
         },
-        "logLik": -1.675,
-        "mae": 1.14
+        "logLik": -1.674,
+        "mae": 1.136
       },
       {
         "params": {
           "sigma": 0.15,
-          "halfLifeDays": 365,
-          "prevWeight": 0.5
-        },
-        "logLik": -1.675,
-        "mae": 1.138
-      },
-      {
-        "params": {
-          "sigma": 0.15,
-          "halfLifeDays": 365,
+          "halfLifeDays": 180,
           "prevWeight": 1
         },
-        "logLik": -1.675,
-        "mae": 1.137
+        "logLik": -1.674,
+        "mae": 1.134
       },
       {
         "params": {
@@ -262,8 +249,8 @@
           "halfLifeDays": 90,
           "prevWeight": 0.5
         },
-        "logLik": -1.675,
-        "mae": 1.142
+        "logLik": -1.674,
+        "mae": 1.138
       },
       {
         "params": {
@@ -271,20 +258,57 @@
           "halfLifeDays": 180,
           "prevWeight": 0.25
         },
+        "logLik": -1.674,
+        "mae": 1.137
+      },
+      {
+        "params": {
+          "sigma": 0.2,
+          "halfLifeDays": 180,
+          "prevWeight": 0.5
+        },
+        "logLik": -1.674,
+        "mae": 1.136
+      },
+      {
+        "params": {
+          "sigma": 0.2,
+          "halfLifeDays": 180,
+          "prevWeight": 1
+        },
+        "logLik": -1.674,
+        "mae": 1.135
+      },
+      {
+        "params": {
+          "sigma": 0.15,
+          "halfLifeDays": 90,
+          "prevWeight": 0.5
+        },
         "logLik": -1.675,
-        "mae": 1.141
+        "mae": 1.14
+      },
+      {
+        "params": {
+          "sigma": 0.15,
+          "halfLifeDays": 180,
+          "prevWeight": 0.25
+        },
+        "logLik": -1.675,
+        "mae": 1.138
       }
     ]
   },
   "spikyCalibration": {
-    "factor": 0.94,
-    "relative": 0.94,
-    "spiky": 210,
-    "normal": 366,
+    "factor": 0.92,
+    "relative": 0.92,
+    "spiky": 252,
+    "normal": 524,
     "gamedays": [
       3,
       4,
-      5
+      5,
+      6
     ]
   }
 }

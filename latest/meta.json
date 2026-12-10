@@ -1,70 +1,70 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-09T21:14:49.135Z",
-  "currentGameday": 6,
-  "gamedayState": "live",
-  "deadline": "2026-12-08T17:45:00.000Z",
+  "generatedAt": "2026-12-10T06:27:51.803Z",
+  "currentGameday": 7,
+  "gamedayState": "upcoming",
+  "deadline": "2027-01-19T17:45:00.000Z",
   "sources": {
     "uefaMatches": {
       "status": "ok",
-      "lastAttempt": "2026-12-09T21:14:49.135Z",
-      "lastSuccess": "2026-12-09T21:14:49.135Z",
+      "lastAttempt": "2026-12-10T06:27:51.803Z",
+      "lastSuccess": "2026-12-10T06:27:51.803Z",
       "requests": 3,
       "records": 144
     },
     "uefaFantasy": {
       "status": "ok",
-      "lastAttempt": "2026-12-09T21:14:49.135Z",
-      "lastSuccess": "2026-12-09T21:14:49.135Z",
+      "lastAttempt": "2026-12-10T06:27:51.803Z",
+      "lastSuccess": "2026-12-10T06:27:51.803Z",
       "requests": 1,
       "records": 1177
     },
     "uefaPlayerHistory": {
       "status": "ok",
-      "lastAttempt": "2026-12-09T21:14:49.135Z",
-      "lastSuccess": "2026-12-09T21:14:49.135Z",
-      "requests": 0,
-      "records": 0
+      "lastAttempt": "2026-12-10T06:27:51.803Z",
+      "lastSuccess": "2026-12-10T06:27:51.803Z",
+      "requests": 278,
+      "records": 278
     },
     "uefaPrevSeason": {
       "status": "ok",
-      "lastAttempt": "2026-12-09T21:14:49.135Z",
-      "lastSuccess": "2026-12-09T21:14:49.135Z",
+      "lastAttempt": "2026-12-10T06:27:51.803Z",
+      "lastSuccess": "2026-12-10T06:27:51.803Z",
       "requests": 0,
       "records": 1177
     },
     "uefaCoefficients": {
       "status": "ok",
-      "lastAttempt": "2026-12-09T21:14:49.135Z",
-      "lastSuccess": "2026-12-09T21:14:49.135Z",
+      "lastAttempt": "2026-12-10T06:27:51.803Z",
+      "lastSuccess": "2026-12-10T06:27:51.803Z",
       "requests": 1,
       "records": 415
     },
     "clubElo": {
       "status": "failed",
-      "lastAttempt": "2026-12-09T21:14:49.135Z",
+      "lastAttempt": "2026-12-10T06:27:51.803Z",
       "lastSuccess": null,
       "requests": 2,
       "error": "fetch failed (Connect Timeout Error (attempted address: api.clubelo.com:443, timeout: 10000ms))"
     },
     "googleNews": {
       "status": "ok",
-      "lastAttempt": "2026-12-09T21:14:49.135Z",
-      "lastSuccess": "2026-12-09T21:14:49.135Z",
+      "lastAttempt": "2026-12-10T06:27:51.803Z",
+      "lastSuccess": "2026-12-10T06:27:51.803Z",
       "requests": 36,
-      "records": 277
+      "records": 280
     },
     "uefaReads": {
       "status": "ok",
-      "lastAttempt": "2026-12-09T21:14:49.135Z",
-      "lastSuccess": "2026-12-09T21:14:49.135Z",
+      "lastAttempt": "2026-12-10T06:27:51.803Z",
+      "lastSuccess": "2026-12-10T06:27:51.803Z",
       "requests": 1,
       "records": 12
     },
     "rotowire": {
       "status": "ok",
-      "lastAttempt": "2026-12-09T21:14:49.135Z",
-      "lastSuccess": "2026-12-09T21:14:49.135Z",
+      "lastAttempt": "2026-12-10T06:27:51.803Z",
+      "lastSuccess": "2026-12-10T06:27:51.803Z",
       "requests": 1,
       "records": 0
     }
@@ -80,12 +80,12 @@
     "invalidPlayers": 0,
     "pointsHistory": {
       "checked": 3525,
-      "mismatches": 460
+      "mismatches": 539
     },
     "history": {
       "official": {
         "players": 1177,
-        "fetched": 0,
+        "fetched": 278,
         "failed": 0,
         "sumMatchesTotal": 1177,
         "sumMismatch": 0
@@ -119,7 +119,6 @@
   "model": {
     "version": "1.4.0",
     "targets": [
-      6,
       7,
       8
     ],
@@ -127,7 +126,7 @@
     "backtest": [
       {
         "gameday": 1,
-        "modelMae": 1.92,
+        "modelMae": 1.93,
         "baselineMae": 1.98,
         "modelTop20": 6.65,
         "baselineTop20": 5.05
@@ -137,33 +136,40 @@
         "modelMae": 2.02,
         "baselineMae": 2.23,
         "modelTop20": 4.25,
-        "baselineTop20": 2.6
+        "baselineTop20": 2.55
       },
       {
         "gameday": 3,
         "modelMae": 1.95,
-        "baselineMae": 2.1,
-        "modelTop20": 6.1,
+        "baselineMae": 2.11,
+        "modelTop20": 6.7,
         "baselineTop20": 4.4
       },
       {
         "gameday": 4,
-        "modelMae": 2.05,
+        "modelMae": 2.04,
         "baselineMae": 2.19,
-        "modelTop20": 6,
-        "baselineTop20": 4.35
+        "modelTop20": 6.15,
+        "baselineTop20": 4.45
       },
       {
         "gameday": 5,
-        "modelMae": 1.94,
+        "modelMae": 1.93,
         "baselineMae": 2.04,
         "modelTop20": 4.65,
-        "baselineTop20": 3.25
+        "baselineTop20": 3.55
+      },
+      {
+        "gameday": 6,
+        "modelMae": 2.01,
+        "baselineMae": 2.13,
+        "modelTop20": 4.55,
+        "baselineTop20": 3.95
       }
     ]
   },
   "warnings": [
-    "Pontos por jornada: 460/3525 diferem do valor oficial do feed"
+    "Pontos por jornada: 539/3525 diferem do valor oficial do feed"
   ],
-  "durationMs": 40831
+  "durationMs": 50308
 }

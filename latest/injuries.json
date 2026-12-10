@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T21:14:49.135Z",
+  "updatedAt": "2026-12-10T06:27:51.803Z",
   "injuries": [
     {
       "playerId": "250162177",
@@ -90,6 +90,31 @@
         }
       ],
       "basis": "Possível lesão longa (1 fonte): ausência estimada de 6 meses — \"Liverpool defender Giovanni Leoni in final stages of ACL recovery\"."
+    },
+    {
+      "playerId": "250198257",
+      "name": "H. Igamane",
+      "teamId": "75797",
+      "teamName": "Lille",
+      "since": "2026-12-10T00:17:00.000Z",
+      "severity": "long",
+      "status": "suspected",
+      "expectedBack": "2027-06-10T00:17:00.000Z",
+      "assumed": true,
+      "outUntilGameday": 8,
+      "evidence": [
+        {
+          "title": "Igamane's Lille Return Delayed to Early 2027 After ACL Injury",
+          "source": "懂球帝",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBuYnJ2WEh6djd4c2NJcEZUWjlFNWNJWkdNUVFQLXNfemZoVGV0dG9mN2dMSVp2R2REUzQzd1pNYkpMUGxxdzdfQlJ6XzJUMWM?oc=5",
+          "publishedAt": "2026-12-10T00:17:00.000Z",
+          "duration": {
+            "kind": "long",
+            "weeks": 26
+          }
+        }
+      ],
+      "basis": "Possível lesão longa (1 fonte): ausência estimada de 6 meses — \"Igamane's Lille Return Delayed to Early 2027 After ACL Injury\"."
     },
     {
       "playerId": "250101808",
