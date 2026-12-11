@@ -1,18 +1,18 @@
 # UCL Fantasy — atualização de dados
 
-**Gerado:** quinta, 10/12, 10:29 (Lisboa) · **Jornada:** 7 (por jogar) · **Fecho da equipa:** terça, 19/01, 17:45
+**Gerado:** sexta, 11/12, 05:57 (Lisboa) · **Jornada:** 7 (por jogar) · **Fecho da equipa:** terça, 19/01, 17:45
 
 | Fonte | Estado | Pedidos | Registos | Último sucesso | Erro |
 |---|---|---|---|---|---|
-| uefaMatches | ✅ ok | 3 | 144 | quinta, 10/12, 10:29 |  |
-| uefaFantasy | ✅ ok | 1 | 1177 | quinta, 10/12, 10:29 |  |
-| uefaPlayerHistory | ✅ ok | 0 | 0 | quinta, 10/12, 10:29 |  |
-| uefaPrevSeason | ✅ ok | 0 | 1177 | quinta, 10/12, 10:29 |  |
-| uefaCoefficients | ✅ ok | 1 | 415 | quinta, 10/12, 10:29 |  |
+| uefaMatches | ✅ ok | 3 | 144 | sexta, 11/12, 05:57 |  |
+| uefaFantasy | ✅ ok | 1 | 1177 | sexta, 11/12, 05:57 |  |
+| uefaPlayerHistory | ✅ ok | 0 | 0 | sexta, 11/12, 05:57 |  |
+| uefaPrevSeason | ✅ ok | 0 | 1177 | sexta, 11/12, 05:57 |  |
+| uefaCoefficients | ✅ ok | 1 | 415 | sexta, 11/12, 05:57 |  |
 | clubElo | ❌ falhou | 2 | — | — | fetch failed (Connect Timeout Error (attempted address: api.clubelo.com:443, timeout: 10000ms)) |
-| googleNews | ✅ ok | 36 | 280 | quinta, 10/12, 10:29 |  |
-| uefaReads | ✅ ok | 1 | 12 | quinta, 10/12, 10:29 |  |
-| rotowire | ✅ ok | 1 | 0 | quinta, 10/12, 10:29 |  |
+| googleNews | ✅ ok | 36 | 280 | sexta, 11/12, 05:57 |  |
+| uefaReads | ✅ ok | 1 | 12 | sexta, 11/12, 05:57 |  |
+| rotowire | ✅ ok | 1 | 0 | sexta, 11/12, 05:57 |  |
 
 **Totais:** 1177 jogadores · 36 equipas (36 com coeficiente UEFA, 0 com Elo) · 144 jogos
 **Verificações:** pontos por jornada vs. feed oficial: 2986/3525 iguais · jogos do feed fantasy na API UEFA: 18/18
@@ -31,7 +31,7 @@
 |---|---|---|---|---|
 | J1 | 1.93 | 1.98 | 6.65 | 5.05 |
 | J2 | 2.02 | 2.23 | 4.25 | 2.55 |
-| J3 | 1.95 | 2.11 | 6.7 | 4.4 |
+| J3 | 1.95 | 2.1 | 6.7 | 4.4 |
 | J4 | 2.04 | 2.19 | 6.15 | 4.45 |
 | J5 | 1.93 | 2.04 | 4.65 | 3.55 |
 | J6 | 2.01 | 2.13 | 4.55 | 3.95 |
@@ -40,10 +40,10 @@
 
 | # | Jogador | Equipa | Pos | €M | xP J | xP 3J | xP/€M | P(titular) | Adversário | Confiança |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 1 | K. Mbappé | Real Madrid | FWD | 11.2 | 9.7 | 16.2 | 1.45 | 81% | vs LASK | alta |
+| 1 | K. Mbappé | Real Madrid | FWD | 11.2 | 10.8 | 17.4 | 1.55 | 95% | vs LASK | alta |
 | 2 | E. Haaland | Man City | FWD | 11.2 | 6.9 | 12.2 | 1.09 | 92% | @ Lens | alta |
 | 3 | F. Valverde | Real Madrid | MID | 7.2 | 6.4 | 11.1 | 1.53 | 87% | vs LASK | alta |
-| 4 | Y. Diomande | Real Madrid | MID | 7.5 | 6.3 | 10.8 | 1.44 | 75% | vs LASK | média |
+| 4 | Y. Diomande | Real Madrid | MID | 7.5 | 6.4 | 10.8 | 1.44 | 75% | vs LASK | média |
 | 5 | Arda Güler | Real Madrid | MID | 6.6 | 6.2 | 10.4 | 1.58 | 85% | vs LASK | alta |
 | 6 | M. Greenwood | Fenerbahçe | MID | 7.5 | 5.9 | 10.1 | 1.34 | 94% | vs Villarreal | alta |
 | 7 | S. McTominay | Napoli | MID | 7.5 | 5.7 | 11.8 | 1.57 | 97% | @ Sabah | alta |

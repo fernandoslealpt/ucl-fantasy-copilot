@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T10:29:00.211Z",
+  "updatedAt": "2026-12-11T05:57:06.568Z",
   "injuries": [
     {
       "playerId": "250162177",
@@ -117,6 +117,31 @@
       "basis": "Possível lesão longa (1 fonte): ausência estimada de 6 meses — \"Igamane's Lille Return Delayed to Early 2027 After ACL Injury\"."
     },
     {
+      "playerId": "250122242",
+      "name": "I. Ogbu",
+      "teamId": "52498",
+      "teamName": "Slavia Praha",
+      "since": "2026-12-10T14:22:00.000Z",
+      "severity": "long",
+      "status": "suspected",
+      "expectedBack": "2027-06-10T14:22:00.000Z",
+      "assumed": true,
+      "outUntilGameday": 8,
+      "evidence": [
+        {
+          "title": "Igoh Ogbu targets January Slavia Prague return after Achilles surgery",
+          "source": "懂球帝",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9SYS1WWTU0d05DVXBlWGdkbmpWbHZFendSckJuT004ZjlsT3ZPd2FCMk9aeVhWNTFRYzRxUU9HOE9yOFE1U3NBQzRNbjB2WjA?oc=5",
+          "publishedAt": "2026-12-10T14:22:00.000Z",
+          "duration": {
+            "kind": "long",
+            "weeks": 26
+          }
+        }
+      ],
+      "basis": "Possível lesão longa (1 fonte): ausência estimada de 6 meses — \"Igoh Ogbu targets January Slavia Prague return after Achilles surgery\"."
+    },
+    {
       "playerId": "250101808",
       "name": "K. Kvaratskhelia",
       "teamId": "52747",
@@ -153,16 +178,6 @@
       "assumed": false,
       "outUntilGameday": 8,
       "evidence": [
-        {
-          "title": "Another injury blow for Bayern Munich! Konrad Laimer set for ankle surgery after Hamburg draw",
-          "source": "Goal.com",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPQVBvMnJad0ZJVnBxMFdoRFkxbUFnYmx6SnBDVGVsSkhWMF80ZWF6M05Bc0JReGJYWEN3cTRkSXVoVEVzM0JTMjlLVm1CeDkzdGg1WXR1UlVCSXU4cGJYNzd5aHBpWWZNSXljZDBLd3E1VVV2ekhvYTU4TG5oQkx1U001aGwwam5hcnVyOGp4Q0FncmtueFFCV1U3TTZxcmM1bTJ3?oc=5",
-          "publishedAt": "2026-11-29T12:45:33.000Z",
-          "duration": {
-            "kind": "weeks",
-            "weeks": 8
-          }
-        },
         {
           "title": "Konrad Laimer expected to be out for three months",
           "source": "Get German Football News",
@@ -213,9 +228,19 @@
             "kind": "weeks",
             "weeks": 8
           }
+        },
+        {
+          "title": "Christoph Freund provides injury timeline for Bayern Munich’s Konrad Laimer",
+          "source": "Bavarian Football Works",
+          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPaEVfeGtTaEhLSjkxS2d4UDhPZFdDajVXREI0X1RYNm1NQTZySGRGUFVmZUNib2x5bk1sT2oxcWw4UEZuZF8tZHktenZjZEwxQTBKMk1PZUZ6cTJSZXR1eUh6Z21IZEhSQ01kMzFrdXphbDlRcXI0SS0xekxyWENMSWp5M0hiaFNQaDBIdV80R0RjMzk3QlJRYkdudlVDUVFYQ21wU1BQWDV0UkgwV0Vxc3BIbEVVNXJ3dzMtQ1ZzTjUwd09OaVkzcHA4Z3JDOTdRQmtBbWUtRmlKbFZjRVJzVV9B?oc=5",
+          "publishedAt": "2026-12-11T00:30:00.000Z",
+          "duration": {
+            "kind": "unknown",
+            "weeks": null
+          }
         }
       ],
-      "basis": "Lesão longa (6 fontes): ausência indicada de 13 semanas — \"Bayern's Konrad Laimer needs surgery after ankle tendon dislocation\"."
+      "basis": "Lesão longa (7 fontes): ausência indicada de 13 semanas — \"Christoph Freund provides injury timeline for Bayern Munich’s Konrad Laimer\"."
     },
     {
       "playerId": "250176450",
@@ -408,16 +433,6 @@
       "outUntilGameday": 8,
       "evidence": [
         {
-          "title": "Pedri to miss Barcelona’s match against Manchester City due to injury — Interia Sport",
-          "source": "UA.NEWS",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNU3RRSi14QVoySFlDenAwX0M0Tnk5SmhJWHV3aUZ0dUNqb3NDNWJ0MjBmajVKMm5mVEhwRG5iQ09pbnY5aEZ6VFdZTFNfdWRZQVlwYWlzbFRkbGduUjJQb1ZqbVkxZmM1NDJhajdwSEVRdGpsLWdfaEllMGp2OWpuME1jeVNIOTRWcUJZREhjVVBQa3JwcXBfNFBXcC0ycGEtQkl4Zw?oc=5",
-          "publishedAt": "2026-12-06T13:19:29.000Z",
-          "duration": {
-            "kind": "unknown",
-            "weeks": null
-          }
-        },
-        {
           "title": "How Many Games Will Pedri Miss After Suffering Another Injury?",
           "source": "beIN SPORTS",
           "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNclhFZXRrRjZHQUM0cnVtOVBlRkVUbU9ZUGhRWmJHQWNCVGsxOHBoazZQS01Zc3FkRzl1MW82V2g2TnVIWjB4MVNrTkNyOE9tTXNIVTh4QnVRYUMzMExEd20zZlFNVFU2Vmxtell6WHJVSWlKLXhEc1ZMay1KcW5TLUZLdkJtVlhLa1ZxdTViempyLVdiSUg2Zk8xT3h3eHpZZjhBOUQyZHVaX2RrWGFXeXU1UVlKSlR1U0lzX085SmdPM05GUkU3WA?oc=5",
@@ -467,9 +482,19 @@
             "kind": "unknown",
             "weeks": null
           }
+        },
+        {
+          "title": "Flick tells Barcelona players to be honest after Pedri adductor injury",
+          "source": "懂球帝",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5penBrX05xYlBXZllJUmVpYVRUWEpEMkRmQVVySEstOVY3dFJnU0l4ODZnUm5JSFNrQ0h4UEdXOUdTdlZzd0VfOHBWZVpIc0E?oc=5",
+          "publishedAt": "2026-12-11T00:48:00.000Z",
+          "duration": {
+            "kind": "unknown",
+            "weeks": null
+          }
         }
       ],
-      "basis": "Lesão longa (4 fontes): ausência indicada de 5 meses — \"Pedri out for City clash with groin injury, leaving Barcelona thin in midfield\"."
+      "basis": "Lesão longa (4 fontes): ausência indicada de 5 meses — \"Flick tells Barcelona players to be honest after Pedri adductor injury\"."
     },
     {
       "playerId": "250089228",
@@ -810,51 +835,6 @@
         }
       ],
       "basis": "Lesão de semanas (6 fontes): ausência estimada de 8 semanas — \"Villarreal blast 'false' claims that former Arsenal record signing Nicolas Pepe required eye surgery after watching solar eclipse\"."
-    },
-    {
-      "playerId": "250164215",
-      "name": "V. Muñoz",
-      "teamId": "7889",
-      "teamName": "Liverpool",
-      "since": "2026-11-27T00:02:35.000Z",
-      "severity": "weeks",
-      "status": "confirmed",
-      "expectedBack": "2027-01-22T00:02:35.000Z",
-      "assumed": true,
-      "outUntilGameday": 7,
-      "evidence": [
-        {
-          "title": "INSANE RECORD BROKEN! + MUNOZ INJURY UPDATE! Liverpool FC Latest Transfer News",
-          "source": "OneFootball",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNdVVwQ1I3OXZOWlA0ME11bzBxLUJBcTJFeFVZYldwa2xDTkpFeXcydzE4THZBMk1pREpQTnF2VXlzMkRLd2l6eDNPVnUtN2wtbklHYlBUWTJwWWVIWUJybzNoa1Q0Z3hJbG5zQVVWX3hVR1MtSjhqOHF2VWpVckx2Q0s3N2RZTHVvWW5oTkRScWd0YzM3dkZYVUI1NngxQmhBTFhEVDhiLUFzV0F1cXJodDdYR0szLTA?oc=5",
-          "publishedAt": "2026-11-27T00:02:35.000Z",
-          "duration": {
-            "kind": "weeks",
-            "weeks": 8
-          }
-        },
-        {
-          "title": "Liverpool Injury Update: Iraola Reveals Positive News on Victor Munoz",
-          "source": "Yahoo Sports",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOZjIteHNNUnlRclFWSFdLR2hpMjN6TWpCUlZOb1B6dFZWWTJrWXlVQ3lLSWpiN1RRSXRXeXI0UGZBbU9TTUcyYW5DX1dnTGJQTUZSM3NvTWhHeExmbTdRenlid0M0WkVWTGxPODlWak9TSWd5ejd0N1hRaG51TjdSQzBsRkw1Y00wYWtZczdtNXQ5bXF5SnpfN1F6am0?oc=5",
-          "publishedAt": "2026-11-27T17:50:00.000Z",
-          "duration": {
-            "kind": "unknown",
-            "weeks": null
-          }
-        },
-        {
-          "title": "LIVERPOOL CLEAROUT SOON? + MUNOZ NOT RULED OUT FOR EVERTON! Liverpool FC Latest Transfer News",
-          "source": "OneFootball",
-          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPeV9vbDNNOXk3WFhrZGhwOGtpUnBTRnRrYWZQcnQyQVhBUjdNdFRQS2l2MGNjMG5XbXRmSi02QzZkak1DYUtNN0dFM1k4N1JuSTE0QmtaZ1ZldWpQMWlwY3hSaGwzUlBGM1ZLYjE1eHk3cG5FVnpaY3FsUU9XYWRQUjNBOFl5XzB6ejcxeGV6ME10RkhpZkdPWEM5S3VZbXh4azNDNXlpVXlfaFZRNHB2QU9hTVFlaUVQSGdZTnc2Y1hnQ1RiZ1B5LWJn?oc=5",
-          "publishedAt": "2026-11-28T21:49:53.000Z",
-          "duration": {
-            "kind": "unknown",
-            "weeks": null
-          }
-        }
-      ],
-      "basis": "Lesão de semanas (2 fontes): ausência estimada de 8 semanas — \"LIVERPOOL CLEAROUT SOON? + MUNOZ NOT RULED OUT FOR EVERTON! Liverpool FC Latest Transfer News\"."
     }
   ]
 }

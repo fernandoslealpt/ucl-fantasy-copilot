@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T10:29:00.211Z",
+  "generatedAt": "2026-12-11T05:57:06.568Z",
   "season": 2027,
   "gameday": 7,
   "targets": [
@@ -79,24 +79,24 @@
     {
       "gameday": 3,
       "model": {
-        "n": 796,
+        "n": 799,
         "mae": 1.95,
-        "rmse": 2.77,
+        "rmse": 2.76,
         "spearman": 0.39,
         "top20Actual": 6.7,
         "top50Actual": 5.18,
         "meanPred": 2.33,
-        "meanActual": 2.28
+        "meanActual": 2.27
       },
       "baseline": {
-        "n": 796,
-        "mae": 2.11,
+        "n": 799,
+        "mae": 2.1,
         "rmse": 3.25,
-        "spearman": 0.38,
+        "spearman": 0.39,
         "top20Actual": 4.4,
         "top50Actual": 4.06,
-        "meanPred": 2.26,
-        "meanActual": 2.28
+        "meanPred": 2.25,
+        "meanActual": 2.27
       },
       "population": "jogadores com minutos na jornada ou previsão ≥ 1 ponto"
     },
@@ -197,13 +197,13 @@
     "chosenScore": {
       "logLik": -1.673,
       "mae": 1.136,
-      "meanPred": 1.8,
+      "meanPred": 1.801,
       "meanActual": 1.737
     },
     "defaultScore": {
       "logLik": -1.69,
       "mae": 1.153,
-      "meanPred": 1.784,
+      "meanPred": 1.785,
       "meanActual": 1.737
     },
     "grid": [
@@ -241,7 +241,16 @@
           "prevWeight": 1
         },
         "logLik": -1.674,
-        "mae": 1.134
+        "mae": 1.135
+      },
+      {
+        "params": {
+          "sigma": 0.15,
+          "halfLifeDays": 365,
+          "prevWeight": 0.5
+        },
+        "logLik": -1.674,
+        "mae": 1.135
       },
       {
         "params": {
@@ -250,7 +259,7 @@
           "prevWeight": 0.5
         },
         "logLik": -1.674,
-        "mae": 1.138
+        "mae": 1.137
       },
       {
         "params": {
@@ -259,7 +268,7 @@
           "prevWeight": 0.25
         },
         "logLik": -1.674,
-        "mae": 1.137
+        "mae": 1.136
       },
       {
         "params": {
@@ -287,15 +296,6 @@
         },
         "logLik": -1.675,
         "mae": 1.14
-      },
-      {
-        "params": {
-          "sigma": 0.15,
-          "halfLifeDays": 180,
-          "prevWeight": 0.25
-        },
-        "logLik": -1.675,
-        "mae": 1.138
       }
     ]
   },
