@@ -1,27 +1,28 @@
 # UCL Fantasy — atualização de dados
 
-**Gerado:** sexta, 11/12, 05:57 (Lisboa) · **Jornada:** 7 (por jogar) · **Fecho da equipa:** terça, 19/01, 17:45
+**Gerado:** sexta, 11/12, 23:40 (Lisboa) · **Jornada:** 7 (por jogar) · **Fecho da equipa:** terça, 19/01, 17:45
 
 | Fonte | Estado | Pedidos | Registos | Último sucesso | Erro |
 |---|---|---|---|---|---|
-| uefaMatches | ✅ ok | 3 | 144 | sexta, 11/12, 05:57 |  |
-| uefaFantasy | ✅ ok | 1 | 1177 | sexta, 11/12, 05:57 |  |
-| uefaPlayerHistory | ✅ ok | 0 | 0 | sexta, 11/12, 05:57 |  |
-| uefaPrevSeason | ✅ ok | 0 | 1177 | sexta, 11/12, 05:57 |  |
-| uefaCoefficients | ✅ ok | 1 | 415 | sexta, 11/12, 05:57 |  |
+| uefaMatches | ✅ ok | 3 | 144 | sexta, 11/12, 23:40 |  |
+| uefaFantasy | ✅ ok | 1 | 1177 | sexta, 11/12, 23:40 |  |
+| uefaPlayerHistory | ✅ ok | 3 | 3 | sexta, 11/12, 23:40 |  |
+| uefaPrevSeason | ✅ ok | 0 | 1177 | sexta, 11/12, 23:40 |  |
+| uefaCoefficients | ✅ ok | 1 | 415 | sexta, 11/12, 23:40 |  |
 | clubElo | ❌ falhou | 2 | — | — | fetch failed (Connect Timeout Error (attempted address: api.clubelo.com:443, timeout: 10000ms)) |
-| googleNews | ✅ ok | 36 | 280 | sexta, 11/12, 05:57 |  |
-| uefaReads | ✅ ok | 1 | 12 | sexta, 11/12, 05:57 |  |
-| rotowire | ✅ ok | 1 | 0 | sexta, 11/12, 05:57 |  |
+| googleNews | ✅ ok | 36 | 280 | sexta, 11/12, 23:40 |  |
+| uefaReads | ✅ ok | 1 | 12 | sexta, 11/12, 23:40 |  |
+| rotowire | ✅ ok | 1 | 0 | sexta, 11/12, 23:40 |  |
 
 **Totais:** 1177 jogadores · 36 equipas (36 com coeficiente UEFA, 0 com Elo) · 144 jogos
-**Verificações:** pontos por jornada vs. feed oficial: 2986/3525 iguais · jogos do feed fantasy na API UEFA: 18/18
-**Histórico por jornada (oficial UEFA):** 1177/1177 jogadores · soma das jornadas = total em 1177/1177 · pedidos nesta execução: 0
+**Verificações:** pontos por jornada vs. feed oficial: 2985/3525 iguais · jogos do feed fantasy na API UEFA: 18/18
+**Histórico por jornada (oficial UEFA):** 1177/1177 jogadores · soma das jornadas = total em 1174/1177 · pedidos nesta execução: 3
 **Plano B (sem histórico oficial):** snapshots J4, J5, J6 · feed —
 
 ## Avisos
 
-- Pontos por jornada: 539/3525 diferem do valor oficial do feed
+- Pontos por jornada: 540/3525 diferem do valor oficial do feed
+- Histórico oficial: 3 jogadores cuja soma por jornada ≠ total
 
 ## Modelo xP v1.4.0 — próximas jornadas J7, J8
 
@@ -55,8 +56,8 @@
 | 13 | M. Hermoso | Roma | DEF | 4.9 | 5.2 | 10.4 | 2.11 | 78% | @ AEK Athens | média |
 | 14 | W. Pacho | Paris | DEF | 6.0 | 5.1 | 10.7 | 1.78 | 98% | @ Como | alta |
 | 15 | A. Ueda | Lille | FWD | 6.9 | 5.1 | 8.4 | 1.22 | 68% | vs S. Bratislava | média |
-| 16 | E. Fernández | Man City | MID | 7.5 | 5.1 | 9.4 | 1.25 | 89% | @ Lens | alta |
-| 17 | N. Tresoldi | Club Brugge | FWD | 7.3 | 5.1 | 11.0 | 1.51 | 89% | @ Stuttgart | alta |
+| 16 | N. Tresoldi | Club Brugge | FWD | 7.3 | 5.1 | 11.0 | 1.51 | 89% | @ Stuttgart | alta |
+| 17 | E. Fernández | Man City | MID | 7.5 | 5.1 | 9.4 | 1.25 | 89% | @ Lens | alta |
 | 18 | Bruno Fernandes | Man Utd | MID | 9.1 | 5.1 | 10.3 | 1.14 | 87% | vs Bayern München | alta |
 | 19 | D. Sánchez | Galatasaray | DEF | 4.8 | 5.0 | 8.1 | 1.68 | 97% | vs Feyenoord | alta |
 | 20 | D. Malen | Roma | FWD | 6.9 | 4.9 | 9.7 | 1.40 | 63% | @ AEK Athens | média |
@@ -78,7 +79,7 @@
 | 11 | Raphinha | Barcelona | MID | 9.7 | 41 | 7 (J6) | 306 | 47 | disponível | J7 @ Sporting CP · quarta, 20/01, 20:00 |
 | 12 | Vitinha | Paris | MID | 7.7 | 41 | 5 (J6) | 524 | 21 | disponível | J7 @ Como · quarta, 20/01, 20:00 |
 | 13 | M. Greenwood | Fenerbahçe | MID | 7.5 | 40 | 11 (J6) | 495 | 4 | disponível | J7 vs Villarreal · quarta, 20/01, 17:45 |
-| 14 | Fabián Ruiz | Paris | MID | 7.1 | 40 | 3 (J5) | 444 | 4 | fora | J7 @ Como · quarta, 20/01, 20:00 |
+| 14 | Fabián Ruiz | Paris | MID | 7.1 | 40 | 3 (J5) | 444 | 3 | fora | J7 @ Como · quarta, 20/01, 20:00 |
 | 15 | T. Douvikas | Como | FWD | 6.9 | 40 | 1 (J6) | 366 | 9 | disponível | J7 vs Paris · quarta, 20/01, 20:00 |
 
 ## Equipas mais fortes (top 10)
@@ -98,12 +99,12 @@
 
 <details><summary>Valores de estado no feed</summary>
 
-- 859 × pStatus=∅ · qStatus=∅ · trained=In contention to start next game
+- 882 × pStatus=∅ · qStatus=∅ · trained=In contention to start next game
 - 125 × pStatus=NIS · qStatus=∅ · trained=∅
-- 96 × pStatus=I · qStatus=∅ · trained=Unlikely to start next game
+- 95 × pStatus=I · qStatus=∅ · trained=Unlikely to start next game
 - 52 × pStatus=∅ · qStatus=∅ · trained=∅
-- 28 × pStatus=D · qStatus=∅ · trained=In contention to start next game
-- 16 × pStatus=∅ · qStatus=∅ · trained=Unlikely to start next game
+- 15 × pStatus=∅ · qStatus=∅ · trained=Unlikely to start next game
+- 7 × pStatus=D · qStatus=∅ · trained=In contention to start next game
 - 1 × pStatus=U · qStatus=∅ · trained=Unlikely to start next game
 
 </details>

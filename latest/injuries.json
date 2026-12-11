@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T05:57:06.568Z",
+  "updatedAt": "2026-12-11T23:40:26.829Z",
   "injuries": [
     {
       "playerId": "250162177",
@@ -62,9 +62,19 @@
             "kind": "long",
             "weeks": 26
           }
+        },
+        {
+          "title": "Alidu Seidu recalls emotional moment after Desire Doue’s ACL injury",
+          "source": "GhanaSoccernet",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQeTJBM21kLU0xRVBhTlMyQUh3OGNmbGpEeGZIckhpWkZYUXpMUXQwalMyV2pFMjExMUlPTlpEN0g4VERUa2RwcFE3NWd1SDRVRzBIMkhVYjhqVUlQdHU1ZklKRlhzSXlSeHRWYk82Z1RsM1o3R3d3bUJXMUQwRWl3X1d4WVhFbGN4dmwxSk52R3QzYlRTZFBuOFgxN0Jnbl9h?oc=5",
+          "publishedAt": "2026-12-11T15:44:02.000Z",
+          "duration": {
+            "kind": "long",
+            "weeks": 26
+          }
         }
       ],
-      "basis": "Lesão longa (5 fontes): ausência estimada de 6 meses — \"Official | PSG’s Désiré Doué undergoes successful ACL operation\"."
+      "basis": "Lesão longa (6 fontes): ausência estimada de 6 meses — \"Alidu Seidu recalls emotional moment after Desire Doue’s ACL injury\"."
     },
     {
       "playerId": "250203207",
@@ -171,10 +181,10 @@
       "name": "K. Laimer",
       "teamId": "50037",
       "teamName": "Bayern München",
-      "since": "2026-11-29T12:45:33.000Z",
+      "since": "2026-11-29T13:04:14.000Z",
       "severity": "long",
       "status": "confirmed",
-      "expectedBack": "2027-02-28T12:45:33.000Z",
+      "expectedBack": "2027-02-28T13:04:14.000Z",
       "assumed": false,
       "outUntilGameday": 8,
       "evidence": [
@@ -240,7 +250,7 @@
           }
         }
       ],
-      "basis": "Lesão longa (7 fontes): ausência indicada de 13 semanas — \"Christoph Freund provides injury timeline for Bayern Munich’s Konrad Laimer\"."
+      "basis": "Lesão longa (6 fontes): ausência indicada de 13 semanas — \"Christoph Freund provides injury timeline for Bayern Munich’s Konrad Laimer\"."
     },
     {
       "playerId": "250176450",
@@ -425,10 +435,10 @@
       "name": "Pedri",
       "teamId": "50080",
       "teamName": "Barcelona",
-      "since": "2026-12-06T13:19:29.000Z",
+      "since": "2026-12-06T20:35:40.000Z",
       "severity": "long",
       "status": "confirmed",
-      "expectedBack": "2027-05-09T13:19:29.000Z",
+      "expectedBack": "2027-05-09T20:35:40.000Z",
       "assumed": false,
       "outUntilGameday": 8,
       "evidence": [
@@ -494,7 +504,7 @@
           }
         }
       ],
-      "basis": "Lesão longa (4 fontes): ausência indicada de 5 meses — \"Flick tells Barcelona players to be honest after Pedri adductor injury\"."
+      "basis": "Lesão longa (3 fontes): ausência indicada de 5 meses — \"Flick tells Barcelona players to be honest after Pedri adductor injury\"."
     },
     {
       "playerId": "250089228",
@@ -522,71 +532,40 @@
       "basis": "Possível lesão longa (1 fonte): ausência estimada de 6 meses — \"The worst-case scenario for Leao at Galatasaray has come true! He’s out for the rest of the season, and his return is uncertain\"."
     },
     {
-      "playerId": "250091199",
-      "name": "A. Bastoni",
-      "teamId": "50138",
-      "teamName": "Inter",
-      "since": "2026-11-27T13:56:00.000Z",
-      "severity": "weeks",
+      "playerId": "250132829",
+      "name": "Rodrygo",
+      "teamId": "50051",
+      "teamName": "Real Madrid",
+      "since": "2026-12-11T19:06:17.000Z",
+      "severity": "long",
       "status": "confirmed",
-      "expectedBack": "2026-12-18T13:56:00.000Z",
+      "expectedBack": "2027-09-10T19:06:17.000Z",
       "assumed": false,
-      "outUntilGameday": 6,
+      "outUntilGameday": 8,
       "evidence": [
         {
-          "title": "Official: Inter provide Bastoni injury update as recovery time revealed",
-          "source": "Yahoo",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOcEc5U0FHaG8zcmU0dGdIMUVUWHVqMWtucWVGNU9BMDhHenpXUFFlVjZDeFVhalY1ZkZCNTBaZThIN1k3NW44M2RYV25iRFlaaktmbGxqRWVWc0VYcDZqSXhMYVFNM2dnQ0lOSmE3MUNDeXdMTTdtYTh3aDEwVXBseWdLbWY1THZvYVR0SnJhQQ?oc=5",
-          "publishedAt": "2026-11-27T13:56:00.000Z",
+          "title": "When will Rodrygo play for Real Madrid again after his serious knee injury",
+          "source": "Demócrata",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOUDlzRTA1ZE9YUk92OWliaFd3YVFVWjJlWkpLUFdaOXNEM2VnTkJsbzVTNUxVZ05JN1BhRFhmYVZrRTA5TzVYZWJDbXVQSzFMS3RaWGZHVlRWRlY2dGhzc01lZWIwRFk1aEVVTncxRHB0YW1TTy1iRkYwLWFDM0VSNEI5SXdSNXZtVm54LTRCVFhSNnBySWkwZldVMG1ycFlwNWFQSGxaQnJfZnRyS2040gG0AUFVX3lxTE5LLWNadnlDZjl5eVRPUkFETXlHek4tMGdSMjNRLXhjNndIWWtQbGx5TkZ3Wm45QmM2cE5BUE11MGxKZm1GMWRndjJodHZkMF9oaFhFZUV0VF9zTVdtcDVCeU5xRFpWbXlVWnNwc2Viekk5cWl4R0Frdjl3eDk3M1BCMGl6dHlGdkIzbUxVQXk4aHRzRk5kMnVPb25NMkhqT29lc0Nlb0pBWEo4cnYyV3g4clNTSw?oc=5",
+          "publishedAt": "2026-12-11T19:06:17.000Z",
           "duration": {
             "kind": "unknown",
             "weeks": null
           }
         },
         {
-          "title": "Alessandro Bastoni: quadriceps injury and three weeks out",
-          "source": "Tu Futbolero",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPdHYxb3h5LUVNUkFJR0pQOE1DM3hPSHJZRnhRSFBlcXRTVlAwamgtRF91NU1aMHJIaERlS0w0NUR2cE43a2Q0MWV1ZDczR3Z4ckMza193NHp1WUktWUtwTUx2M0M3QnFLQjV5YVBMR25yRHY3cllfRnRLNXRRWGJXa3oyZXdaMzhHSWhxNktENDduNC02QWhqZXpYLVFLM2pJ?oc=5",
-          "publishedAt": "2026-11-27T13:57:58.000Z",
+          "title": "Rodrygo trains with Real Madrid 9 months after knee injury",
+          "source": "NEWS.am Sport",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPZEEtZHEwRDdRSlczSXB2cnRLU25UT1ZKTnVNSnNnLXJjT1hCMUMtYXRVN2tOd09lU2phLUQwZ0hBWDM0NE9hODUzemZKcjJpTkxVeng1cXFRem5VQ3c0dFI2MEJfcXNtYUN2UXpCQ0tTR0FFWk9FOE5oQmdMSFYxSy04NlZ1dnRQY0I4S2lrbVBoQkxacmxka0VHTFlLQ21oSDB3?oc=5",
+          "publishedAt": "2026-12-11T20:59:15.000Z",
           "duration": {
-            "kind": "weeks",
-            "weeks": 3,
+            "kind": "long",
+            "weeks": 39,
             "explicit": true
-          }
-        },
-        {
-          "title": "Inter confirms Alessandro Bastoni's injury: Defender to be out for 20 days",
-          "source": "Dukagjini - Lajmet e fundit",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQalBsZl84Tjg5RlJaS202dDU4Uk94c0xZVU5zVlhsd0RIbUR5cFoyZWNkdWVfTTJIN25nZ0hpUW1vSmNjREVLX2hIUVlTS0dWZmZfN2dLSzU2cmdtYVp1Nks2MlFjMHJTVzYwdFpNcUZQek5sdGxVS18xN0paVlhTcXM4SjhGbHc0dkt0LTJ0ZjBhMXVxUFg1ekZMd2k?oc=5",
-          "publishedAt": "2026-11-27T15:10:22.000Z",
-          "duration": {
-            "kind": "days",
-            "weeks": 2.9,
-            "explicit": true
-          }
-        },
-        {
-          "title": "Bastoni out for Frosinone and Torino, Lecce is the target",
-          "source": "Tu Futbolero",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPLTZkU2tOVUxSRVRMSVNVbVk4X2tnb0R5UWcyUDhZcm1ldXZMZGl5dDJfTGd0OVV2LVIzWmlQaThoRkx1LWhHX1FUNDR5UlRRYmF6STduc0c4UW5iR21QYnU1aU5hRk5OVW1IODhSblBkb29DZlBNd0xTRWJZS2w5VXpud2ROLUctNnB5UGZ4TkhGQjhEVVlHdG82MWpGOW52?oc=5",
-          "publishedAt": "2026-12-03T12:05:09.000Z",
-          "duration": {
-            "kind": "unknown",
-            "weeks": null
-          }
-        },
-        {
-          "title": "Mancini to watch seven players in Frosinone-Inter, with Bastoni out injured",
-          "source": "懂球帝",
-          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBDUTY5bXNSUlpUaXpsRE95S0F4RloxUDNScERxT3c3cGZpTnRybmJ2SnJmaGNKbk5nWHZwSmlWRV92eG1VQ28waTZHcjdnYU0?oc=5",
-          "publishedAt": "2026-12-05T06:19:00.000Z",
-          "duration": {
-            "kind": "unknown",
-            "weeks": null
           }
         }
       ],
-      "basis": "Lesão de semanas (4 fontes): ausência indicada de 3 semanas — \"Mancini to watch seven players in Frosinone-Inter, with Bastoni out injured\"."
+      "basis": "Lesão longa (2 fontes): ausência indicada de 9 meses — \"Rodrygo trains with Real Madrid 9 months after knee injury\"."
     },
     {
       "playerId": "250188223",
@@ -835,6 +814,32 @@
         }
       ],
       "basis": "Lesão de semanas (6 fontes): ausência estimada de 8 semanas — \"Villarreal blast 'false' claims that former Arsenal record signing Nicolas Pepe required eye surgery after watching solar eclipse\"."
+    },
+    {
+      "playerId": "250173127",
+      "name": "T. Buchanan",
+      "teamId": "70691",
+      "teamName": "Villarreal",
+      "since": "2026-12-11T16:54:00.000Z",
+      "severity": "weeks",
+      "status": "suspected",
+      "expectedBack": "2027-01-08T16:54:00.000Z",
+      "assumed": false,
+      "outUntilGameday": 6,
+      "evidence": [
+        {
+          "title": "Villarreal's Tajon Buchanan Out for Several Weeks With Right Hamstring Injury",
+          "source": "Wisevoter",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPRGJYNUwxV3RaU1FQVjR5TTNmSEtiNmJZeHAtVkNabFdvT0k0S2xEcTRDRkxybUVMSlB3ZkdRX1ZnQUJfOFFNTlNYVGxjOTlia0NjQzl1cGJrV0tNTV96MUxDUzB1ZUEtNFE3UzJaQTVLRUFtOEVUZXlfeWdmM1REQ0w2QQ?oc=5",
+          "publishedAt": "2026-12-11T16:54:00.000Z",
+          "duration": {
+            "kind": "weeks",
+            "weeks": 4,
+            "explicit": true
+          }
+        }
+      ],
+      "basis": "Possível lesão de semanas (1 fonte): ausência indicada de 4 semanas — \"Villarreal's Tajon Buchanan Out for Several Weeks With Right Hamstring Injury\"."
     }
   ]
 }
