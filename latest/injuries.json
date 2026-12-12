@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T23:40:26.829Z",
+  "updatedAt": "2026-12-12T14:53:45.348Z",
   "injuries": [
     {
       "playerId": "250162177",
@@ -265,17 +265,6 @@
       "outUntilGameday": 8,
       "evidence": [
         {
-          "title": "‘We can’t risk losing him for two or three months’ - Hansi Flick discusses Lamine Yamal’s injury at Barcelona",
-          "source": "Barca Blaugranes",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNY1docE9UU0xNY29IdDZveXhUWTNrUVlVMnBSd214ZldwdXd5WVFtRVdNWlkyZjdKQ3lsa290cGcwUzZ2SHR1QnpucUluc2N5LS1PaVJBUlEtbEhXelBPY3hvdkNkWDQ2RFZjSEZWUUppUnoxZFZJdmhHcFV1bDk3dXFCY280WGRlc0R1ZHZHYjJaY05yd3FjWHFsX25SS3NENl9JR09oWFVFRTBtRDkw?oc=5",
-          "publishedAt": "2026-12-04T14:00:00.000Z",
-          "duration": {
-            "kind": "long",
-            "weeks": 13,
-            "explicit": true
-          }
-        },
-        {
           "title": "When will Lamine Yamal return for Barcelona? Hansi Flick details latest injury news for Ballon d'Or finalist",
           "source": "NBC Sports",
           "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQQ05aVDFlZlJYRWhCZ0taaDE0dDhqSGdyd2I4S1VTejdTSTdDMkxNU0ltQ29oNGIzVUFqUGFWSnFKal82NktfbDVTTUdsNmlISnhyV1p5UFlwazBZamMzUXNOaHlSVllqU3VsVlVzS2gwNVhDa3BzTWw2QlI0bGJqVHlraG9KcnJkNklsRXVnMXVGajVZdDhZSXQzZ0FIVWJ5TmJxQzNkSmtCSUJoMDV5XzYtV004MHR0NHl6cWFrSDRqalVMQ1F2LW5UVFJtS2NpRU55Q1U0UmVNSE1T?oc=5",
@@ -324,9 +313,19 @@
             "kind": "unknown",
             "weeks": null
           }
+        },
+        {
+          "title": "Yamal's injury and a warning about a gem being over-exploited.",
+          "source": "Vietnam.vn",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNTFcxYXFrZ2otWGlJYS1fN3BpZ0s2TmV0LTQzTUtaT2lGU3NJYnEzel9DMWE1ZjJEX0hyek1CbmE2Y1pUVUJnV3JOZG9XOVFPUWY4ckMtWjBjbjZDX1A5cUNITl90QjFqUVI3anctY1lBN09WUUNYSUdueTg5ZWwxLVJfaDRjOW05bXJKOHJfYkQxN0dSU0xRODhkUjVxdzBjUGc?oc=5",
+          "publishedAt": "2026-12-12T14:45:47.000Z",
+          "duration": {
+            "kind": "unknown",
+            "weeks": null
+          }
         }
       ],
-      "basis": "Lesão longa (6 fontes): ausência indicada de 13 semanas — \"Lamine Yamal turns Barcelona injury frustration into a hilarious moment with sarcastic Camp Nou joke\"."
+      "basis": "Lesão longa (7 fontes): ausência indicada de 13 semanas — \"Yamal's injury and a warning about a gem being over-exploited.\"."
     },
     {
       "playerId": "250201740",
@@ -568,6 +567,31 @@
       "basis": "Lesão longa (2 fontes): ausência indicada de 9 meses — \"Rodrygo trains with Real Madrid 9 months after knee injury\"."
     },
     {
+      "playerId": "250188246",
+      "name": "Tiago Santos",
+      "teamId": "75797",
+      "teamName": "Lille",
+      "since": "2026-12-12T13:28:25.000Z",
+      "severity": "long",
+      "status": "suspected",
+      "expectedBack": "2027-06-12T13:28:25.000Z",
+      "assumed": true,
+      "outUntilGameday": 8,
+      "evidence": [
+        {
+          "title": "Tiago Santos ruled out for the rest of the season at Lille",
+          "source": "Tu Futbolero",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOU1loOHQ1WHNUX2JEV0NnX2o4cHRYT2lDVklBSjFsNzdPSm9TWnZ5b3ZlUWJ2c1ROOWdWMmxiTTM0QUpyc2pZam95V00wSnNQVlFHWjRfOU01b042RVlxU2RKVHY2Z1JQRHZSM2NTUHpveVg2dEcwa0NPMnpsS0xZSVFab2swRW5xeVN3bUluWjFoOWFzYnlZZV9PRzRjVDJTUHhR?oc=5",
+          "publishedAt": "2026-12-12T13:28:25.000Z",
+          "duration": {
+            "kind": "long",
+            "weeks": 26
+          }
+        }
+      ],
+      "basis": "Possível lesão longa (1 fonte): ausência estimada de 6 meses — \"Tiago Santos ruled out for the rest of the season at Lille\"."
+    },
+    {
       "playerId": "250188223",
       "name": "Carlos Augusto",
       "teamId": "50138",
@@ -739,6 +763,62 @@
         }
       ],
       "basis": "Lesão de semanas (2 fontes): ausência indicada de 5 semanas — \"Giovani Lo Celso injury keeps Real Betis midfielder out\"."
+    },
+    {
+      "playerId": "250075982",
+      "name": "G. Mancini",
+      "teamId": "50137",
+      "teamName": "Roma",
+      "since": "2026-12-11T21:27:36.000Z",
+      "severity": "weeks",
+      "status": "confirmed",
+      "expectedBack": "2027-02-05T21:27:36.000Z",
+      "assumed": true,
+      "outUntilGameday": 8,
+      "evidence": [
+        {
+          "title": "Roma defender Gianluca Mancini set to miss out on Derby della Capitale after being ruled out due to injury",
+          "source": "Get Italian Football News",
+          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOQk01dXpPVW1BQVJpRjRDVlNTUHowMnpjLU5GM3FhU04tQjd4SEMzVVE3YU9MaGNqX3RGM2FPcHNBQ2RHRDJMbm1CWFdLZjl4YkF5eWRid2hnOXgxdmFiYy01cWZwRkx2dXFPc1h1WHlpeHlxZUFnZS1ra0Y5S0l3UkZTei1Jd1l5TjlDeTJPV0JSVUEtcXBzaEY4N1c1dWRMekpreDBYRThzd2cwNHZZZzdpeXJoTjQ1WkNxa1FTZmRxRGlKeTVMLVJMZFp6LXprNWhpYno5R1lfVEppNE1MbVcyVQ?oc=5",
+          "publishedAt": "2026-12-11T21:27:36.000Z",
+          "duration": {
+            "kind": "unknown",
+            "weeks": null
+          }
+        },
+        {
+          "title": "Zaccagni fires up Lazio for record-grossing derby as Roma lose Mancini to ankle injury",
+          "source": "懂球帝",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE94NVYzcDNMQXVNVl9XRTVNaGtjRWZ4RWIzVHNOdEd4R3VfaThtVGEySjFxUlpSSU5IUFpydWxSV05aRVlNY0R5Z2lILWMzQzA?oc=5",
+          "publishedAt": "2026-12-12T00:02:00.000Z",
+          "duration": {
+            "kind": "unknown",
+            "weeks": null
+          }
+        },
+        {
+          "title": "Mancini set to miss 45 days with injury",
+          "source": "RomaPress",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9PMTUyRU0zenlpT3FqNVFwZThPRFJPOFF0ZmVRR1ZOcUFEdjhKcEZOeXJ1NFhGOEtiQjMxLW9pNE1ETGpJbV9EdVVNYkEwRE8yLXRCYWhMN1ZMYjY2R1hoSTZ5dUpDZTZHd3FZeDV4cw?oc=5",
+          "publishedAt": "2026-12-12T11:14:33.000Z",
+          "duration": {
+            "kind": "days",
+            "weeks": 6.4,
+            "explicit": true
+          }
+        },
+        {
+          "title": "Mancini avoids surgery, Roma hope for a January return",
+          "source": "Tu Futbolero",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPTF9NYWRCU1M0d3hjY2ZWekMyVF9yRWVUT3NYMVp1MUtlQmlhVENSam1lMjdPcm9CLWVXVDFMME1hak1IVHB5c2Q1cVgwbkxRVFNUQkVnWFhvc1hFWVNxQzNNUEFQNzBkUTU0WW45N21PYkRvTXZfNjlrODVlWG9RVVEtbDFGajZWZEtGQXh4VjhtbHJoSE5JZVFkWGw?oc=5",
+          "publishedAt": "2026-12-12T11:41:10.000Z",
+          "duration": {
+            "kind": "weeks",
+            "weeks": 8
+          }
+        }
+      ],
+      "basis": "Lesão de semanas (4 fontes): ausência estimada de 8 semanas — \"Mancini avoids surgery, Roma hope for a January return\"."
     },
     {
       "playerId": "250106003",
