@@ -1,18 +1,18 @@
 # UCL Fantasy — atualização de dados
 
-**Gerado:** domingo, 13/12, 06:28 (Lisboa) · **Jornada:** 7 (por jogar) · **Fecho da equipa:** terça, 19/01, 17:45
+**Gerado:** domingo, 13/12, 23:52 (Lisboa) · **Jornada:** 7 (por jogar) · **Fecho da equipa:** terça, 19/01, 17:45
 
 | Fonte | Estado | Pedidos | Registos | Último sucesso | Erro |
 |---|---|---|---|---|---|
-| uefaMatches | ✅ ok | 3 | 144 | domingo, 13/12, 06:28 |  |
-| uefaFantasy | ✅ ok | 1 | 1177 | domingo, 13/12, 06:28 |  |
-| uefaPlayerHistory | ✅ ok | 0 | 0 | domingo, 13/12, 06:28 |  |
-| uefaPrevSeason | ✅ ok | 0 | 1177 | domingo, 13/12, 06:28 |  |
-| uefaCoefficients | ✅ ok | 1 | 415 | domingo, 13/12, 06:28 |  |
+| uefaMatches | ✅ ok | 3 | 144 | domingo, 13/12, 23:52 |  |
+| uefaFantasy | ✅ ok | 1 | 1177 | domingo, 13/12, 23:52 |  |
+| uefaPlayerHistory | ✅ ok | 0 | 0 | domingo, 13/12, 23:52 |  |
+| uefaPrevSeason | ✅ ok | 0 | 1177 | domingo, 13/12, 23:52 |  |
+| uefaCoefficients | ✅ ok | 1 | 415 | domingo, 13/12, 23:52 |  |
 | clubElo | ❌ falhou | 2 | — | — | fetch failed (Connect Timeout Error (attempted address: api.clubelo.com:443, timeout: 10000ms)) |
-| googleNews | ✅ ok | 36 | 278 | domingo, 13/12, 06:28 |  |
-| uefaReads | ✅ ok | 1 | 12 | domingo, 13/12, 06:28 |  |
-| rotowire | ✅ ok | 1 | 0 | domingo, 13/12, 06:28 |  |
+| googleNews | ✅ ok | 36 | 273 | domingo, 13/12, 23:52 |  |
+| uefaReads | ✅ ok | 1 | 12 | domingo, 13/12, 23:52 |  |
+| rotowire | ✅ ok | 1 | 0 | domingo, 13/12, 23:52 |  |
 
 **Totais:** 1177 jogadores · 36 equipas (36 com coeficiente UEFA, 0 com Elo) · 144 jogos
 **Verificações:** pontos por jornada vs. feed oficial: 2985/3525 iguais · jogos do feed fantasy na API UEFA: 18/18
@@ -53,8 +53,8 @@
 | 10 | A. Grimaldo | Atleti | DEF | 5.6 | 5.5 | 11.6 | 2.07 | 94% | @ Bodø/Glimt | alta |
 | 11 | Jude Bellingham | Real Madrid | MID | 8.6 | 5.5 | 9.3 | 1.08 | 73% | vs LASK | média |
 | 12 | Alexsandro | Lille | DEF | 4.7 | 5.3 | 8.9 | 1.90 | 75% | vs S. Bratislava | média |
-| 13 | M. Hermoso | Roma | DEF | 4.9 | 5.2 | 10.4 | 2.11 | 78% | @ AEK Athens | média |
-| 14 | W. Pacho | Paris | DEF | 6.0 | 5.1 | 10.7 | 1.78 | 98% | @ Como | alta |
+| 13 | W. Pacho | Paris | DEF | 6.0 | 5.2 | 10.7 | 1.78 | 98% | @ Como | alta |
+| 14 | M. Hermoso | Roma | DEF | 4.9 | 5.2 | 10.4 | 2.11 | 78% | @ AEK Athens | média |
 | 15 | N. Tresoldi | Club Brugge | FWD | 7.3 | 5.1 | 11.0 | 1.51 | 89% | @ Stuttgart | alta |
 | 16 | A. Ueda | Lille | FWD | 6.9 | 5.1 | 8.4 | 1.22 | 68% | vs S. Bratislava | média |
 | 17 | E. Fernández | Man City | MID | 7.5 | 5.1 | 9.4 | 1.25 | 89% | @ Lens | alta |
@@ -76,7 +76,7 @@
 | 8 | A. Batrakov | Galatasaray | MID | 4.9 | 42 | 8 (J6) | 436 | 4 | disponível | J7 vs Feyenoord · terça, 19/01, 17:45 |
 | 9 | Carlos Augusto | Inter | DEF | 4.5 | 42 | 8 (J5) | 353 | 7 | fora | J7 vs Liverpool · terça, 19/01, 20:00 |
 | 10 | L. Yamal | Barcelona | MID | 10.2 | 41 | 8 (J4) | 360 | 29 | fora | J7 @ Sporting CP · quarta, 20/01, 20:00 |
-| 11 | Raphinha | Barcelona | MID | 9.7 | 41 | 7 (J6) | 306 | 47 | disponível | J7 @ Sporting CP · quarta, 20/01, 20:00 |
+| 11 | Raphinha | Barcelona | MID | 9.7 | 41 | 7 (J6) | 306 | 48 | disponível | J7 @ Sporting CP · quarta, 20/01, 20:00 |
 | 12 | Vitinha | Paris | MID | 7.7 | 41 | 5 (J6) | 524 | 21 | disponível | J7 @ Como · quarta, 20/01, 20:00 |
 | 13 | M. Greenwood | Fenerbahçe | MID | 7.5 | 40 | 11 (J6) | 495 | 4 | disponível | J7 vs Villarreal · quarta, 20/01, 17:45 |
 | 14 | Fabián Ruiz | Paris | MID | 7.1 | 40 | 3 (J5) | 444 | 3 | fora | J7 @ Como · quarta, 20/01, 20:00 |

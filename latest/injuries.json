@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T06:28:50.598Z",
+  "updatedAt": "2026-12-13T23:52:23.490Z",
   "injuries": [
     {
       "playerId": "250162177",
@@ -175,82 +175,6 @@
         }
       ],
       "basis": "Possível lesão longa (1 fonte): ausência estimada de 6 meses — \"Good News for PSG as Khvicha Kvaratskhelia Recovers From ACL\"."
-    },
-    {
-      "playerId": "250065413",
-      "name": "K. Laimer",
-      "teamId": "50037",
-      "teamName": "Bayern München",
-      "since": "2026-11-29T13:04:14.000Z",
-      "severity": "long",
-      "status": "confirmed",
-      "expectedBack": "2027-02-28T13:04:14.000Z",
-      "assumed": false,
-      "outUntilGameday": 8,
-      "evidence": [
-        {
-          "title": "Konrad Laimer expected to be out for three months",
-          "source": "Get German Football News",
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5UN2t5bUdDZU54Zjl1SGxFWXhqSlJrVW56RFNBZlk4dXVsd2gyVHdmR2hLTGNvY2ZkWGhEclkzaktaSDZyTUdreUVqQWhqNEJvRVpkQ3BuTkthUUJXR2hJd3JwSFN3SWF4VXlxYlZBMFgtTXJ2YzNnNTRyV1g?oc=5",
-          "publishedAt": "2026-11-29T13:04:14.000Z",
-          "duration": {
-            "kind": "long",
-            "weeks": 13,
-            "explicit": true
-          }
-        },
-        {
-          "title": "Konrad Laimer faces surgery in fresh blow for Bayern",
-          "source": "KarloBag.eu",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQSXNuUGpWSEw5VWNZcEQ1NVA4d1RtRWVjNWZIaVQ4WlNEb1hraEJ6Tl9jNVhVVXBYaUZwcmxBRkhvTUNNcG02MzIxWHhCNkdZZnNndndlMGdnSUs5cnFSQUxCRFRJVWtFUjkxWWNoeUlZaFczZ1lyOVV5bXltUE91SU9ZZ21yNThoRkY1Q1N2NzA2aGNTNUMxb0hVZ21EcFpkczhWdk93RWZWZWhEWnlwS3R3alFGN1hT?oc=5",
-          "publishedAt": "2026-11-29T13:30:40.000Z",
-          "duration": {
-            "kind": "weeks",
-            "weeks": 8
-          }
-        },
-        {
-          "title": "Bayern suffer fresh injury blow as Laimer requires surgery",
-          "source": "BeSoccer Livescore",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPU3ZpMDFlQW9EY3E2ajh1emxtY0Voa24xUnpzRzJuNkR0bGZmTWVCYVBKUFVYSFhRSXFsaTRYWFJjZFJKaktWRGRySjNLVlF0YXRNc2U1aVktem85SXduRHpualR3TlVGYmlreVZFajZRUzJ5dHdobU9WNzV0V0xVZTlwbXpoaU14ci1oRHdKUElQclk3UHpnS1kzYw?oc=5",
-          "publishedAt": "2026-11-29T13:33:15.000Z",
-          "duration": {
-            "kind": "weeks",
-            "weeks": 8
-          }
-        },
-        {
-          "title": "Successful surgery for Konrad Laimer",
-          "source": "FC Bayern",
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5PUVNVWGhSdVJjTkJkbWFQbzBMbDRJMmtvTm5qbHZXYWRPdWNBTzM0Y3ppay1Fc3N2R3hFbi1aZWd0SC1nMVJoYUUwQU5QWUpodWZJME5BYXRzZnE0YjF5Y21kSS1XYmVyclJrWjRLSkJBRWRVeVljNjBmUkpGZw?oc=5",
-          "publishedAt": "2026-11-29T15:32:22.000Z",
-          "duration": {
-            "kind": "weeks",
-            "weeks": 8
-          }
-        },
-        {
-          "title": "Bayern's Konrad Laimer needs surgery after ankle tendon dislocation",
-          "source": "懂球帝",
-          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1kQTU4Y0RaV1lmR19ER2hKRThWMWstRnVjSnNoUHZMV3c3cEtuMFpZYl9BRU1MMDRMSWY3TWR0LU9EOVhhbHgzd193V3Z2U00?oc=5",
-          "publishedAt": "2026-11-29T23:33:00.000Z",
-          "duration": {
-            "kind": "weeks",
-            "weeks": 8
-          }
-        },
-        {
-          "title": "Christoph Freund provides injury timeline for Bayern Munich’s Konrad Laimer",
-          "source": "Bavarian Football Works",
-          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPaEVfeGtTaEhLSjkxS2d4UDhPZFdDajVXREI0X1RYNm1NQTZySGRGUFVmZUNib2x5bk1sT2oxcWw4UEZuZF8tZHktenZjZEwxQTBKMk1PZUZ6cTJSZXR1eUh6Z21IZEhSQ01kMzFrdXphbDlRcXI0SS0xekxyWENMSWp5M0hiaFNQaDBIdV80R0RjMzk3QlJRYkdudlVDUVFYQ21wU1BQWDV0UkgwV0Vxc3BIbEVVNXJ3dzMtQ1ZzTjUwd09OaVkzcHA4Z3JDOTdRQmtBbWUtRmlKbFZjRVJzVV9B?oc=5",
-          "publishedAt": "2026-12-11T00:30:00.000Z",
-          "duration": {
-            "kind": "unknown",
-            "weeks": null
-          }
-        }
-      ],
-      "basis": "Lesão longa (6 fontes): ausência indicada de 13 semanas — \"Christoph Freund provides injury timeline for Bayern Munich’s Konrad Laimer\"."
     },
     {
       "playerId": "250201740",
@@ -845,6 +769,31 @@
         }
       ],
       "basis": "Possível lesão de semanas (1 fonte): ausência indicada de 4 semanas — \"Villarreal's Tajon Buchanan Out for Several Weeks With Right Hamstring Injury\"."
+    },
+    {
+      "playerId": "250132987",
+      "name": "V. Osimhen",
+      "teamId": "50067",
+      "teamName": "Galatasaray",
+      "since": "2026-12-13T12:26:23.000Z",
+      "severity": "weeks",
+      "status": "suspected",
+      "expectedBack": "2027-02-07T12:26:23.000Z",
+      "assumed": true,
+      "outUntilGameday": 8,
+      "evidence": [
+        {
+          "title": "Victor Osimhen returns to Istanbul after knee surgery",
+          "source": "Tu Futbolero",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNOENvdDkzanVvSlFROHRsMGlIWEI5OVRtMzZ2Y0lab0pfT0Fqck82X1g3ZXU0SG94T1Ytdy1JR1BiMkJxYmEtdjBobEFiRVVOQ0loMzVyVWR5OGxyWDdFNktWbWptYmxLLXZvVmxZdTh3dEw2UUc0Y0tnbldZYXQzVlNodGZBVk5SNXdBTTZfSzA5S3hVRVFXc2N5M1U?oc=5",
+          "publishedAt": "2026-12-13T12:26:23.000Z",
+          "duration": {
+            "kind": "weeks",
+            "weeks": 8
+          }
+        }
+      ],
+      "basis": "Possível lesão de semanas (1 fonte): ausência estimada de 8 semanas — \"Victor Osimhen returns to Istanbul after knee surgery\"."
     }
   ]
 }
