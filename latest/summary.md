@@ -1,18 +1,18 @@
 # UCL Fantasy — atualização de dados
 
-**Gerado:** sábado, 12/12, 14:53 (Lisboa) · **Jornada:** 7 (por jogar) · **Fecho da equipa:** terça, 19/01, 17:45
+**Gerado:** domingo, 13/12, 06:28 (Lisboa) · **Jornada:** 7 (por jogar) · **Fecho da equipa:** terça, 19/01, 17:45
 
 | Fonte | Estado | Pedidos | Registos | Último sucesso | Erro |
 |---|---|---|---|---|---|
-| uefaMatches | ✅ ok | 3 | 144 | sábado, 12/12, 14:53 |  |
-| uefaFantasy | ✅ ok | 1 | 1177 | sábado, 12/12, 14:53 |  |
-| uefaPlayerHistory | ✅ ok | 0 | 0 | sábado, 12/12, 14:53 |  |
-| uefaPrevSeason | ✅ ok | 0 | 1177 | sábado, 12/12, 14:53 |  |
-| uefaCoefficients | ✅ ok | 1 | 415 | sábado, 12/12, 14:53 |  |
+| uefaMatches | ✅ ok | 3 | 144 | domingo, 13/12, 06:28 |  |
+| uefaFantasy | ✅ ok | 1 | 1177 | domingo, 13/12, 06:28 |  |
+| uefaPlayerHistory | ✅ ok | 0 | 0 | domingo, 13/12, 06:28 |  |
+| uefaPrevSeason | ✅ ok | 0 | 1177 | domingo, 13/12, 06:28 |  |
+| uefaCoefficients | ✅ ok | 1 | 415 | domingo, 13/12, 06:28 |  |
 | clubElo | ❌ falhou | 2 | — | — | fetch failed (Connect Timeout Error (attempted address: api.clubelo.com:443, timeout: 10000ms)) |
-| googleNews | ✅ ok | 36 | 280 | sábado, 12/12, 14:53 |  |
-| uefaReads | ✅ ok | 1 | 12 | sábado, 12/12, 14:53 |  |
-| rotowire | ✅ ok | 1 | 0 | sábado, 12/12, 14:53 |  |
+| googleNews | ✅ ok | 36 | 278 | domingo, 13/12, 06:28 |  |
+| uefaReads | ✅ ok | 1 | 12 | domingo, 13/12, 06:28 |  |
+| rotowire | ✅ ok | 1 | 0 | domingo, 13/12, 06:28 |  |
 
 **Totais:** 1177 jogadores · 36 equipas (36 com coeficiente UEFA, 0 com Elo) · 144 jogos
 **Verificações:** pontos por jornada vs. feed oficial: 2985/3525 iguais · jogos do feed fantasy na API UEFA: 18/18
@@ -43,7 +43,7 @@
 |---|---|---|---|---|---|---|---|---|---|---|
 | 1 | K. Mbappé | Real Madrid | FWD | 11.2 | 10.8 | 17.4 | 1.55 | 95% | vs LASK | alta |
 | 2 | E. Haaland | Man City | FWD | 11.2 | 6.9 | 12.2 | 1.09 | 92% | @ Lens | alta |
-| 3 | F. Valverde | Real Madrid | MID | 7.2 | 6.4 | 11.1 | 1.53 | 87% | vs LASK | alta |
+| 3 | F. Valverde | Real Madrid | MID | 7.2 | 6.4 | 11.1 | 1.54 | 87% | vs LASK | alta |
 | 4 | Y. Diomande | Real Madrid | MID | 7.5 | 6.4 | 10.8 | 1.44 | 75% | vs LASK | média |
 | 5 | Arda Güler | Real Madrid | MID | 6.6 | 6.2 | 10.4 | 1.58 | 85% | vs LASK | alta |
 | 6 | M. Greenwood | Fenerbahçe | MID | 7.5 | 5.9 | 10.1 | 1.34 | 94% | vs Villarreal | alta |
@@ -56,8 +56,8 @@
 | 13 | M. Hermoso | Roma | DEF | 4.9 | 5.2 | 10.4 | 2.11 | 78% | @ AEK Athens | média |
 | 14 | W. Pacho | Paris | DEF | 6.0 | 5.1 | 10.7 | 1.78 | 98% | @ Como | alta |
 | 15 | N. Tresoldi | Club Brugge | FWD | 7.3 | 5.1 | 11.0 | 1.51 | 89% | @ Stuttgart | alta |
-| 16 | E. Fernández | Man City | MID | 7.5 | 5.1 | 9.4 | 1.25 | 89% | @ Lens | alta |
-| 17 | A. Ueda | Lille | FWD | 6.9 | 5.1 | 8.4 | 1.22 | 68% | vs S. Bratislava | média |
+| 16 | A. Ueda | Lille | FWD | 6.9 | 5.1 | 8.4 | 1.22 | 68% | vs S. Bratislava | média |
+| 17 | E. Fernández | Man City | MID | 7.5 | 5.1 | 9.4 | 1.25 | 89% | @ Lens | alta |
 | 18 | Bruno Fernandes | Man Utd | MID | 9.1 | 5.1 | 10.3 | 1.14 | 87% | vs Bayern München | alta |
 | 19 | D. Sánchez | Galatasaray | DEF | 4.8 | 5.0 | 8.1 | 1.68 | 97% | vs Feyenoord | alta |
 | 20 | D. Malen | Roma | FWD | 6.9 | 4.9 | 9.7 | 1.40 | 63% | @ AEK Athens | média |

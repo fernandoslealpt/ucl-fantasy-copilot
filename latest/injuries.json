@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T14:53:45.348Z",
+  "updatedAt": "2026-12-13T06:28:50.598Z",
   "injuries": [
     {
       "playerId": "250162177",
@@ -251,81 +251,6 @@
         }
       ],
       "basis": "Lesão longa (6 fontes): ausência indicada de 13 semanas — \"Christoph Freund provides injury timeline for Bayern Munich’s Konrad Laimer\"."
-    },
-    {
-      "playerId": "250176450",
-      "name": "L. Yamal",
-      "teamId": "50080",
-      "teamName": "Barcelona",
-      "since": "2026-12-04T14:00:00.000Z",
-      "severity": "long",
-      "status": "confirmed",
-      "expectedBack": "2027-03-05T14:00:00.000Z",
-      "assumed": false,
-      "outUntilGameday": 8,
-      "evidence": [
-        {
-          "title": "When will Lamine Yamal return for Barcelona? Hansi Flick details latest injury news for Ballon d'Or finalist",
-          "source": "NBC Sports",
-          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQQ05aVDFlZlJYRWhCZ0taaDE0dDhqSGdyd2I4S1VTejdTSTdDMkxNU0ltQ29oNGIzVUFqUGFWSnFKal82NktfbDVTTUdsNmlISnhyV1p5UFlwazBZamMzUXNOaHlSVllqU3VsVlVzS2gwNVhDa3BzTWw2QlI0bGJqVHlraG9KcnJkNklsRXVnMXVGajVZdDhZSXQzZ0FIVWJ5TmJxQzNkSmtCSUJoMDV5XzYtV004MHR0NHl6cWFrSDRqalVMQ1F2LW5UVFJtS2NpRU55Q1U0UmVNSE1T?oc=5",
-          "publishedAt": "2026-12-04T20:31:20.000Z",
-          "duration": {
-            "kind": "unknown",
-            "weeks": null
-          }
-        },
-        {
-          "title": "Lamine Yamal's unfortunate injury could have huge implications for Man City",
-          "source": "Man City Square",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNZUZPcmJPZDBVV2xGNWY2ZGRLdFN2bk5xblRXbHZ1Mi0xTEhEUV96OFEzTkM0RjNQMGE3RE9Hb3VJVERiakVYc0JOOVZmd3c1VC1jdDk3Y09GQThoY0lGY1pFUTdyUkRkelJ4emZ0SVNpeGJXWXBrQ2NObU5FWjRxU0RJcXlPZ2ZiMWVOMQ?oc=5",
-          "publishedAt": "2026-12-05T06:00:00.000Z",
-          "duration": {
-            "kind": "unknown",
-            "weeks": null
-          }
-        },
-        {
-          "title": "Could injuries derail Yamal's career? Barcelona sensation suffers latest blow",
-          "source": "talkSPORT",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOMjFJb3NnSDdGcWxidmdnUlZQSElYeGc0VzVvd0o3QnM5VnQ5UWhQNHUxN2Yxb2RKVjh5LUZfbnJVdk51TV9DUTd0QlJNNDlLc3IybTlIdnc0d214R2JhMHhEdms4S2dNMFl5YmFiVkk1b0pSakFWanV2amlqeHRCTDd3NkJLa3E4WExlZFNHeXM?oc=5",
-          "publishedAt": "2026-12-05T10:02:54.000Z",
-          "duration": {
-            "kind": "unknown",
-            "weeks": null
-          }
-        },
-        {
-          "title": "Yamal out until new year with hamstring injury: Barcelona",
-          "source": "The Daily Star",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxONlNwV1JWUGxQVWRKSUQzX0lFQXpBdEdSNHg1LS1UZFFNMkxXVnVzdGJxM1Ezc2JqT0U3XzMyaGFaSldxTm1HNTlVTEtKV1ljZFhneXBUZDFCY19OazdTd2tCcmRjb1ZtM0hNZmZwbFBHaWUzaFB2YlRiREJ4dllNXzlTTm1QVVJsSzZTM1hobHlhMTg3bnlGdVlwb2xRMmIyQ2U3ZGZRc0ZLY1k5YXc?oc=5",
-          "publishedAt": "2026-12-05T23:07:22.000Z",
-          "duration": {
-            "kind": "unknown",
-            "weeks": null
-          }
-        },
-        {
-          "title": "Lamine Yamal turns Barcelona injury frustration into a hilarious moment with sarcastic Camp Nou joke",
-          "source": "MARCA",
-          "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQVG1LaXhDcU0wcTJ5V29kTTZFNGdwaUFDRFR3QjNhVkdWcVVNVGZPY1EyWjRNQURhbldyaUw0cGxHdEtSVHYzdWhYTGZ6dkdOSzZYTjhNUjcyQkg0TGhISWp3ZEI1Y2FyeXNUWjE0bFdOZDVtcU0ta0VIZlo2ekRfa1lKdjBuV3hYeVFwc1VxQ3hicW9mS21ieGowSXVTVEVYQWVJLXg4OGhmYVNrbkNQNm1xdnJYMnRYN3RObVZieUt0UlJJTzdFS1RGS3F3SzdLVjZzX1hVRnF5d3IyUHB2LU9IaGFrNkVm0gHoAUFVX3lxTE1jNUhnaWVFdmhNcTNrREp2REVBWXppNm5VR0hSdkktX3ZoSThPYWp2VXRWZHNPamVKQzFKdi0zY20wTkFVMF91NDh1TDlrRzZJd0p4V2VEV2luUURabThvemo2NmNrUFdOeUtMMTFEUzFaTGRUcTVHalhaTkxHeUsxWU9NUnJFc1hsN0RwYUhHRHM4RUcwNGhDREc0bmJJdTZNUVp3bXJDeVdSVng4VldRV3U1U0x4Z3QwZnBZaDQydUQ5WjFYYzB0SUJuRi1GeVVZUUVOVlZGZ2d0eE5ra29fZXNGV1d3VVA?oc=5",
-          "publishedAt": "2026-12-06T23:37:33.000Z",
-          "duration": {
-            "kind": "unknown",
-            "weeks": null
-          }
-        },
-        {
-          "title": "Yamal's injury and a warning about a gem being over-exploited.",
-          "source": "Vietnam.vn",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNTFcxYXFrZ2otWGlJYS1fN3BpZ0s2TmV0LTQzTUtaT2lGU3NJYnEzel9DMWE1ZjJEX0hyek1CbmE2Y1pUVUJnV3JOZG9XOVFPUWY4ckMtWjBjbjZDX1A5cUNITl90QjFqUVI3anctY1lBN09WUUNYSUdueTg5ZWwxLVJfaDRjOW05bXJKOHJfYkQxN0dSU0xRODhkUjVxdzBjUGc?oc=5",
-          "publishedAt": "2026-12-12T14:45:47.000Z",
-          "duration": {
-            "kind": "unknown",
-            "weeks": null
-          }
-        }
-      ],
-      "basis": "Lesão longa (7 fontes): ausência indicada de 13 semanas — \"Yamal's injury and a warning about a gem being over-exploited.\"."
     },
     {
       "playerId": "250201740",
