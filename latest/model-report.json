@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T14:23:07.233Z",
+  "generatedAt": "2026-12-15T12:46:47.506Z",
   "season": 2027,
   "gameday": 7,
   "targets": [
@@ -175,7 +175,7 @@
   ],
   "ratings": {
     "mu": 0.44,
-    "home": 0.22,
+    "home": 0.21,
     "beta": 0.15,
     "gamma": 0.18,
     "observations": 297

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T14:23:07.233Z",
+  "updatedAt": "2026-12-15T12:46:47.506Z",
   "injuries": [
     {
       "playerId": "250162177",
@@ -748,7 +748,7 @@
       "teamName": "Galatasaray",
       "since": "2026-12-13T12:26:23.000Z",
       "severity": "weeks",
-      "status": "suspected",
+      "status": "confirmed",
       "expectedBack": "2027-02-07T12:26:23.000Z",
       "assumed": true,
       "outUntilGameday": 8,
@@ -762,9 +762,39 @@
             "kind": "weeks",
             "weeks": 8
           }
+        },
+        {
+          "title": "Victor Osimhen: New injury update poses AFCON 2027 risk",
+          "source": "Afrik-Foot",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5lb01HbzR0d2NIVEVDMzBLRmw2dE1GaTN5Ty16V2w5N2U2dzRXeUs5eFBsS1VaT1N1UEIyUElfTXVWaThQTHNJbDRRTDFoYXlaMUE3ZjZ1VnpRa1Vob3J5cFl3VXZxWXc2Z2NaY0d0Y09jWlk0STZMX05wTFQ?oc=5",
+          "publishedAt": "2026-12-15T09:39:31.000Z",
+          "duration": {
+            "kind": "unknown",
+            "weeks": null
+          }
+        },
+        {
+          "title": "“He’s going to be alright”: Galatasaray teammate speaks on Osimhen's injury",
+          "source": "Legit.ng",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNdDc3V0h2WVZ2WGFHWG5nYnlfZ2VmaG5pYmt5Q1lUS096YlBMdVRPaDJSSkpSY0dsVlNxeGJmQnpzSDliRVMyUFhaU1IxNEV5aUJvSTc2RTl3ZmMtYTduUmJZWEUxTnY5YzZCUGtKVmhST3FVLWlvNmJvNlBidFpKdE5KQm01bEhpT3dWOGNTNFpneTV4Q0ZtTGtPSEYzWmN0bWZ0Vy1Uam8tdw?oc=5",
+          "publishedAt": "2026-12-15T11:31:46.000Z",
+          "duration": {
+            "kind": "unknown",
+            "weeks": null
+          }
+        },
+        {
+          "title": "Victor Osimhen’s season in numbers: a goal every 62 minutes before his knee injury",
+          "source": "Afrik-Foot",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPSGFXaGs2bTloTl9zM1FQcWpOWUN4SFBsSmNxdDMta3lhb2N4dkZKYW5EcDFyVkdFTXRoUF9pb2tLU2RDa2laUUF6Q1ItN0xRcUNRSFNUVW5mM0U4NmdZUzRleEphMGo3UHRUckFCQUMxTG1ES0kyVjY5NkV1dEVNdHhUUHUwUEFs?oc=5",
+          "publishedAt": "2026-12-15T12:30:00.000Z",
+          "duration": {
+            "kind": "unknown",
+            "weeks": null
+          }
         }
       ],
-      "basis": "Possível lesão de semanas (1 fonte): ausência estimada de 8 semanas — \"Victor Osimhen returns to Istanbul after knee surgery\"."
+      "basis": "Lesão de semanas (3 fontes): ausência estimada de 8 semanas — \"Victor Osimhen’s season in numbers: a goal every 62 minutes before his knee injury\"."
     }
   ]
 }
