@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T18:58:44.972Z",
+  "updatedAt": "2026-12-16T23:15:14.885Z",
   "injuries": [
     {
       "playerId": "250163400",
@@ -759,6 +759,17 @@
           }
         },
         {
+          "title": "Molina out for three weeks due to injury",
+          "source": "YSscores",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNNlBkVENKamJMSmdMWFVxM1VTX1Uta2tvaTdxd0lraUZ6M0RuaWNMcjFsUGhTaWZERDZPMENrY2ZVVTRQOFk2ZmNKeWhxeTVhRDlmaHJMaTRUZmcwMGtXZ0tRR21ZRGREMGxkamdESHhraGRHLWgzd0ZfV2tMS0t4TDFaZGwyTzNtZVE?oc=5",
+          "publishedAt": "2026-12-16T08:38:49.000Z",
+          "duration": {
+            "kind": "weeks",
+            "weeks": 3,
+            "explicit": true
+          }
+        },
+        {
           "title": "Gasperini banned for two games, Molina injured as Roma prepare for Juventus",
           "source": "懂球帝",
           "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE10aUR0ZGZ1aFJRV2xrb0ZzOG83eFdLUm1ZM0d1eEw4UHduVkFfWnVua2lKX2xSZUFXUmNreXAtQ0hrTDFkZnRVaVg5eHNWNWM?oc=5",
@@ -769,7 +780,7 @@
           }
         }
       ],
-      "basis": "Lesão de semanas (2 fontes): ausência indicada de 3 semanas — \"Gasperini banned for two games, Molina injured as Roma prepare for Juventus\"."
+      "basis": "Lesão de semanas (3 fontes): ausência indicada de 3 semanas — \"Gasperini banned for two games, Molina injured as Roma prepare for Juventus\"."
     },
     {
       "playerId": "250106003",
@@ -877,23 +888,13 @@
       "name": "V. Osimhen",
       "teamId": "50067",
       "teamName": "Galatasaray",
-      "since": "2026-12-15T09:39:31.000Z",
+      "since": "2026-12-16T01:12:48.000Z",
       "severity": "weeks",
       "status": "confirmed",
-      "expectedBack": "2027-02-09T09:39:31.000Z",
+      "expectedBack": "2027-02-10T01:12:48.000Z",
       "assumed": true,
       "outUntilGameday": 8,
       "evidence": [
-        {
-          "title": "Osimhen opens up on injury, transfer",
-          "source": "The Sun Nigeria",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9ub05ZX3JHUGc3Y0dGTmw0dWFjbHVtVXBIS0J5TFJKRHVVOUNhVDlrVDdrNEJTcElPSHpsN05VWHZSVmlJUkdKRmctOXJBRkRJdmhpUndFb1NVSXNNeFhCQmpUcUs?oc=5",
-          "publishedAt": "2026-12-16T01:12:48.000Z",
-          "duration": {
-            "kind": "unknown",
-            "weeks": null
-          }
-        },
         {
           "title": "Galatasaray striker Osimhen says he will return soon after knee surgery",
           "source": "Türkiye Today",
@@ -943,9 +944,19 @@
             "kind": "unknown",
             "weeks": null
           }
+        },
+        {
+          "title": "Osimhen unhappy over injury, transfer rumours",
+          "source": "Punch Newspapers",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQS0xXZlVpVTE4SWNLUU5mTjYxMEIyZHBRc055bXBBTFRTWnd5bGtYNEExLVZwNWNja2V0eFIxYlpENkM2MDhqaDJDWlp4N2M3d3hvV2ZxSDV0a0g0XzFadTY1aWd2STI4cENnV0pScnRrYmZjLUxiN1h4cG95T3hmRXpXMWRreVBzUEpLc1ZiYmFBM1ozNHpILUxGQVI5Q0FDSUtqZVlHaTAzaW8?oc=5",
+          "publishedAt": "2026-12-16T23:10:01.000Z",
+          "duration": {
+            "kind": "unknown",
+            "weeks": null
+          }
         }
       ],
-      "basis": "Lesão de semanas (9 fontes): ausência estimada de 8 semanas — \"‘I’m ashamed of you’, Osimhen blasts Galatasaray fans over fake injury rumours |\"."
+      "basis": "Lesão de semanas (6 fontes): ausência estimada de 8 semanas — \"Osimhen unhappy over injury, transfer rumours\"."
     }
   ]
 }
