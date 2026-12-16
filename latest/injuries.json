@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T12:46:47.506Z",
+  "updatedAt": "2026-12-16T07:00:36.660Z",
   "injuries": [
     {
       "playerId": "250162177",
@@ -641,6 +641,77 @@
       "basis": "Lesão de semanas (4 fontes): ausência estimada de 8 semanas — \"Mancini avoids surgery, Roma hope for a January return\"."
     },
     {
+      "playerId": "250016833",
+      "name": "H. Kane",
+      "teamId": "50037",
+      "teamName": "Bayern München",
+      "since": "2026-12-15T20:56:59.000Z",
+      "severity": "weeks",
+      "status": "confirmed",
+      "expectedBack": "2027-02-09T20:56:59.000Z",
+      "assumed": true,
+      "outUntilGameday": 8,
+      "evidence": [
+        {
+          "title": "Bayern Munich's Harry Kane making progress following anke surgery",
+          "source": "Bundesliga | official website",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQaXBJNEI3M0U0bHA3bTBCc0NmbVoxS2RWR2IwT2JvVThpbWZRVDdXS3p0bFlwRlQ4blAtdHZhTmppZnNTY3dobTA2Wk1UMWtLOWo1ZnN2QTNWdHB1TWxJT3ctREx1TG1HY0VnTVU2YzBjYVlKdkFnWGdlUWNIV1otTGJOaFN1UTBUWmVfTE9QamFWR0JpSEFwOFhWRUEwd3R0ZGVvZE9fQlQ0ZHpPd1lTdUpBX2NHMzVxMGhyNQ?oc=5",
+          "publishedAt": "2026-12-15T20:56:59.000Z",
+          "duration": {
+            "kind": "weeks",
+            "weeks": 8
+          }
+        },
+        {
+          "title": "Kane sends positive injury update after walking without crutches",
+          "source": "Yahoo Sports",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNNmdBTV92aDQtaDE5UUw5eUJBY1UyRlA5OUJPWElBX25vTVFmZk1SMWdtZ2FvSWtoTFIxRTBqVlo0RHlQYXlETFZMS1pFWVhMTE5GSjhYSno4QXA2cWtodVF2QWxzRkhzbDE4ZzVBSURVdy1CQWtOZFdfTDR2bURMZVdLelZmTDVlU3QzYUswbUdZSTB5?oc=5",
+          "publishedAt": "2026-12-15T21:00:00.000Z",
+          "duration": {
+            "kind": "unknown",
+            "weeks": null
+          }
+        }
+      ],
+      "basis": "Lesão de semanas (2 fontes): ausência estimada de 8 semanas — \"Kane sends positive injury update after walking without crutches\"."
+    },
+    {
+      "playerId": "250172673",
+      "name": "N. Molina",
+      "teamId": "50137",
+      "teamName": "Roma",
+      "since": "2026-12-15T06:21:00.000Z",
+      "severity": "weeks",
+      "status": "confirmed",
+      "expectedBack": "2027-01-05T06:21:00.000Z",
+      "assumed": false,
+      "outUntilGameday": 6,
+      "evidence": [
+        {
+          "title": "Nahuel Molina injured as Roma forced into half-time change in Lazio derby",
+          "source": "懂球帝",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBjLVNiRUFHZlk2eWRQcy1iSjBjdVBzdnVYRzNJTzlHV0pfaGdzeERScHdlTDRCUnpPYjJ0RDBSeDNhMEFob1B6SGN5bU5CN2s?oc=5",
+          "publishedAt": "2026-12-15T06:21:00.000Z",
+          "duration": {
+            "kind": "unknown",
+            "weeks": null
+          }
+        },
+        {
+          "title": "Nahuel Molina out for Roma: muscle injury and three weeks",
+          "source": "Tu Futbolero",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOalQtX3JGRXRqQ1psWjBwUVFtamcxaGlfMlVJR3gtTVBlSS1hYzVBNHFCUF9fUVF6VzQ5ZW51LVBwS3JvX05CRXN0SWM2UHhabjdmYmFJdGFLRTQ2U2l2NnVtUjRMMjF5S3JVUjMxRWZBa2pQbXdVT2tLWXB5NnhIMzMzeUZJWXdYTDFzQWZyNHVNYW0wQjVuQjZnY0tSM283?oc=5",
+          "publishedAt": "2026-12-16T00:52:26.000Z",
+          "duration": {
+            "kind": "weeks",
+            "weeks": 3,
+            "explicit": true
+          }
+        }
+      ],
+      "basis": "Lesão de semanas (2 fontes): ausência indicada de 3 semanas — \"Nahuel Molina out for Roma: muscle injury and three weeks\"."
+    },
+    {
       "playerId": "250106003",
       "name": "N. Pépé",
       "teamId": "70691",
@@ -754,16 +825,6 @@
       "outUntilGameday": 8,
       "evidence": [
         {
-          "title": "Victor Osimhen returns to Istanbul after knee surgery",
-          "source": "Tu Futbolero",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNOENvdDkzanVvSlFROHRsMGlIWEI5OVRtMzZ2Y0lab0pfT0Fqck82X1g3ZXU0SG94T1Ytdy1JR1BiMkJxYmEtdjBobEFiRVVOQ0loMzVyVWR5OGxyWDdFNktWbWptYmxLLXZvVmxZdTh3dEw2UUc0Y0tnbldZYXQzVlNodGZBVk5SNXdBTTZfSzA5S3hVRVFXc2N5M1U?oc=5",
-          "publishedAt": "2026-12-13T12:26:23.000Z",
-          "duration": {
-            "kind": "weeks",
-            "weeks": 8
-          }
-        },
-        {
           "title": "Victor Osimhen: New injury update poses AFCON 2027 risk",
           "source": "Afrik-Foot",
           "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5lb01HbzR0d2NIVEVDMzBLRmw2dE1GaTN5Ty16V2w5N2U2dzRXeUs5eFBsS1VaT1N1UEIyUElfTXVWaThQTHNJbDRRTDFoYXlaMUE3ZjZ1VnpRa1Vob3J5cFl3VXZxWXc2Z2NaY0d0Y09jWlk0STZMX05wTFQ?oc=5",
@@ -792,9 +853,39 @@
             "kind": "unknown",
             "weeks": null
           }
+        },
+        {
+          "title": "Osimhen Hits Back at Transfer and Injury Rumours as Galatasaray Rule Out Sale",
+          "source": "Nigerian Bulletin",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNUXpvR1VndlZtSTVpVk1vZ1BObmh1eXpVQ1duUHl4SFhxd2loRnltanRzYzJMSXhGNmprN29KRUtYYzUzaFY3SDhxQVRFQ1pDMHJyTDhqdTdHRndaUTUySkNER1EzV1NtRzk3eTh5SVROeXN6OXJDMEp1ZGVrX1oxN3lNXzUzQ1RaQjZqcmktUUgyeTVuV2pMdEs0Z1dPdjhYcUc5NW5BZkxybnFvUEpUdi1WdFZzRXBC?oc=5",
+          "publishedAt": "2026-12-15T20:16:08.000Z",
+          "duration": {
+            "kind": "unknown",
+            "weeks": null
+          }
+        },
+        {
+          "title": "Osimhen opens up on injury, transfer",
+          "source": "The Sun Nigeria",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9ub05ZX3JHUGc3Y0dGTmw0dWFjbHVtVXBIS0J5TFJKRHVVOUNhVDlrVDdrNEJTcElPSHpsN05VWHZSVmlJUkdKRmctOXJBRkRJdmhpUndFb1NVSXNNeFhCQmpUcUs?oc=5",
+          "publishedAt": "2026-12-16T01:12:48.000Z",
+          "duration": {
+            "kind": "unknown",
+            "weeks": null
+          }
+        },
+        {
+          "title": "Galatasaray striker Osimhen says he will return soon after knee surgery",
+          "source": "Türkiye Today",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNdDQ3OXd6R0NvQVZMYWEyaXRjNmJudHJsdzNhd3k2a2RPMHB6YjFScnFBUWo3dlE1ajNXUWdEMGlqLXJDbjVyTHZUczVCRkZMd2cwdFptRzdrTE5oSHp4QTI1QlNkTFZYNDNLVkpaSUJqNFlZN0xGOXBlb2VTUTNHdU5KNUJXdkN1ZGI0aHZ1S1FTUE1fMmFkZEhjVjgtLVpHYmRfeFlFbC1ybW5RUEl0cHpPOGdVQQ?oc=5",
+          "publishedAt": "2026-12-16T06:15:25.000Z",
+          "duration": {
+            "kind": "weeks",
+            "weeks": 8
+          }
         }
       ],
-      "basis": "Lesão de semanas (3 fontes): ausência estimada de 8 semanas — \"Victor Osimhen’s season in numbers: a goal every 62 minutes before his knee injury\"."
+      "basis": "Lesão de semanas (6 fontes): ausência estimada de 8 semanas — \"Galatasaray striker Osimhen says he will return soon after knee surgery\"."
     }
   ]
 }

@@ -1,18 +1,18 @@
 # UCL Fantasy — atualização de dados
 
-**Gerado:** terça, 15/12, 12:46 (Lisboa) · **Jornada:** 7 (por jogar) · **Fecho da equipa:** terça, 19/01, 17:45
+**Gerado:** quarta, 16/12, 07:00 (Lisboa) · **Jornada:** 7 (por jogar) · **Fecho da equipa:** terça, 19/01, 17:45
 
 | Fonte | Estado | Pedidos | Registos | Último sucesso | Erro |
 |---|---|---|---|---|---|
-| uefaMatches | ✅ ok | 3 | 144 | terça, 15/12, 12:46 |  |
-| uefaFantasy | ✅ ok | 1 | 1177 | terça, 15/12, 12:46 |  |
-| uefaPlayerHistory | ✅ ok | 0 | 0 | terça, 15/12, 12:46 |  |
-| uefaPrevSeason | ✅ ok | 0 | 1177 | terça, 15/12, 12:46 |  |
-| uefaCoefficients | ✅ ok | 1 | 415 | terça, 15/12, 12:46 |  |
+| uefaMatches | ✅ ok | 3 | 144 | quarta, 16/12, 07:00 |  |
+| uefaFantasy | ✅ ok | 2 | 1177 | quarta, 16/12, 07:00 |  |
+| uefaPlayerHistory | ✅ ok | 0 | 0 | quarta, 16/12, 07:00 |  |
+| uefaPrevSeason | ✅ ok | 0 | 1177 | quarta, 16/12, 07:00 |  |
+| uefaCoefficients | ✅ ok | 1 | 415 | quarta, 16/12, 07:00 |  |
 | clubElo | ❌ falhou | 2 | — | — | fetch failed (Connect Timeout Error (attempted address: api.clubelo.com:443, timeout: 10000ms)) |
-| googleNews | ✅ ok | 36 | 275 | terça, 15/12, 12:46 |  |
-| uefaReads | ✅ ok | 1 | 8 | terça, 15/12, 12:46 |  |
-| rotowire | ✅ ok | 1 | 0 | terça, 15/12, 12:46 |  |
+| googleNews | ✅ ok | 46 | 269 | quarta, 16/12, 07:00 |  |
+| uefaReads | ✅ ok | 1 | 9 | quarta, 16/12, 07:00 |  |
+| rotowire | ✅ ok | 1 | 0 | quarta, 16/12, 07:00 |  |
 
 **Totais:** 1177 jogadores · 36 equipas (36 com coeficiente UEFA, 0 com Elo) · 144 jogos
 **Verificações:** pontos por jornada vs. feed oficial: 2985/3525 iguais · jogos do feed fantasy na API UEFA: 18/18
@@ -55,7 +55,7 @@
 | 12 | Alexsandro | Lille | DEF | 4.7 | 5.3 | 8.9 | 1.90 | 75% | vs S. Bratislava | média |
 | 13 | W. Pacho | Paris | DEF | 6.0 | 5.2 | 10.7 | 1.78 | 98% | @ Como | alta |
 | 14 | M. Hermoso | Roma | DEF | 4.9 | 5.2 | 10.4 | 2.11 | 78% | @ AEK Athens | média |
-| 15 | N. Tresoldi | Club Brugge | FWD | 7.3 | 5.1 | 11.0 | 1.51 | 89% | @ Stuttgart | alta |
+| 15 | N. Tresoldi | Club Brugge | FWD | 7.3 | 5.1 | 11.1 | 1.51 | 89% | @ Stuttgart | alta |
 | 16 | E. Fernández | Man City | MID | 7.5 | 5.1 | 9.4 | 1.25 | 89% | @ Lens | alta |
 | 17 | A. Ueda | Lille | FWD | 6.9 | 5.1 | 8.4 | 1.22 | 68% | vs S. Bratislava | média |
 | 18 | Bruno Fernandes | Man Utd | MID | 9.1 | 5.1 | 10.3 | 1.14 | 87% | vs Bayern München | alta |
