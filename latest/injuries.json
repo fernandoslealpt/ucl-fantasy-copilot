@@ -1,6 +1,31 @@
 {
-  "updatedAt": "2026-12-16T07:47:30.807Z",
+  "updatedAt": "2026-12-16T18:58:44.972Z",
   "injuries": [
+    {
+      "playerId": "250163400",
+      "name": "A. Nusa",
+      "teamId": "2603790",
+      "teamName": "Leipzig",
+      "since": "2026-12-16T09:23:25.000Z",
+      "severity": "long",
+      "status": "suspected",
+      "expectedBack": "2027-06-16T09:23:25.000Z",
+      "assumed": true,
+      "outUntilGameday": 8,
+      "evidence": [
+        {
+          "title": "PSG rival Arsenal and Man Utd for RB Leipzig star Antonio Nusa amid Desire Doue and Khvicha Kvaratskhelia ACL blows - News and Spoilers Hub",
+          "source": "Howl.Link",
+          "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1tWnRWTlhBU3pTLU1ZUHJWakRQZ2RjQzlHczNOQlAyVWJ3aVZFVFZpR1o2TWlVR0tKYlZj?oc=5",
+          "publishedAt": "2026-12-16T09:23:25.000Z",
+          "duration": {
+            "kind": "long",
+            "weeks": 26
+          }
+        }
+      ],
+      "basis": "Possível lesão longa (1 fonte): ausência estimada de 6 meses — \"PSG rival Arsenal and Man Utd for RB Leipzig star Antonio Nusa amid Desire Doue and Khvicha Kvaratskhelia ACL blows - News and Spoilers Hub\"."
+    },
     {
       "playerId": "250162177",
       "name": "D. Doué",
@@ -467,6 +492,31 @@
       "basis": "Possível lesão longa (1 fonte): ausência indicada de 46 meses — \"Virgil van Dijk’s rare injury absence ends remarkable 46-month Liverpool streak\"."
     },
     {
+      "playerId": "250144327",
+      "name": "Z. Sanusi",
+      "teamId": "50064",
+      "teamName": "Porto",
+      "since": "2026-12-16T16:26:49.000Z",
+      "severity": "long",
+      "status": "suspected",
+      "expectedBack": "2027-06-16T16:26:49.000Z",
+      "assumed": true,
+      "outUntilGameday": 8,
+      "evidence": [
+        {
+          "title": "From ACL Setback to New Deal: Zaidu Sanusi Earns FC Porto Contract Extension Until 2029",
+          "source": "Sports247 Nigeria",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQMjQwbkxBeFFTVFFYRGNNU0c5c0h4NWFNanNaWUpZdGlzMWk0Nk5MVW9FSlE4TFoyMTZEVTZ1RkRIamhGQVB2Mlh4cmpkckxiYkVhWVRKMi1BX2l1alRkX0M1dVMyaUltTldqZ0ZNQ01ZSlZTTmg3S1FqVlpSa0dhaXc0UFZpcWtZNkpscjRqdXdmQWNVVFhsMFp3aVRtc01Zb1ZwNWZUT1pYanRlSWpJN1dR?oc=5",
+          "publishedAt": "2026-12-16T16:26:49.000Z",
+          "duration": {
+            "kind": "long",
+            "weeks": 26
+          }
+        }
+      ],
+      "basis": "Possível lesão longa (1 fonte): ausência estimada de 6 meses — \"From ACL Setback to New Deal: Zaidu Sanusi Earns FC Porto Contract Extension Until 2029\"."
+    },
+    {
       "playerId": "250188223",
       "name": "Carlos Augusto",
       "teamId": "50138",
@@ -707,9 +757,19 @@
             "weeks": 3,
             "explicit": true
           }
+        },
+        {
+          "title": "Gasperini banned for two games, Molina injured as Roma prepare for Juventus",
+          "source": "懂球帝",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE10aUR0ZGZ1aFJRV2xrb0ZzOG83eFdLUm1ZM0d1eEw4UHduVkFfWnVua2lKX2xSZUFXUmNreXAtQ0hrTDFkZnRVaVg5eHNWNWM?oc=5",
+          "publishedAt": "2026-12-16T09:03:00.000Z",
+          "duration": {
+            "kind": "unknown",
+            "weeks": null
+          }
         }
       ],
-      "basis": "Lesão de semanas (2 fontes): ausência indicada de 3 semanas — \"Nahuel Molina out for Roma: muscle injury and three weeks\"."
+      "basis": "Lesão de semanas (2 fontes): ausência indicada de 3 semanas — \"Gasperini banned for two games, Molina injured as Roma prepare for Juventus\"."
     },
     {
       "playerId": "250106003",
@@ -825,46 +885,6 @@
       "outUntilGameday": 8,
       "evidence": [
         {
-          "title": "Victor Osimhen: New injury update poses AFCON 2027 risk",
-          "source": "Afrik-Foot",
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5lb01HbzR0d2NIVEVDMzBLRmw2dE1GaTN5Ty16V2w5N2U2dzRXeUs5eFBsS1VaT1N1UEIyUElfTXVWaThQTHNJbDRRTDFoYXlaMUE3ZjZ1VnpRa1Vob3J5cFl3VXZxWXc2Z2NaY0d0Y09jWlk0STZMX05wTFQ?oc=5",
-          "publishedAt": "2026-12-15T09:39:31.000Z",
-          "duration": {
-            "kind": "unknown",
-            "weeks": null
-          }
-        },
-        {
-          "title": "“He’s going to be alright”: Galatasaray teammate speaks on Osimhen's injury",
-          "source": "Legit.ng",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNdDc3V0h2WVZ2WGFHWG5nYnlfZ2VmaG5pYmt5Q1lUS096YlBMdVRPaDJSSkpSY0dsVlNxeGJmQnpzSDliRVMyUFhaU1IxNEV5aUJvSTc2RTl3ZmMtYTduUmJZWEUxTnY5YzZCUGtKVmhST3FVLWlvNmJvNlBidFpKdE5KQm01bEhpT3dWOGNTNFpneTV4Q0ZtTGtPSEYzWmN0bWZ0Vy1Uam8tdw?oc=5",
-          "publishedAt": "2026-12-15T11:31:46.000Z",
-          "duration": {
-            "kind": "unknown",
-            "weeks": null
-          }
-        },
-        {
-          "title": "Victor Osimhen’s season in numbers: a goal every 62 minutes before his knee injury",
-          "source": "Afrik-Foot",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPSGFXaGs2bTloTl9zM1FQcWpOWUN4SFBsSmNxdDMta3lhb2N4dkZKYW5EcDFyVkdFTXRoUF9pb2tLU2RDa2laUUF6Q1ItN0xRcUNRSFNUVW5mM0U4NmdZUzRleEphMGo3UHRUckFCQUMxTG1ES0kyVjY5NkV1dEVNdHhUUHUwUEFs?oc=5",
-          "publishedAt": "2026-12-15T12:30:00.000Z",
-          "duration": {
-            "kind": "unknown",
-            "weeks": null
-          }
-        },
-        {
-          "title": "Osimhen Hits Back at Transfer and Injury Rumours as Galatasaray Rule Out Sale",
-          "source": "Nigerian Bulletin",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNUXpvR1VndlZtSTVpVk1vZ1BObmh1eXpVQ1duUHl4SFhxd2loRnltanRzYzJMSXhGNmprN29KRUtYYzUzaFY3SDhxQVRFQ1pDMHJyTDhqdTdHRndaUTUySkNER1EzV1NtRzk3eTh5SVROeXN6OXJDMEp1ZGVrX1oxN3lNXzUzQ1RaQjZqcmktUUgyeTVuV2pMdEs0Z1dPdjhYcUc5NW5BZkxybnFvUEpUdi1WdFZzRXBC?oc=5",
-          "publishedAt": "2026-12-15T20:16:08.000Z",
-          "duration": {
-            "kind": "unknown",
-            "weeks": null
-          }
-        },
-        {
           "title": "Osimhen opens up on injury, transfer",
           "source": "The Sun Nigeria",
           "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9ub05ZX3JHUGc3Y0dGTmw0dWFjbHVtVXBIS0J5TFJKRHVVOUNhVDlrVDdrNEJTcElPSHpsN05VWHZSVmlJUkdKRmctOXJBRkRJdmhpUndFb1NVSXNNeFhCQmpUcUs?oc=5",
@@ -883,9 +903,49 @@
             "kind": "weeks",
             "weeks": 8
           }
+        },
+        {
+          "title": "‘I’m ashamed of you,’ Osimhen blasts Galatasaray fans over fake injury claims",
+          "source": "Punch Newspapers",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOZEcxTS1LUlRabmVIeEwxaVRrX2RqSHU1b0s1MUpsLWZBSURFMmtzSkNZSHdtTGdFTm01b203allGUmtxMW9OdkFBVDJ4MDBhcjh5OGlNcXNIdFhFd1FFSFFuaXNRMVJrOFdoQ2tYdEFfUVg1ekc1bmNlcFpoOFZuWTlCQzZfaWRGYlpZSEFHS08wLW0wOVoxYVhn?oc=5",
+          "publishedAt": "2026-12-16T08:28:31.000Z",
+          "duration": {
+            "kind": "unknown",
+            "weeks": null
+          }
+        },
+        {
+          "title": "Osimhen blasts Galatasaray fans believing fake injury, exit rumours",
+          "source": "Vanguard News",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOTDJIQXVtMmhMNnBXWHg1UG54WkI4WnhnZXVBWU1NLW14RW52OVNGX3BoNlU1Z1FCdHVScU9QcnNWWWlmSVpCZGFLSlBOQXlzUXBLZ3gtSHJBOGNxMUJycnIxX2xLTC1ja0VtSkthVkc2aEtjSXhzdWlPTkFseFJBM1lSSUJZUTk3VG9DV09HYmRneENwSTB6TWRwTXJPek9ZSzJGX2pn0gGrAUFVX3lxTE00NW1zU29iSnNiNVBtYjFxa0k0Y3V4WTNUQmQtZ2M1Z1FHM0FGR3BNSVNXYUh4UTRYeUJTeW41RTRhZGsybm5yUWdLR2NKbFBXYWNFWTkwMWFka0RUNkNScUJ4R0Q4bVg3NVJLZ1M2aGMxXzlvZTktSUI2Vk5weTVtRmlBbXB0c1ptajRtRk9NWWNXblh5UUFOekNtZ2x1TXcxRkVWQkY1WXJzQQ?oc=5",
+          "publishedAt": "2026-12-16T08:42:23.000Z",
+          "duration": {
+            "kind": "unknown",
+            "weeks": null
+          }
+        },
+        {
+          "title": "Osimhen slams Galatasaray fans over fake injury claims",
+          "source": "Galaxy Television",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQQmhISU1GVVgybl9rYjlHcTI0SXVSRHEyUVB1TTZxRmNvLURfN2twcFY1NkpfS1lId1A0amQyYmNDSGUwbGQ0TEcxeHRPaTFkUTFHWGZkQXNFSlRxX0o4S0FiUkVWelFDQ0ZNaks5ZEhDXzdBTlJESVh5Rjg1ZHhhRmtMQkhGcDRDZ2d4OEs0UmpUYlRiVXZwbmNMMjZfZw?oc=5",
+          "publishedAt": "2026-12-16T10:42:21.000Z",
+          "duration": {
+            "kind": "unknown",
+            "weeks": null
+          }
+        },
+        {
+          "title": "‘I’m ashamed of you’, Osimhen blasts Galatasaray fans over fake injury rumours |",
+          "source": "The Eagle Online",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPT0lrZDRqWFBXOEVZUklnMy1veTlsNGFMd2c5dWhjWC0xVWs0LVRTR1d6WVBPMW9yMmRqYWU3cHdXM05WQkdoS1pPQ2xlMDIyVWYxLVA3OGpkTjdfR010S0dKcEtPMzRYeW45OTdtTWpTZlFzcWNsbnFyRjBJWGE0VGg1S0UxazhFQjdoMEJqalhiR0NHVXBFdnFPdDR0cEk0YmxCUnhpc0o?oc=5",
+          "publishedAt": "2026-12-16T12:51:56.000Z",
+          "duration": {
+            "kind": "unknown",
+            "weeks": null
+          }
         }
       ],
-      "basis": "Lesão de semanas (5 fontes): ausência estimada de 8 semanas — \"Galatasaray striker Osimhen says he will return soon after knee surgery\"."
+      "basis": "Lesão de semanas (9 fontes): ausência estimada de 8 semanas — \"‘I’m ashamed of you’, Osimhen blasts Galatasaray fans over fake injury rumours |\"."
     }
   ]
 }
