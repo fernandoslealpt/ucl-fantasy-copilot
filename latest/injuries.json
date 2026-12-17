@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T08:32:25.484Z",
+  "updatedAt": "2026-12-17T16:39:53.807Z",
   "injuries": [
     {
       "playerId": "250163400",
@@ -316,16 +316,6 @@
       "outUntilGameday": 8,
       "evidence": [
         {
-          "title": "How Many Games Will Pedri Miss After Suffering Another Injury?",
-          "source": "beIN SPORTS",
-          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNclhFZXRrRjZHQUM0cnVtOVBlRkVUbU9ZUGhRWmJHQWNCVGsxOHBoazZQS01Zc3FkRzl1MW82V2g2TnVIWjB4MVNrTkNyOE9tTXNIVTh4QnVRYUMzMExEd20zZlFNVFU2Vmxtell6WHJVSWlKLXhEc1ZMay1KcW5TLUZLdkJtVlhLa1ZxdTViempyLVdiSUg2Zk8xT3h3eHpZZjhBOUQyZHVaX2RrWGFXeXU1UVlKSlR1U0lzX085SmdPM05GUkU3WA?oc=5",
-          "publishedAt": "2026-12-06T20:35:40.000Z",
-          "duration": {
-            "kind": "unknown",
-            "weeks": null
-          }
-        },
-        {
           "title": "Pedri Out of Barcelona's Champions League Clash With Manchester City Due to Groin Injury",
           "source": "懂球帝",
           "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1tSmp0aWZ3NXZGdXY4bm95N1MwQ09sSlpQR3cxZXVVUGZJanBtS1lCLVhaNmRTRTJHdHM3ZlVTWmUtR2NQLUgtMDVoc3pNVGs?oc=5",
@@ -375,9 +365,19 @@
             "kind": "unknown",
             "weeks": null
           }
+        },
+        {
+          "title": "Pedri closing in on Barcelona comeback after adductor injury",
+          "source": "BeSoccer Livescore",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNd2ZkaGZUcnFxOG5jUURSdDlGYzduODlsVjRaOThDM2ZBeW8xcnNpTE9zSlJtOGg4T3p2ejJSSFVxZk9jTGtDdHVZQW1uX1ZEYjFYYUhORnA5emtKZnB3ZlN1MDdCSTdhSVNlUVltX3RWUzV3b0xZbkZhQ0IzWDQwYWRYRllRUG9ubm1PaUluNllrcENoT1N4N2NIREt4QQ?oc=5",
+          "publishedAt": "2026-12-17T15:30:01.000Z",
+          "duration": {
+            "kind": "unknown",
+            "weeks": null
+          }
         }
       ],
-      "basis": "Lesão longa (3 fontes): ausência indicada de 5 meses — \"Flick tells Barcelona players to be honest after Pedri adductor injury\"."
+      "basis": "Lesão longa (4 fontes): ausência indicada de 5 meses — \"Pedri closing in on Barcelona comeback after adductor injury\"."
     },
     {
       "playerId": "250089228",
@@ -726,6 +726,31 @@
       "basis": "Lesão de semanas (2 fontes): ausência estimada de 8 semanas — \"Kane sends positive injury update after walking without crutches\"."
     },
     {
+      "playerId": "250134320",
+      "name": "I. Saibari",
+      "teamId": "50037",
+      "teamName": "Bayern München",
+      "since": "2026-12-17T13:40:30.000Z",
+      "severity": "weeks",
+      "status": "suspected",
+      "expectedBack": "2027-02-11T13:40:30.000Z",
+      "assumed": true,
+      "outUntilGameday": 8,
+      "evidence": [
+        {
+          "title": "Ismael Saibari resumes running with Bayern after ankle surgery",
+          "source": "Tu Futbolero",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOMmh6MkZseWU5YVV2ZUxkT0RRTUtFTFdNVFIweF9rbkFtR2lUQmVwRWwtcDNxenVCbHhJOThHZTVsenlDMk45ZDBwY2xqSHBHcllzTXRaektXSTZOWXNGakhLdm40QkZxWkFaMVVSTkNuSmI0MnRKd0VvbTIzc1pzNHVtWThMY05tWHVqVmZlWjZOaUpGWG1zNFVnakI0Zw?oc=5",
+          "publishedAt": "2026-12-17T13:40:30.000Z",
+          "duration": {
+            "kind": "weeks",
+            "weeks": 8
+          }
+        }
+      ],
+      "basis": "Possível lesão de semanas (1 fonte): ausência estimada de 8 semanas — \"Ismael Saibari resumes running with Bayern after ankle surgery\"."
+    },
+    {
       "playerId": "250172673",
       "name": "N. Molina",
       "teamId": "50137",
@@ -783,6 +808,41 @@
       "basis": "Lesão de semanas (3 fontes): ausência indicada de 3 semanas — \"Gasperini banned for two games, Molina injured as Roma prepare for Juventus\"."
     },
     {
+      "playerId": "250153617",
+      "name": "Raúl Asencio",
+      "teamId": "50051",
+      "teamName": "Real Madrid",
+      "since": "2026-12-17T14:33:45.000Z",
+      "severity": "weeks",
+      "status": "confirmed",
+      "expectedBack": "2027-02-11T14:33:45.000Z",
+      "assumed": true,
+      "outUntilGameday": 8,
+      "evidence": [
+        {
+          "title": "Raúl Asencio has surgery again after tibia fracture",
+          "source": "KarloBag.eu",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOQ1JXV011TVJMcXhHakVoWVRqZmxDa1BWc1d1SkV1blRHblR4cTFxdHpwc2o2dDYwZjFENm44VjJXeC00STBpVVNEdXljV3IwNTFmaVBBMTR3WEozQUlfVkJkTmVXWmlMdDNQanN3OXVFRHJlVXRnOE81OGtIM2JhUzh2QTBJbnZkZ2tmNDhTem5wakFFRjZDaG5TNzFIdFMtcFY5ek9zQmtCTEVnSGhkaE1kQmZMTVk4?oc=5",
+          "publishedAt": "2026-12-17T14:33:45.000Z",
+          "duration": {
+            "kind": "weeks",
+            "weeks": 8
+          }
+        },
+        {
+          "title": "Real Madrid: Raúl Asencio undergoes surgery on right tibia",
+          "source": "Tu Futbolero",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPMDBidDFobmRLNFhoWVNqb1BRM2w4U2pFLWtTX1NyVHI0cjZYX0Y5UjVSTEhySFF3S2V1WEIxY0FOZlBaN21aRUdQU2lwMHRiMkxrX0ZNcHlHVnpYby1fWWFWdXpBZTlxNmJGWW14ZFV3Y2Fpay00Q3FxRXE4VEtHVFVaVzNoM3ZVLWFTSW1MUEZkTmY2QmJiUFNVUHlvQXlNVnc?oc=5",
+          "publishedAt": "2026-12-17T14:46:53.000Z",
+          "duration": {
+            "kind": "weeks",
+            "weeks": 8
+          }
+        }
+      ],
+      "basis": "Lesão de semanas (2 fontes): ausência estimada de 8 semanas — \"Real Madrid: Raúl Asencio undergoes surgery on right tibia\"."
+    },
+    {
       "playerId": "250173127",
       "name": "T. Buchanan",
       "teamId": "70691",
@@ -813,23 +873,13 @@
       "name": "V. Osimhen",
       "teamId": "50067",
       "teamName": "Galatasaray",
-      "since": "2026-12-16T06:15:25.000Z",
+      "since": "2026-12-16T08:28:31.000Z",
       "severity": "weeks",
       "status": "confirmed",
-      "expectedBack": "2027-02-10T06:15:25.000Z",
+      "expectedBack": "2027-02-10T08:28:31.000Z",
       "assumed": true,
       "outUntilGameday": 8,
       "evidence": [
-        {
-          "title": "‘I’m ashamed of you,’ Osimhen blasts Galatasaray fans over fake injury claims",
-          "source": "Punch Newspapers",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOZEcxTS1LUlRabmVIeEwxaVRrX2RqSHU1b0s1MUpsLWZBSURFMmtzSkNZSHdtTGdFTm01b203allGUmtxMW9OdkFBVDJ4MDBhcjh5OGlNcXNIdFhFd1FFSFFuaXNRMVJrOFdoQ2tYdEFfUVg1ekc1bmNlcFpoOFZuWTlCQzZfaWRGYlpZSEFHS08wLW0wOVoxYVhn?oc=5",
-          "publishedAt": "2026-12-16T08:28:31.000Z",
-          "duration": {
-            "kind": "unknown",
-            "weeks": null
-          }
-        },
         {
           "title": "Osimhen blasts Galatasaray fans believing fake injury, exit rumours",
           "source": "Vanguard News",
@@ -879,9 +929,19 @@
             "kind": "unknown",
             "weeks": null
           }
+        },
+        {
+          "title": "Galatasaray Say Osimhen Still Short Of Full Fitness After Knee Surgery",
+          "source": "LEADERSHIP Newspapers",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPWnpVTlU0Y0VSc2g2N3g4TVlXZm5reUwtdThpX2JDRnEtNHlRdDZiLV9RaDIwaWtmRWdSOWRCRW1NZkw4eVdHUXFfejVlRUZjUVNZbGZ4WnNTMEkwYmFUQWlEWmRxWWMzVzVSbXU4akE4STJVRUtmcDVsM0M0SnVEbkZ4eVNUaU1uTGNLWkZScmNfVGVOaGhSbw?oc=5",
+          "publishedAt": "2026-12-17T12:54:35.000Z",
+          "duration": {
+            "kind": "weeks",
+            "weeks": 8
+          }
         }
       ],
-      "basis": "Lesão de semanas (6 fontes): ausência estimada de 8 semanas — \"Osimhen Slams Galatasaray Fans Over Injury, January Exit Speculation\"."
+      "basis": "Lesão de semanas (6 fontes): ausência estimada de 8 semanas — \"Galatasaray Say Osimhen Still Short Of Full Fitness After Knee Surgery\"."
     }
   ]
 }

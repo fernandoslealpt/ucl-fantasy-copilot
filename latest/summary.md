@@ -1,18 +1,18 @@
 # UCL Fantasy — atualização de dados
 
-**Gerado:** quinta, 17/12, 08:32 (Lisboa) · **Jornada:** 7 (por jogar) · **Fecho da equipa:** terça, 19/01, 17:45
+**Gerado:** quinta, 17/12, 16:39 (Lisboa) · **Jornada:** 7 (por jogar) · **Fecho da equipa:** terça, 19/01, 17:45
 
 | Fonte | Estado | Pedidos | Registos | Último sucesso | Erro |
 |---|---|---|---|---|---|
-| uefaMatches | ✅ ok | 3 | 144 | quinta, 17/12, 08:32 |  |
-| uefaFantasy | ✅ ok | 1 | 1177 | quinta, 17/12, 08:32 |  |
-| uefaPlayerHistory | ✅ ok | 0 | 0 | quinta, 17/12, 08:32 |  |
-| uefaPrevSeason | ✅ ok | 0 | 1177 | quinta, 17/12, 08:32 |  |
-| uefaCoefficients | ✅ ok | 1 | 415 | quinta, 17/12, 08:32 |  |
+| uefaMatches | ✅ ok | 3 | 144 | quinta, 17/12, 16:39 |  |
+| uefaFantasy | ✅ ok | 1 | 1177 | quinta, 17/12, 16:39 |  |
+| uefaPlayerHistory | ✅ ok | 0 | 0 | quinta, 17/12, 16:39 |  |
+| uefaPrevSeason | ✅ ok | 0 | 1177 | quinta, 17/12, 16:39 |  |
+| uefaCoefficients | ✅ ok | 1 | 415 | quinta, 17/12, 16:39 |  |
 | clubElo | ❌ falhou | 2 | — | — | fetch failed (Connect Timeout Error (attempted address: api.clubelo.com:443, timeout: 10000ms)) |
-| googleNews | ✅ ok | 36 | 271 | quinta, 17/12, 08:32 |  |
-| uefaReads | ✅ ok | 1 | 8 | quinta, 17/12, 08:32 |  |
-| rotowire | ✅ ok | 1 | 0 | quinta, 17/12, 08:32 |  |
+| googleNews | ✅ ok | 36 | 268 | quinta, 17/12, 16:39 |  |
+| uefaReads | ✅ ok | 1 | 11 | quinta, 17/12, 16:39 |  |
+| rotowire | ✅ ok | 1 | 0 | quinta, 17/12, 16:39 |  |
 
 **Totais:** 1177 jogadores · 36 equipas (36 com coeficiente UEFA, 0 com Elo) · 144 jogos
 **Verificações:** pontos por jornada vs. feed oficial: 2985/3525 iguais · jogos do feed fantasy na API UEFA: 18/18
@@ -58,9 +58,9 @@
 | 15 | E. Fernández | Man City | MID | 7.5 | 5.1 | 9.4 | 1.25 | 89% | @ Lens | alta |
 | 16 | A. Ueda | Lille | FWD | 6.9 | 5.1 | 8.4 | 1.22 | 68% | vs S. Bratislava | média |
 | 17 | Bruno Fernandes | Man Utd | MID | 9.1 | 5.1 | 10.3 | 1.14 | 87% | vs Bayern München | alta |
-| 18 | S. McTominay | Napoli | MID | 7.5 | 5.0 | 11.1 | 1.48 | 83% | @ Sabah | alta |
-| 19 | D. Sánchez | Galatasaray | DEF | 4.8 | 5.0 | 8.1 | 1.68 | 97% | vs Feyenoord | alta |
-| 20 | D. Malen | Roma | FWD | 6.9 | 4.9 | 9.7 | 1.40 | 63% | @ AEK Athens | média |
+| 18 | D. Sánchez | Galatasaray | DEF | 4.8 | 5.0 | 8.1 | 1.68 | 97% | vs Feyenoord | alta |
+| 19 | D. Malen | Roma | FWD | 6.9 | 4.9 | 9.7 | 1.40 | 63% | @ AEK Athens | média |
+| 20 | N. Paz | Como | MID | 7.2 | 4.9 | 9.4 | 1.30 | 75% | vs Paris | média |
 
 ## Top 15 por pontos
 
