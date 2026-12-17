@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T16:39:53.807Z",
+  "generatedAt": "2026-12-17T22:12:30.801Z",
   "season": 2027,
   "gameday": 7,
   "targets": [
@@ -196,13 +196,13 @@
     "matches": 198,
     "chosenScore": {
       "logLik": -1.673,
-      "mae": 1.136,
+      "mae": 1.137,
       "meanPred": 1.801,
       "meanActual": 1.737
     },
     "defaultScore": {
       "logLik": -1.69,
-      "mae": 1.153,
+      "mae": 1.154,
       "meanPred": 1.785,
       "meanActual": 1.737
     },
@@ -214,7 +214,7 @@
           "prevWeight": 1
         },
         "logLik": -1.673,
-        "mae": 1.136
+        "mae": 1.137
       },
       {
         "params": {
@@ -223,7 +223,7 @@
           "prevWeight": 1
         },
         "logLik": -1.674,
-        "mae": 1.138
+        "mae": 1.139
       },
       {
         "params": {
@@ -232,22 +232,13 @@
           "prevWeight": 0.5
         },
         "logLik": -1.674,
-        "mae": 1.136
+        "mae": 1.137
       },
       {
         "params": {
           "sigma": 0.15,
           "halfLifeDays": 180,
           "prevWeight": 1
-        },
-        "logLik": -1.674,
-        "mae": 1.135
-      },
-      {
-        "params": {
-          "sigma": 0.15,
-          "halfLifeDays": 365,
-          "prevWeight": 0.5
         },
         "logLik": -1.674,
         "mae": 1.135
@@ -259,7 +250,7 @@
           "prevWeight": 0.5
         },
         "logLik": -1.674,
-        "mae": 1.137
+        "mae": 1.138
       },
       {
         "params": {
@@ -268,7 +259,7 @@
           "prevWeight": 0.25
         },
         "logLik": -1.674,
-        "mae": 1.136
+        "mae": 1.137
       },
       {
         "params": {
@@ -286,16 +277,25 @@
           "prevWeight": 1
         },
         "logLik": -1.674,
-        "mae": 1.135
+        "mae": 1.136
       },
       {
         "params": {
           "sigma": 0.15,
-          "halfLifeDays": 90,
-          "prevWeight": 0.5
+          "halfLifeDays": 180,
+          "prevWeight": 0.25
         },
         "logLik": -1.675,
-        "mae": 1.14
+        "mae": 1.139
+      },
+      {
+        "params": {
+          "sigma": 0.15,
+          "halfLifeDays": 365,
+          "prevWeight": 0.25
+        },
+        "logLik": -1.675,
+        "mae": 1.137
       }
     ]
   },

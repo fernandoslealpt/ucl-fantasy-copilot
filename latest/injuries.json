@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T16:39:53.807Z",
+  "updatedAt": "2026-12-17T22:12:30.801Z",
   "injuries": [
     {
       "playerId": "250163400",
@@ -308,10 +308,10 @@
       "name": "Pedri",
       "teamId": "50080",
       "teamName": "Barcelona",
-      "since": "2026-12-06T20:35:40.000Z",
+      "since": "2026-12-06T21:47:00.000Z",
       "severity": "long",
       "status": "confirmed",
-      "expectedBack": "2027-05-09T20:35:40.000Z",
+      "expectedBack": "2027-05-09T21:47:00.000Z",
       "assumed": false,
       "outUntilGameday": 8,
       "evidence": [
@@ -873,10 +873,10 @@
       "name": "V. Osimhen",
       "teamId": "50067",
       "teamName": "Galatasaray",
-      "since": "2026-12-16T08:28:31.000Z",
+      "since": "2026-12-16T08:42:23.000Z",
       "severity": "weeks",
       "status": "confirmed",
-      "expectedBack": "2027-02-10T08:28:31.000Z",
+      "expectedBack": "2027-02-10T08:42:23.000Z",
       "assumed": true,
       "outUntilGameday": 8,
       "evidence": [

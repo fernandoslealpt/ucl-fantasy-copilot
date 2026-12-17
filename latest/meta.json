@@ -1,70 +1,70 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-17T16:39:53.807Z",
+  "generatedAt": "2026-12-17T22:12:30.801Z",
   "currentGameday": 7,
   "gamedayState": "upcoming",
   "deadline": "2027-01-19T17:45:00.000Z",
   "sources": {
     "uefaMatches": {
       "status": "ok",
-      "lastAttempt": "2026-12-17T16:39:53.807Z",
-      "lastSuccess": "2026-12-17T16:39:53.807Z",
+      "lastAttempt": "2026-12-17T22:12:30.801Z",
+      "lastSuccess": "2026-12-17T22:12:30.801Z",
       "requests": 3,
       "records": 144
     },
     "uefaFantasy": {
       "status": "ok",
-      "lastAttempt": "2026-12-17T16:39:53.807Z",
-      "lastSuccess": "2026-12-17T16:39:53.807Z",
+      "lastAttempt": "2026-12-17T22:12:30.801Z",
+      "lastSuccess": "2026-12-17T22:12:30.801Z",
       "requests": 1,
       "records": 1177
     },
     "uefaPlayerHistory": {
       "status": "ok",
-      "lastAttempt": "2026-12-17T16:39:53.807Z",
-      "lastSuccess": "2026-12-17T16:39:53.807Z",
+      "lastAttempt": "2026-12-17T22:12:30.801Z",
+      "lastSuccess": "2026-12-17T22:12:30.801Z",
       "requests": 0,
       "records": 0
     },
     "uefaPrevSeason": {
       "status": "ok",
-      "lastAttempt": "2026-12-17T16:39:53.807Z",
-      "lastSuccess": "2026-12-17T16:39:53.807Z",
+      "lastAttempt": "2026-12-17T22:12:30.801Z",
+      "lastSuccess": "2026-12-17T22:12:30.801Z",
       "requests": 0,
       "records": 1177
     },
     "uefaCoefficients": {
       "status": "ok",
-      "lastAttempt": "2026-12-17T16:39:53.807Z",
-      "lastSuccess": "2026-12-17T16:39:53.807Z",
+      "lastAttempt": "2026-12-17T22:12:30.801Z",
+      "lastSuccess": "2026-12-17T22:12:30.801Z",
       "requests": 1,
       "records": 415
     },
     "clubElo": {
       "status": "failed",
-      "lastAttempt": "2026-12-17T16:39:53.807Z",
+      "lastAttempt": "2026-12-17T22:12:30.801Z",
       "lastSuccess": null,
       "requests": 2,
       "error": "fetch failed (Connect Timeout Error (attempted address: api.clubelo.com:443, timeout: 10000ms))"
     },
     "googleNews": {
       "status": "ok",
-      "lastAttempt": "2026-12-17T16:39:53.807Z",
-      "lastSuccess": "2026-12-17T16:39:53.807Z",
+      "lastAttempt": "2026-12-17T22:12:30.801Z",
+      "lastSuccess": "2026-12-17T22:12:30.801Z",
       "requests": 36,
-      "records": 268
+      "records": 267
     },
     "uefaReads": {
       "status": "ok",
-      "lastAttempt": "2026-12-17T16:39:53.807Z",
-      "lastSuccess": "2026-12-17T16:39:53.807Z",
+      "lastAttempt": "2026-12-17T22:12:30.801Z",
+      "lastSuccess": "2026-12-17T22:12:30.801Z",
       "requests": 1,
-      "records": 11
+      "records": 12
     },
     "rotowire": {
       "status": "ok",
-      "lastAttempt": "2026-12-17T16:39:53.807Z",
-      "lastSuccess": "2026-12-17T16:39:53.807Z",
+      "lastAttempt": "2026-12-17T22:12:30.801Z",
+      "lastSuccess": "2026-12-17T22:12:30.801Z",
       "requests": 1,
       "records": 0
     }
@@ -172,5 +172,5 @@
     "Pontos por jornada: 540/3525 diferem do valor oficial do feed",
     "Histórico oficial: 3 jogadores cuja soma por jornada ≠ total"
   ],
-  "durationMs": 40811
+  "durationMs": 36062
 }
