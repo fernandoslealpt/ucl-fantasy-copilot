@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T01:26:31.612Z",
+  "updatedAt": "2026-12-17T08:32:25.484Z",
   "injuries": [
     {
       "playerId": "250163400",
@@ -783,81 +783,6 @@
       "basis": "Lesão de semanas (3 fontes): ausência indicada de 3 semanas — \"Gasperini banned for two games, Molina injured as Roma prepare for Juventus\"."
     },
     {
-      "playerId": "250106003",
-      "name": "N. Pépé",
-      "teamId": "70691",
-      "teamName": "Villarreal",
-      "since": "2026-11-23T13:56:48.000Z",
-      "severity": "weeks",
-      "status": "confirmed",
-      "expectedBack": "2027-01-18T13:56:48.000Z",
-      "assumed": true,
-      "outUntilGameday": 6,
-      "evidence": [
-        {
-          "title": "Villarreal dismiss reports linking Pepe’s eye surgery to solar eclipse",
-          "source": "The Nation Newspaper",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNTGtRZkE5VS1wWXhUckRmTFBkYURUUHl6Y0E0M1pXTWVnRG9nWGlUVnRvYlhWWWpDUV9hay16WVh6TjRMNlRSMzE0SlEtdUJsZWd3SVRpamtuWFN3M1lyakF1YlFNajdtSG5qdmRJOGJuT05QM0MyR05SX0JqWTFlZU03Q292NE9tdzRtT0tmU0xITWZvbThwSmlRdzd6c3JOU2fSAacBQVVfeXFMTWVjeFJDN1hjTkVHUmhMWlduZ09TeV85bHlHNExVdE5peUpEb1psVVNuc0JwdGRjM2NyenlBZFJTYXNKYTNaM3VnN2IxZzhqbjVjMHZJaWpKRlg3Z2pYRWlTM1pZeDY4Y19YTlRuVDB1dHV0WlM3eE5odjdKS2dYaXU4RHVab1NYcnp0WW50Y0xjNklmNVRGaHlGM2xhcVVaZ2JwM1E5MFk?oc=5",
-          "publishedAt": "2026-11-23T13:56:48.000Z",
-          "duration": {
-            "kind": "weeks",
-            "weeks": 8
-          }
-        },
-        {
-          "title": "Villarreal say Pepe’s eye surgery not linked to watching solar eclipse",
-          "source": "Cyprus Mail",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNVm41VTZjM3ZDWFREVUc3YlFwVGIyMmhwdWFDdU1tN01PeGZkQW53ZmJMU1ZyT3JqMTY2aUE1SjVnckRVR1BLMFZEN3BLRV9pZEh6UC03TmxINFdCYjVxb3lRNWNIV3dRS3M0MlNxd2k2OXFiZzdZdW9zaHhQWEJGMDBrMEpvcUk1cXY4d29xM1pfWWw3RVVpWUtHZ1VFVUl1V3A4VFdacw?oc=5",
-          "publishedAt": "2026-11-23T14:11:52.000Z",
-          "duration": {
-            "kind": "weeks",
-            "weeks": 8
-          }
-        },
-        {
-          "title": "Villarreal deny link between Nicolas Pepe's eye surgery and watching solar eclipse",
-          "source": "Elbotola",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBsbnJ2aXBta1hwU2k1TW1NNGhmNEttR0NtSG9kMkNwRjhlU2NUeGFDZGpMbTlvWHNsWC1vYlVKWXk1YVF2eHBzQ0dUY3FseC1TZWJSaXZKd1BmLXEzWTEtcGJsVFZzOUVmMm1F?oc=5",
-          "publishedAt": "2026-11-23T15:10:46.000Z",
-          "duration": {
-            "kind": "weeks",
-            "weeks": 8
-          }
-        },
-        {
-          "title": "Villarreal dismiss claims Pepe’s eye surgery linked to solar eclipse |",
-          "source": "The Eagle Online",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNcW9MM1VYR2xzeGF6Q19qbFk4M19PTW1hdE1NMjZsN28wR0tGTEdQYldWa1JUTnV6ZnZoM0ZPOTJsdlNEQUFzTU0tWEpwU2NhVm15dF9namdMUl9scWRXT21ja01WcnBiR0tBSmlGTmJxVWo3LTlQNDZnNlJ1SzJvQXB0R1dqY0ZIUUJSWWE4VmpCN3ZBMlJ5Xy1TTUIybE0?oc=5",
-          "publishedAt": "2026-11-23T15:24:26.000Z",
-          "duration": {
-            "kind": "weeks",
-            "weeks": 8
-          }
-        },
-        {
-          "title": "Villarreal dismiss reports claiming Nicolas Pepe underwent eye surgery after watching solar eclipse",
-          "source": "Pulse Ghana",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQZTdEU0gwV1pXeG5Wby1oaGpib1ZpZll1ZVB4VWgzeXpKM2JOdUFzR0JfRjRpTlF4R05zQkpGMjlQWWVTWU4wWXY5YS1IRTdUaXRLZHcyWmMxOHV0WmxmeTRlUlZNSUpEZ0RkcmZMb1NuOElrYnVYZUh3R2NoaHJQcktIdjV6S3RsY2toOS1RSTZwUGVOR3R2V18xeURGRENjVXRjWDl0WnRRdw?oc=5",
-          "publishedAt": "2026-11-23T16:16:56.000Z",
-          "duration": {
-            "kind": "weeks",
-            "weeks": 8
-          }
-        },
-        {
-          "title": "Villarreal blast 'false' claims that former Arsenal record signing Nicolas Pepe required eye surgery after watching solar eclipse",
-          "source": "LiveScore",
-          "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQWS1oeEp6LVJnRU1VRWo0ejJGLU5leVp5RzBDRk9rQmZkalptZENwWmpha2V5MW5YMlVnRk5SRUU1NmhiMzkxeWg3b0RfTGhkelJ2NVlYRHNscWMzbEUyY3duQ1VldjdjVWVaT0QtOUNoY0ZJel9xVmFxZGtDbzZaSFp0bjNiNjVVY3o0bHRpMWdlSEptVUJKRFRqQ192UXphWC1QSnJ0RE80THJ0Zkc2SkthLW9kdzJSM3NnWEZBaTU3ZmtYTlB0dENaUnc5ZjhRSGdEM1Z1OElyRmFJTGRRSzFDTkF5cFpMa1dEUXpNZWRNbThYSUxnd1dnZzVBQ0c3cUxnM2RyZTJYMHFpTDhvRQ?oc=5",
-          "publishedAt": "2026-11-26T02:38:11.000Z",
-          "duration": {
-            "kind": "weeks",
-            "weeks": 8
-          }
-        }
-      ],
-      "basis": "Lesão de semanas (6 fontes): ausência estimada de 8 semanas — \"Villarreal blast 'false' claims that former Arsenal record signing Nicolas Pepe required eye surgery after watching solar eclipse\"."
-    },
-    {
       "playerId": "250173127",
       "name": "T. Buchanan",
       "teamId": "70691",
@@ -895,16 +820,6 @@
       "assumed": true,
       "outUntilGameday": 8,
       "evidence": [
-        {
-          "title": "Galatasaray striker Osimhen says he will return soon after knee surgery",
-          "source": "Türkiye Today",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNdDQ3OXd6R0NvQVZMYWEyaXRjNmJudHJsdzNhd3k2a2RPMHB6YjFScnFBUWo3dlE1ajNXUWdEMGlqLXJDbjVyTHZUczVCRkZMd2cwdFptRzdrTE5oSHp4QTI1QlNkTFZYNDNLVkpaSUJqNFlZN0xGOXBlb2VTUTNHdU5KNUJXdkN1ZGI0aHZ1S1FTUE1fMmFkZEhjVjgtLVpHYmRfeFlFbC1ybW5RUEl0cHpPOGdVQQ?oc=5",
-          "publishedAt": "2026-12-16T06:15:25.000Z",
-          "duration": {
-            "kind": "weeks",
-            "weeks": 8
-          }
-        },
         {
           "title": "‘I’m ashamed of you,’ Osimhen blasts Galatasaray fans over fake injury claims",
           "source": "Punch Newspapers",
@@ -948,15 +863,25 @@
         {
           "title": "Osimhen unhappy over injury, transfer rumours",
           "source": "Punch Newspapers",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQS0xXZlVpVTE4SWNLUU5mTjYxMEIyZHBRc055bXBBTFRTWnd5bGtYNEExLVZwNWNja2V0eFIxYlpENkM2MDhqaDJDWlp4N2M3d3hvV2ZxSDV0a0g0XzFadTY1aWd2STI4cENnV0pScnRrYmZjLUxiN1h4cG95T3hmRXpXMWRreVBzUEpLc1ZiYmFBM1ozNHpILUxGQVI5Q0FDSUtqZVlHaTAzaW8?oc=5",
-          "publishedAt": "2026-12-16T23:10:01.000Z",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9kMHE1aThCakpiZUtkOHFMeDJTTGQyX3UxUW1vRG9ONEcwc2s4b0Y3OFpTV1N2SkxZSGh0X3M0SlZsRldSbFp0WVYxNzRCZUpZck1vMnd2WUZGRF9oMy0tRkFOX2FGRzhxejdmNXVwUWIyVWc?oc=5",
+          "publishedAt": "2026-12-16T23:03:02.000Z",
+          "duration": {
+            "kind": "unknown",
+            "weeks": null
+          }
+        },
+        {
+          "title": "Osimhen Slams Galatasaray Fans Over Injury, January Exit Speculation",
+          "source": "New National Star",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNazFSRnpUcjROcWZVblRKRTdHQnJ3VlctMU1TMEpndE1LQk9DSEoydU5tTUNmWk9EYnc4d0I0YnRoVjFZSmRjTXY0R0V6X1VpQjRGTzR6cnlBN2VjWjJhZDhiOUhSQ0tpZzZRUkJVX1hYRlU1aXJORWpfQlQyaC1KMmNLOF9jRjRnUXZzR0RQTlc3UC1jUVBydWw1Q3U?oc=5",
+          "publishedAt": "2026-12-17T01:40:48.000Z",
           "duration": {
             "kind": "unknown",
             "weeks": null
           }
         }
       ],
-      "basis": "Lesão de semanas (5 fontes): ausência estimada de 8 semanas — \"Osimhen unhappy over injury, transfer rumours\"."
+      "basis": "Lesão de semanas (6 fontes): ausência estimada de 8 semanas — \"Osimhen Slams Galatasaray Fans Over Injury, January Exit Speculation\"."
     }
   ]
 }
