@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T23:15:14.885Z",
+  "updatedAt": "2026-12-17T01:26:31.612Z",
   "injuries": [
     {
       "playerId": "250163400",
@@ -888,10 +888,10 @@
       "name": "V. Osimhen",
       "teamId": "50067",
       "teamName": "Galatasaray",
-      "since": "2026-12-16T01:12:48.000Z",
+      "since": "2026-12-16T06:15:25.000Z",
       "severity": "weeks",
       "status": "confirmed",
-      "expectedBack": "2027-02-10T01:12:48.000Z",
+      "expectedBack": "2027-02-10T06:15:25.000Z",
       "assumed": true,
       "outUntilGameday": 8,
       "evidence": [
@@ -956,7 +956,7 @@
           }
         }
       ],
-      "basis": "Lesão de semanas (6 fontes): ausência estimada de 8 semanas — \"Osimhen unhappy over injury, transfer rumours\"."
+      "basis": "Lesão de semanas (5 fontes): ausência estimada de 8 semanas — \"Osimhen unhappy over injury, transfer rumours\"."
     }
   ]
 }
