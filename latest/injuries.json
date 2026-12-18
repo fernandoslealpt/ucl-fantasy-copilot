@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T01:31:28.107Z",
+  "updatedAt": "2026-12-18T08:24:49.331Z",
   "injuries": [
     {
       "playerId": "250163400",
@@ -8,7 +8,7 @@
       "teamName": "Leipzig",
       "since": "2026-12-16T09:23:25.000Z",
       "severity": "long",
-      "status": "suspected",
+      "status": "confirmed",
       "expectedBack": "2027-06-16T09:23:25.000Z",
       "assumed": true,
       "outUntilGameday": 8,
@@ -22,9 +22,19 @@
             "kind": "long",
             "weeks": 26
           }
+        },
+        {
+          "title": "Antonio Nusa transfer ruled out by RB Leipzig amid links with Arsenal",
+          "source": "The Irish News",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQem9IYU1zWkdnOXJPTmpmN21STHYtVjZoRC03RW1oc1FKbkc1QkRFS0tSNzZ2TkhTRkJ2eTJodW5pTHBOdFQzbThvUE83ZzJlN2F5SllXR1lQNnFZd29DbjJhRHg1dVdwQTdDU051MXZ0aG9JMGZZVEprV2JGakx5aUlRU0w0X2FGdVJ6S0xsYzRGbVpOWVRrbjM0eFNPVzFmWm1jVVdrUnNlVEl1TjAtWlB4WGlXQ3hmNm8yOTRONVlIT25oU0RORjlHVUdncVU3b3c?oc=5",
+          "publishedAt": "2026-12-17T21:28:52.000Z",
+          "duration": {
+            "kind": "unknown",
+            "weeks": null
+          }
         }
       ],
-      "basis": "Possível lesão longa (1 fonte): ausência estimada de 6 meses — \"PSG rival Arsenal and Man Utd for RB Leipzig star Antonio Nusa amid Desire Doue and Khvicha Kvaratskhelia ACL blows - News and Spoilers Hub\"."
+      "basis": "Lesão longa (2 fontes): ausência estimada de 6 meses — \"Antonio Nusa transfer ruled out by RB Leipzig amid links with Arsenal\"."
     },
     {
       "playerId": "250162177",

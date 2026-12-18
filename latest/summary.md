@@ -1,18 +1,18 @@
 # UCL Fantasy — atualização de dados
 
-**Gerado:** sexta, 18/12, 01:31 (Lisboa) · **Jornada:** 7 (por jogar) · **Fecho da equipa:** terça, 19/01, 17:45
+**Gerado:** sexta, 18/12, 08:24 (Lisboa) · **Jornada:** 7 (por jogar) · **Fecho da equipa:** terça, 19/01, 17:45
 
 | Fonte | Estado | Pedidos | Registos | Último sucesso | Erro |
 |---|---|---|---|---|---|
-| uefaMatches | ✅ ok | 3 | 144 | sexta, 18/12, 01:31 |  |
-| uefaFantasy | ✅ ok | 1 | 1177 | sexta, 18/12, 01:31 |  |
-| uefaPlayerHistory | ✅ ok | 0 | 0 | sexta, 18/12, 01:31 |  |
-| uefaPrevSeason | ✅ ok | 0 | 1177 | sexta, 18/12, 01:31 |  |
-| uefaCoefficients | ✅ ok | 1 | 415 | sexta, 18/12, 01:31 |  |
+| uefaMatches | ✅ ok | 3 | 144 | sexta, 18/12, 08:24 |  |
+| uefaFantasy | ✅ ok | 1 | 1177 | sexta, 18/12, 08:24 |  |
+| uefaPlayerHistory | ✅ ok | 0 | 0 | sexta, 18/12, 08:24 |  |
+| uefaPrevSeason | ✅ ok | 0 | 1177 | sexta, 18/12, 08:24 |  |
+| uefaCoefficients | ✅ ok | 1 | 415 | sexta, 18/12, 08:24 |  |
 | clubElo | ❌ falhou | 2 | — | — | fetch failed (Connect Timeout Error (attempted address: api.clubelo.com:443, timeout: 10000ms)) |
-| googleNews | ✅ ok | 36 | 266 | sexta, 18/12, 01:31 |  |
-| uefaReads | ✅ ok | 1 | 10 | sexta, 18/12, 01:31 |  |
-| rotowire | ✅ ok | 1 | 0 | sexta, 18/12, 01:31 |  |
+| googleNews | ✅ ok | 37 | 262 | sexta, 18/12, 08:24 |  |
+| uefaReads | ✅ ok | 1 | 11 | sexta, 18/12, 08:24 |  |
+| rotowire | ✅ ok | 1 | 0 | sexta, 18/12, 08:24 |  |
 
 **Totais:** 1177 jogadores · 36 equipas (36 com coeficiente UEFA, 0 com Elo) · 144 jogos
 **Verificações:** pontos por jornada vs. feed oficial: 2985/3525 iguais · jogos do feed fantasy na API UEFA: 18/18
@@ -53,14 +53,14 @@
 | 10 | Jude Bellingham | Real Madrid | MID | 8.6 | 5.5 | 9.3 | 1.08 | 73% | vs LASK | média |
 | 11 | Alexsandro | Lille | DEF | 4.7 | 5.3 | 8.9 | 1.90 | 75% | vs S. Bratislava | média |
 | 12 | W. Pacho | Paris | DEF | 6.0 | 5.2 | 10.7 | 1.78 | 98% | @ Como | alta |
-| 13 | N. Tresoldi | Club Brugge | FWD | 7.3 | 5.1 | 11.1 | 1.51 | 89% | @ Stuttgart | alta |
-| 14 | E. Fernández | Man City | MID | 7.5 | 5.1 | 9.4 | 1.25 | 89% | @ Lens | alta |
-| 15 | A. Ueda | Lille | FWD | 6.9 | 5.1 | 8.4 | 1.22 | 68% | vs S. Bratislava | média |
-| 16 | Bruno Fernandes | Man Utd | MID | 9.1 | 5.0 | 10.3 | 1.13 | 87% | vs Bayern München | alta |
-| 17 | D. Sánchez | Galatasaray | DEF | 4.8 | 5.0 | 8.1 | 1.68 | 97% | vs Feyenoord | alta |
-| 18 | D. Malen | Roma | FWD | 6.9 | 4.9 | 9.7 | 1.40 | 63% | @ AEK Athens | média |
-| 19 | N. Paz | Como | MID | 7.2 | 4.9 | 9.4 | 1.30 | 75% | vs Paris | média |
-| 20 | Carlos Forbs | Club Brugge | MID | 6.4 | 4.9 | 10.4 | 1.63 | 94% | @ Stuttgart | alta |
+| 13 | M. Hermoso | Roma | DEF | 4.9 | 5.2 | 10.4 | 2.11 | 78% | @ AEK Athens | média |
+| 14 | N. Tresoldi | Club Brugge | FWD | 7.3 | 5.1 | 11.1 | 1.51 | 89% | @ Stuttgart | alta |
+| 15 | E. Fernández | Man City | MID | 7.5 | 5.1 | 9.4 | 1.25 | 89% | @ Lens | alta |
+| 16 | A. Ueda | Lille | FWD | 6.9 | 5.1 | 8.4 | 1.22 | 68% | vs S. Bratislava | média |
+| 17 | Bruno Fernandes | Man Utd | MID | 9.1 | 5.0 | 10.3 | 1.13 | 87% | vs Bayern München | alta |
+| 18 | D. Sánchez | Galatasaray | DEF | 4.8 | 5.0 | 8.1 | 1.68 | 97% | vs Feyenoord | alta |
+| 19 | D. Malen | Roma | FWD | 6.9 | 4.9 | 9.7 | 1.40 | 63% | @ AEK Athens | média |
+| 20 | N. Paz | Como | MID | 7.2 | 4.9 | 9.4 | 1.30 | 75% | vs Paris | média |
 
 ## Top 15 por pontos
 
