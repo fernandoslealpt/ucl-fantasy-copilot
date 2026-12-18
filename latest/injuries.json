@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T08:24:49.331Z",
+  "updatedAt": "2026-12-18T16:20:04.731Z",
   "injuries": [
     {
       "playerId": "250163400",
@@ -314,82 +314,6 @@
       "basis": "Lesão longa (6 fontes): ausência indicada de 13 semanas — \"Canadian international and Villarreal midfielder Saliba to undergo surgery to left ankle\"."
     },
     {
-      "playerId": "250143693",
-      "name": "Pedri",
-      "teamId": "50080",
-      "teamName": "Barcelona",
-      "since": "2026-12-06T21:47:00.000Z",
-      "severity": "long",
-      "status": "confirmed",
-      "expectedBack": "2027-05-09T21:47:00.000Z",
-      "assumed": false,
-      "outUntilGameday": 8,
-      "evidence": [
-        {
-          "title": "Pedri Out of Barcelona's Champions League Clash With Manchester City Due to Groin Injury",
-          "source": "懂球帝",
-          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1tSmp0aWZ3NXZGdXY4bm95N1MwQ09sSlpQR3cxZXVVUGZJanBtS1lCLVhaNmRTRTJHdHM3ZlVTWmUtR2NQLUgtMDVoc3pNVGs?oc=5",
-          "publishedAt": "2026-12-06T21:47:00.000Z",
-          "duration": {
-            "kind": "unknown",
-            "weeks": null
-          }
-        },
-        {
-          "title": "Hansi Flick on Pedri's Barcelona Injury: \"I Would Never Force Anyone to Play if They Are Injured\"",
-          "source": "beIN SPORTS",
-          "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPNHUyYlFzWDlDTktSMUFVUUI3VlNLNWJUcDNQQ0l2c1M0Tk51VVdTMERvUGY2MEFvYjYzSnJWRDZqeWFiNnBFYVdFUHVpSlFNUWh6TlZMOHA1Y2hjdVN1NWdBRnJyYWtza3hwYUVaN2h1MFhCTlVoZ2N5bHdrWUxIY2lBSGhWLU16S3pHVno1QXFsdENobmphYVprMnJMNkN2NTJKc2JSSjdFLWIyMHlhWVdubUtwUE1rYVFBVjNHcS1yUXREaERIRGt5YjM4TmVweF9mVC1BNDNEOG5DMDVNWVVZRnRqVlNLMUtSZ1FQV0tOWHdtaGYwckRvSDRrRWNmYm1WQzJDOA?oc=5",
-          "publishedAt": "2026-12-07T15:17:00.000Z",
-          "duration": {
-            "kind": "unknown",
-            "weeks": null
-          }
-        },
-        {
-          "title": "Barcelona hit 22 injuries in 18 players in five months as Pedri joins list",
-          "source": "懂球帝",
-          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBwZXRGN0txMFpRQ2J1M3FmQ1dUYlJQZklBeUFxd3EzazZ4Vi01NTBPVGVqNnN1cXBBZXZIWVU1U2RRSjhMaHBCZlRuZklNd2c?oc=5",
-          "publishedAt": "2026-12-08T00:17:00.000Z",
-          "duration": {
-            "kind": "long",
-            "weeks": 22,
-            "explicit": true
-          }
-        },
-        {
-          "title": "Pedri out for City clash with groin injury, leaving Barcelona thin in midfield",
-          "source": "LiveScore",
-          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNRFVVUEtOZmIwcmhrN1ctb3dEYm9xenBYNTdGSHFEWWNxX2ZYOFRReC1QQi1zal9wYkRoZkt2aHVMZ0VtNnFDM2l1azJsNVlBZFBVYnNJRXd0YWRORjNZdm5FT1Z2ZjFkZlJOaUZ0Mk1kd0Y2VVhXVkt4MWw1d2pJY3ZiWEhMYnZ2Zks3blRLdG0zSFpQSkVMa05LYzNESHhiNGdleEZQWjNCX096MkhFSGhVSkppbkRhOTZQSnUwRW9CWUV1Yy1pVlNPWUFjekJzdVUwMjJPdw?oc=5",
-          "publishedAt": "2026-12-08T08:41:26.000Z",
-          "duration": {
-            "kind": "unknown",
-            "weeks": null
-          }
-        },
-        {
-          "title": "Flick tells Barcelona players to be honest after Pedri adductor injury",
-          "source": "懂球帝",
-          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5penBrX05xYlBXZllJUmVpYVRUWEpEMkRmQVVySEstOVY3dFJnU0l4ODZnUm5JSFNrQ0h4UEdXOUdTdlZzd0VfOHBWZVpIc0E?oc=5",
-          "publishedAt": "2026-12-11T00:48:00.000Z",
-          "duration": {
-            "kind": "unknown",
-            "weeks": null
-          }
-        },
-        {
-          "title": "Pedri closing in on Barcelona comeback after adductor injury",
-          "source": "BeSoccer Livescore",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNd2ZkaGZUcnFxOG5jUURSdDlGYzduODlsVjRaOThDM2ZBeW8xcnNpTE9zSlJtOGg4T3p2ejJSSFVxZk9jTGtDdHVZQW1uX1ZEYjFYYUhORnA5emtKZnB3ZlN1MDdCSTdhSVNlUVltX3RWUzV3b0xZbkZhQ0IzWDQwYWRYRllRUG9ubm1PaUluNllrcENoT1N4N2NIREt4QQ?oc=5",
-          "publishedAt": "2026-12-17T15:30:01.000Z",
-          "duration": {
-            "kind": "unknown",
-            "weeks": null
-          }
-        }
-      ],
-      "basis": "Lesão longa (4 fontes): ausência indicada de 5 meses — \"Pedri closing in on Barcelona comeback after adductor injury\"."
-    },
-    {
       "playerId": "250089228",
       "name": "Rafael Leão",
       "teamId": "50067",
@@ -482,7 +406,7 @@
       "teamName": "Liverpool",
       "since": "2026-12-14T12:11:08.000Z",
       "severity": "long",
-      "status": "suspected",
+      "status": "confirmed",
       "expectedBack": "2030-09-30T12:11:08.000Z",
       "assumed": false,
       "outUntilGameday": 8,
@@ -497,9 +421,19 @@
             "weeks": 198,
             "explicit": true
           }
+        },
+        {
+          "title": "Virgil van Dijk injury latest: Liverpool captain ‘improving’ as new update emerges before Tottenham",
+          "source": "AOL.co.uk",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQczMyUGJQOTdPRUVUZ3J2NFlpWTE5YkdkcU9pamtHN3V2cUpDNDgyRGQ5WE9FV3ozRjNWUTltc3FsNExTYjJac3JFNUhYSTFodTlmRUxUSkZQVmJXSnc5Z09NYmRWOUJfVm9nSGQtYzFidmU0dWtyQkdWMEJuZTJCVg?oc=5",
+          "publishedAt": "2026-12-18T15:53:48.000Z",
+          "duration": {
+            "kind": "unknown",
+            "weeks": null
+          }
         }
       ],
-      "basis": "Possível lesão longa (1 fonte): ausência indicada de 46 meses — \"Virgil van Dijk’s rare injury absence ends remarkable 46-month Liverpool streak\"."
+      "basis": "Lesão longa (2 fontes): ausência indicada de 46 meses — \"Virgil van Dijk injury latest: Liverpool captain ‘improving’ as new update emerges before Tottenham\"."
     },
     {
       "playerId": "250144327",
