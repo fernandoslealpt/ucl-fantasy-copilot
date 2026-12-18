@@ -1,18 +1,18 @@
 # UCL Fantasy — atualização de dados
 
-**Gerado:** quinta, 17/12, 22:12 (Lisboa) · **Jornada:** 7 (por jogar) · **Fecho da equipa:** terça, 19/01, 17:45
+**Gerado:** sexta, 18/12, 01:31 (Lisboa) · **Jornada:** 7 (por jogar) · **Fecho da equipa:** terça, 19/01, 17:45
 
 | Fonte | Estado | Pedidos | Registos | Último sucesso | Erro |
 |---|---|---|---|---|---|
-| uefaMatches | ✅ ok | 3 | 144 | quinta, 17/12, 22:12 |  |
-| uefaFantasy | ✅ ok | 1 | 1177 | quinta, 17/12, 22:12 |  |
-| uefaPlayerHistory | ✅ ok | 0 | 0 | quinta, 17/12, 22:12 |  |
-| uefaPrevSeason | ✅ ok | 0 | 1177 | quinta, 17/12, 22:12 |  |
-| uefaCoefficients | ✅ ok | 1 | 415 | quinta, 17/12, 22:12 |  |
+| uefaMatches | ✅ ok | 3 | 144 | sexta, 18/12, 01:31 |  |
+| uefaFantasy | ✅ ok | 1 | 1177 | sexta, 18/12, 01:31 |  |
+| uefaPlayerHistory | ✅ ok | 0 | 0 | sexta, 18/12, 01:31 |  |
+| uefaPrevSeason | ✅ ok | 0 | 1177 | sexta, 18/12, 01:31 |  |
+| uefaCoefficients | ✅ ok | 1 | 415 | sexta, 18/12, 01:31 |  |
 | clubElo | ❌ falhou | 2 | — | — | fetch failed (Connect Timeout Error (attempted address: api.clubelo.com:443, timeout: 10000ms)) |
-| googleNews | ✅ ok | 36 | 267 | quinta, 17/12, 22:12 |  |
-| uefaReads | ✅ ok | 1 | 12 | quinta, 17/12, 22:12 |  |
-| rotowire | ✅ ok | 1 | 0 | quinta, 17/12, 22:12 |  |
+| googleNews | ✅ ok | 36 | 266 | sexta, 18/12, 01:31 |  |
+| uefaReads | ✅ ok | 1 | 10 | sexta, 18/12, 01:31 |  |
+| rotowire | ✅ ok | 1 | 0 | sexta, 18/12, 01:31 |  |
 
 **Totais:** 1177 jogadores · 36 equipas (36 com coeficiente UEFA, 0 com Elo) · 144 jogos
 **Verificações:** pontos por jornada vs. feed oficial: 2985/3525 iguais · jogos do feed fantasy na API UEFA: 18/18
