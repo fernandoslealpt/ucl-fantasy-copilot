@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T14:16:37.341Z",
+  "updatedAt": "2026-12-19T18:36:20.779Z",
   "injuries": [
     {
       "playerId": "250163400",
@@ -118,7 +118,7 @@
       "teamName": "Liverpool",
       "since": "2026-12-09T18:36:36.000Z",
       "severity": "long",
-      "status": "suspected",
+      "status": "confirmed",
       "expectedBack": "2027-06-09T18:36:36.000Z",
       "assumed": true,
       "outUntilGameday": 8,
@@ -132,9 +132,29 @@
             "kind": "long",
             "weeks": 26
           }
+        },
+        {
+          "title": "Giovanni Leoni takes huge step in injury recovery as Liverpool first-team return draws closer",
+          "source": "Liverpool.com",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOeE5RbGVMV2ljQ19YOHd2YmlIaXYzcnBKcy1TbVJjbTV5RXNhQ0lnX3dtcExieWtMSDUweHYzV0dnajFza3R5d0NGTWRGOXRFSzkycV9KUFZLdXBVWTRzdTZTX1kxekJTVU9Db2ZDUEcxU3REZG9vQ05uQmpHWkVQaXZjWXM0eGVTT3RTOU9RSFYwd0FsWmfSAZsBQVVfeXFMUG40LUp0UklJUWxXa05keWNQX1ZIMHVFalVQVGc1LVhpV1UyOXJEUi1Rblp5V1pTbWo3QVFiYUFRWjJTZ3JjUkpVeGtSNFFuM0VDdjJmSUpYYkpLU1pHVzlkN0htVnN5YWREMU10d2NXNmRHTzR3ZGFjYWRRRlRQcXpXS2V0aGVJb1ZzLWJoNkl1bEs4Y0pEd2ZwSWM?oc=5",
+          "publishedAt": "2026-12-19T16:22:23.000Z",
+          "duration": {
+            "kind": "unknown",
+            "weeks": null
+          }
+        },
+        {
+          "title": "Giovanni Leoni plays first 90 mins since injury as Jayden Danns misses penalty",
+          "source": "This Is Anfield",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOYTRNQVVnaDJqOGttMjdIS05XaGN2R0xRdV9tZkJmQjlhM09hSThEOEt5LU9WVFNYQTVNZGNReGRLcEttdkRSM0F5dW5jczJadUJBaXpMRGRkdWdiWE15WDBjaXYtQVRZbXFmTXp6RmltYVdNdDJsRHE4bHdqeDhPakNyVC1PZDl2SE9rRWlnVGlaNUo5OGc?oc=5",
+          "publishedAt": "2026-12-19T16:57:24.000Z",
+          "duration": {
+            "kind": "unknown",
+            "weeks": null
+          }
         }
       ],
-      "basis": "Possível lesão longa (1 fonte): ausência estimada de 6 meses — \"Liverpool defender Giovanni Leoni in final stages of ACL recovery\"."
+      "basis": "Lesão longa (3 fontes): ausência estimada de 6 meses — \"Giovanni Leoni plays first 90 mins since injury as Jayden Danns misses penalty\"."
     },
     {
       "playerId": "250198257",
@@ -441,9 +461,19 @@
             "kind": "unknown",
             "weeks": null
           }
+        },
+        {
+          "title": "Virgil van Dijk Injury: When Will Liverpool Captain Return?",
+          "source": "Sports Illustrated",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOb1p3NmMxLUxUaHJybk9WLUdOWlVNVFAxLVdPZVdCOGFfMnB6YVYwbkRjSHdLaTZ4M1ZBdlVWWW00N1hxWUNUNEVIczU4TVB0dllmSEhrU2dtakxadlJmZTdMZjJONXNfc0tlWTk1RGtTS1VNa1hYY2NmWlRIbUItMWtTSi10bXlOWWsw?oc=5",
+          "publishedAt": "2026-12-19T18:00:01.000Z",
+          "duration": {
+            "kind": "unknown",
+            "weeks": null
+          }
         }
       ],
-      "basis": "Lesão longa (3 fontes): ausência indicada de 46 meses — \"Andoni Iraola gives Virgil van Dijk injury update ahead of Tottenham Hotspur visit\"."
+      "basis": "Lesão longa (4 fontes): ausência indicada de 46 meses — \"Virgil van Dijk Injury: When Will Liverpool Captain Return?\"."
     },
     {
       "playerId": "250144327",
@@ -678,8 +708,8 @@
         },
         {
           "title": "Bayern Munich CEO Jan-Christian Dreesen delivers positive Harry Kane injury update & explains why club won't make January transfer move",
-          "source": "Yahoo",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPZWVGWWxwS2tocndaT3paQWZhSXJXVzVsNy1iS2Q1dzlxOS1vSXpHYXZydENJZTVwV0FDMExpR1FFdk5mTnZ1UUtQVUlWam50b1dXNnlvZmQyVVNrbGFHeFZ0YkRsazEzMWZ6aVd3QTFpNS1jWkJ3NE1TMkdDeFVuaDNvaW1jZw?oc=5",
+          "source": "Yahoo Sports",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPMTdHQzJoN201TjF3YmZkMWdLY3lWbUpWcmFKdlhiVk5CQ3Y4UjV3UTJSMHZaTzU0R0xoTE5XeHpuaE4wdnM2SmhWYmJYWlAxRkEtQlFiejZ1cGNBTWhYNGtMazh2ckZzYTJOS211eF9YRlhadWdhZGZvR2hsaC12ZzdHdVhrUzRwZmpHUVEwLS0?oc=5",
           "publishedAt": "2026-12-19T07:52:00.000Z",
           "duration": {
             "kind": "unknown",
@@ -687,7 +717,7 @@
           }
         }
       ],
-      "basis": "Lesão de semanas (3 fontes): ausência estimada de 8 semanas — \"Bayern Munich CEO Jan-Christian Dreesen delivers positive Harry Kane injury update & explains why club won't make January transfer move\"."
+      "basis": "Lesão de semanas (2 fontes): ausência estimada de 8 semanas — \"Bayern Munich CEO Jan-Christian Dreesen delivers positive Harry Kane injury update & explains why club won't make January transfer move\"."
     },
     {
       "playerId": "250134320",
@@ -837,10 +867,10 @@
       "name": "V. Osimhen",
       "teamId": "50067",
       "teamName": "Galatasaray",
-      "since": "2026-12-16T08:42:23.000Z",
+      "since": "2026-12-16T12:51:56.000Z",
       "severity": "weeks",
       "status": "confirmed",
-      "expectedBack": "2027-02-10T08:42:23.000Z",
+      "expectedBack": "2027-02-10T12:51:56.000Z",
       "assumed": true,
       "outUntilGameday": 8,
       "evidence": [
@@ -905,7 +935,7 @@
           }
         }
       ],
-      "basis": "Lesão de semanas (7 fontes): ausência estimada de 8 semanas — \"Knee Injury: Osimhen Undergoes Fresh Medical Assessment In Germany\"."
+      "basis": "Lesão de semanas (5 fontes): ausência estimada de 8 semanas — \"Knee Injury: Osimhen Undergoes Fresh Medical Assessment In Germany\"."
     }
   ]
 }
