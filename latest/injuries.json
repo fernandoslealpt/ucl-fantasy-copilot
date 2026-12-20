@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T12:31:13.256Z",
+  "updatedAt": "2026-12-20T18:32:10.329Z",
   "injuries": [
     {
       "playerId": "250163400",
@@ -664,6 +664,31 @@
       "basis": "Lesão de semanas (3 fontes): ausência estimada de 8 semanas — \"Bayern Munich CEO Jan-Christian Dreesen delivers positive Harry Kane injury update & explains why club won't make January transfer move\"."
     },
     {
+      "playerId": "250189553",
+      "name": "I. Ganiou",
+      "teamId": "52277",
+      "teamName": "Lens",
+      "since": "2026-12-20T16:46:15.000Z",
+      "severity": "weeks",
+      "status": "suspected",
+      "expectedBack": "2027-02-14T16:46:15.000Z",
+      "assumed": true,
+      "outUntilGameday": 8,
+      "evidence": [
+        {
+          "title": "Mario Gila, knee surgery: AC Milan eye Lens' Ganiou again",
+          "source": "Tu Futbolero",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPc3RpZjBfaFlrWWVHQXRnNG5hYU9xSWtaZmFzaWU3M00xdFc5blRwTk55UHpwZEdkSGFMSDFDaG16allLcnM5MXZvdi12bEU1Smc1ZlNTajNyeEk5c1Q0LTVTNUJXRmE5c19LNUROcHJ3QmU5bG5WMkowWUN6ZmpJTVROQ3JYd1pMY1ljZUVLOVVVd09uQ2w4N1IyeExJdw?oc=5",
+          "publishedAt": "2026-12-20T16:46:15.000Z",
+          "duration": {
+            "kind": "weeks",
+            "weeks": 8
+          }
+        }
+      ],
+      "basis": "Possível lesão de semanas (1 fonte): ausência estimada de 8 semanas — \"Mario Gila, knee surgery: AC Milan eye Lens' Ganiou again\"."
+    },
+    {
       "playerId": "250134320",
       "name": "I. Saibari",
       "teamId": "50037",
@@ -825,81 +850,6 @@
         }
       ],
       "basis": "Possível lesão de semanas (1 fonte): ausência indicada de 4 semanas — \"Villarreal's Tajon Buchanan Out for Several Weeks With Right Hamstring Injury\"."
-    },
-    {
-      "playerId": "250132987",
-      "name": "V. Osimhen",
-      "teamId": "50067",
-      "teamName": "Galatasaray",
-      "since": "2026-12-16T12:51:56.000Z",
-      "severity": "weeks",
-      "status": "confirmed",
-      "expectedBack": "2027-02-10T12:51:56.000Z",
-      "assumed": true,
-      "outUntilGameday": 8,
-      "evidence": [
-        {
-          "title": "‘I’m ashamed of you’, Osimhen blasts Galatasaray fans over fake injury rumours |",
-          "source": "The Eagle Online",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPT0lrZDRqWFBXOEVZUklnMy1veTlsNGFMd2c5dWhjWC0xVWs0LVRTR1d6WVBPMW9yMmRqYWU3cHdXM05WQkdoS1pPQ2xlMDIyVWYxLVA3OGpkTjdfR010S0dKcEtPMzRYeW45OTdtTWpTZlFzcWNsbnFyRjBJWGE0VGg1S0UxazhFQjdoMEJqalhiR0NHVXBFdnFPdDR0cEk0YmxCUnhpc0o?oc=5",
-          "publishedAt": "2026-12-16T12:51:56.000Z",
-          "duration": {
-            "kind": "unknown",
-            "weeks": null
-          }
-        },
-        {
-          "title": "Osimhen unhappy over injury, transfer rumours",
-          "source": "Punch Newspapers",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9kMHE1aThCakpiZUtkOHFMeDJTTGQyX3UxUW1vRG9ONEcwc2s4b0Y3OFpTV1N2SkxZSGh0X3M0SlZsRldSbFp0WVYxNzRCZUpZck1vMnd2WUZGRF9oMy0tRkFOX2FGRzhxejdmNXVwUWIyVWc?oc=5",
-          "publishedAt": "2026-12-16T23:03:02.000Z",
-          "duration": {
-            "kind": "unknown",
-            "weeks": null
-          }
-        },
-        {
-          "title": "Osimhen Slams Galatasaray Fans Over Injury, January Exit Speculation",
-          "source": "New National Star",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNazFSRnpUcjROcWZVblRKRTdHQnJ3VlctMU1TMEpndE1LQk9DSEoydU5tTUNmWk9EYnc4d0I0YnRoVjFZSmRjTXY0R0V6X1VpQjRGTzR6cnlBN2VjWjJhZDhiOUhSQ0tpZzZRUkJVX1hYRlU1aXJORWpfQlQyaC1KMmNLOF9jRjRnUXZzR0RQTlc3UC1jUVBydWw1Q3U?oc=5",
-          "publishedAt": "2026-12-17T01:40:48.000Z",
-          "duration": {
-            "kind": "unknown",
-            "weeks": null
-          }
-        },
-        {
-          "title": "Galatasaray Say Osimhen Still Short Of Full Fitness After Knee Surgery",
-          "source": "LEADERSHIP Newspapers",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPWnpVTlU0Y0VSc2g2N3g4TVlXZm5reUwtdThpX2JDRnEtNHlRdDZiLV9RaDIwaWtmRWdSOWRCRW1NZkw4eVdHUXFfejVlRUZjUVNZbGZ4WnNTMEkwYmFUQWlEWmRxWWMzVzVSbXU4akE4STJVRUtmcDVsM0M0SnVEbkZ4eVNUaU1uTGNLWkZScmNfVGVOaGhSbw?oc=5",
-          "publishedAt": "2026-12-19T01:27:00.000Z",
-          "duration": {
-            "kind": "weeks",
-            "weeks": 8
-          }
-        },
-        {
-          "title": "Victor Osimhen checked in Germany after knee surgery",
-          "source": "Tu Futbolero",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNMWxKR1J2X0Q3ZWhKNm1LcjlzLS1MUk1oeU4tVTkzSTNvenhDb0pPcVBOck5oY1FMQU80VXFmZVMycFBqRWg0d2l1MWVSNUprSWRoTGNzYnp6ZHZQUzdmdXhBU0pxcThmUWF2MnJNRUtkNDROSjN4NExESEgyTDdDTDViX2ZGRHM0UWhRekJ2SWFNWk1MTFlhTzgxdw?oc=5",
-          "publishedAt": "2026-12-19T08:29:27.000Z",
-          "duration": {
-            "kind": "weeks",
-            "weeks": 8
-          }
-        },
-        {
-          "title": "Knee Injury: Osimhen Undergoes Fresh Medical Assessment In Germany",
-          "source": "LEADERSHIP Newspapers",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQeUZvQjlJeTFpbEpwQlhrRXRMZUotV01JdTV3WFFMaDdmdWk3aVdzZVZLN0U2YlAzOU1ySDd1b0staUxwb196Y01yNjhhVzhQWHdQd3I4QXVXRmFkVXRkajVrekNNTGNDSlJwelNHYjVzY0xpSDVXa2U0QjFOamN0eDdkS3BVa1lsX2dxRF9qcU5lUQ?oc=5",
-          "publishedAt": "2026-12-19T19:44:10.000Z",
-          "duration": {
-            "kind": "unknown",
-            "weeks": null
-          }
-        }
-      ],
-      "basis": "Lesão de semanas (5 fontes): ausência estimada de 8 semanas — \"Knee Injury: Osimhen Undergoes Fresh Medical Assessment In Germany\"."
     }
   ]
 }

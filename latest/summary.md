@@ -1,18 +1,18 @@
 # UCL Fantasy — atualização de dados
 
-**Gerado:** domingo, 20/12, 12:31 (Lisboa) · **Jornada:** 7 (por jogar) · **Fecho da equipa:** terça, 19/01, 17:45
+**Gerado:** domingo, 20/12, 18:32 (Lisboa) · **Jornada:** 7 (por jogar) · **Fecho da equipa:** terça, 19/01, 17:45
 
 | Fonte | Estado | Pedidos | Registos | Último sucesso | Erro |
 |---|---|---|---|---|---|
-| uefaMatches | ✅ ok | 3 | 144 | domingo, 20/12, 12:31 |  |
-| uefaFantasy | ✅ ok | 1 | 1177 | domingo, 20/12, 12:31 |  |
-| uefaPlayerHistory | ✅ ok | 0 | 0 | domingo, 20/12, 12:31 |  |
-| uefaPrevSeason | ✅ ok | 0 | 1177 | domingo, 20/12, 12:31 |  |
-| uefaCoefficients | ✅ ok | 1 | 415 | domingo, 20/12, 12:31 |  |
+| uefaMatches | ✅ ok | 3 | 144 | domingo, 20/12, 18:32 |  |
+| uefaFantasy | ✅ ok | 1 | 1177 | domingo, 20/12, 18:32 |  |
+| uefaPlayerHistory | ✅ ok | 0 | 0 | domingo, 20/12, 18:32 |  |
+| uefaPrevSeason | ✅ ok | 0 | 1177 | domingo, 20/12, 18:32 |  |
+| uefaCoefficients | ✅ ok | 1 | 415 | domingo, 20/12, 18:32 |  |
 | clubElo | ❌ falhou | 2 | — | — | fetch failed (Connect Timeout Error (attempted address: api.clubelo.com:443, timeout: 10000ms)) |
-| googleNews | ✅ ok | 47 | 266 | domingo, 20/12, 12:31 |  |
-| uefaReads | ✅ ok | 1 | 3 | domingo, 20/12, 12:31 |  |
-| rotowire | ✅ ok | 1 | 0 | domingo, 20/12, 12:31 |  |
+| googleNews | ✅ ok | 36 | 266 | domingo, 20/12, 18:32 |  |
+| uefaReads | ✅ ok | 1 | 2 | domingo, 20/12, 18:32 |  |
+| rotowire | ✅ ok | 1 | 0 | domingo, 20/12, 18:32 |  |
 
 **Totais:** 1177 jogadores · 36 equipas (36 com coeficiente UEFA, 0 com Elo) · 144 jogos
 **Verificações:** pontos por jornada vs. feed oficial: 2985/3525 iguais · jogos do feed fantasy na API UEFA: 18/18
@@ -50,7 +50,7 @@
 | 7 | S. McTominay | Napoli | MID | 7.5 | 5.7 | 11.8 | 1.57 | 97% | @ Sabah | alta |
 | 8 | Vitinha | Paris | MID | 7.7 | 5.7 | 11.6 | 1.51 | 99% | @ Como | alta |
 | 9 | A. Batrakov | Galatasaray | MID | 4.9 | 5.7 | 9.5 | 1.94 | 73% | vs Feyenoord | média |
-| 10 | A. Grimaldo | Atleti | DEF | 5.6 | 5.5 | 11.6 | 2.06 | 94% | @ Bodø/Glimt | alta |
+| 10 | A. Grimaldo | Atleti | DEF | 5.6 | 5.5 | 11.5 | 2.06 | 94% | @ Bodø/Glimt | alta |
 | 11 | Jude Bellingham | Real Madrid | MID | 8.6 | 5.5 | 9.3 | 1.08 | 73% | vs LASK | média |
 | 12 | Alexsandro | Lille | DEF | 4.7 | 5.3 | 8.9 | 1.90 | 75% | vs S. Bratislava | média |
 | 13 | W. Pacho | Paris | DEF | 6.0 | 5.2 | 10.7 | 1.78 | 98% | @ Como | alta |
