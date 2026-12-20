@@ -1,18 +1,18 @@
 # UCL Fantasy — atualização de dados
 
-**Gerado:** domingo, 20/12, 18:32 (Lisboa) · **Jornada:** 7 (por jogar) · **Fecho da equipa:** terça, 19/01, 17:45
+**Gerado:** domingo, 20/12, 23:39 (Lisboa) · **Jornada:** 7 (por jogar) · **Fecho da equipa:** terça, 19/01, 17:45
 
 | Fonte | Estado | Pedidos | Registos | Último sucesso | Erro |
 |---|---|---|---|---|---|
-| uefaMatches | ✅ ok | 3 | 144 | domingo, 20/12, 18:32 |  |
-| uefaFantasy | ✅ ok | 1 | 1177 | domingo, 20/12, 18:32 |  |
-| uefaPlayerHistory | ✅ ok | 0 | 0 | domingo, 20/12, 18:32 |  |
-| uefaPrevSeason | ✅ ok | 0 | 1177 | domingo, 20/12, 18:32 |  |
-| uefaCoefficients | ✅ ok | 1 | 415 | domingo, 20/12, 18:32 |  |
+| uefaMatches | ✅ ok | 3 | 144 | domingo, 20/12, 23:39 |  |
+| uefaFantasy | ✅ ok | 1 | 1177 | domingo, 20/12, 23:39 |  |
+| uefaPlayerHistory | ✅ ok | 0 | 0 | domingo, 20/12, 23:39 |  |
+| uefaPrevSeason | ✅ ok | 0 | 1177 | domingo, 20/12, 23:39 |  |
+| uefaCoefficients | ✅ ok | 1 | 415 | domingo, 20/12, 23:39 |  |
 | clubElo | ❌ falhou | 2 | — | — | fetch failed (Connect Timeout Error (attempted address: api.clubelo.com:443, timeout: 10000ms)) |
-| googleNews | ✅ ok | 36 | 266 | domingo, 20/12, 18:32 |  |
-| uefaReads | ✅ ok | 1 | 2 | domingo, 20/12, 18:32 |  |
-| rotowire | ✅ ok | 1 | 0 | domingo, 20/12, 18:32 |  |
+| googleNews | ✅ ok | 36 | 267 | domingo, 20/12, 23:39 |  |
+| uefaReads | ✅ ok | 1 | 4 | domingo, 20/12, 23:39 |  |
+| rotowire | ✅ ok | 1 | 0 | domingo, 20/12, 23:39 |  |
 
 **Totais:** 1177 jogadores · 36 equipas (36 com coeficiente UEFA, 0 com Elo) · 144 jogos
 **Verificações:** pontos por jornada vs. feed oficial: 2985/3525 iguais · jogos do feed fantasy na API UEFA: 18/18
@@ -53,9 +53,9 @@
 | 10 | A. Grimaldo | Atleti | DEF | 5.6 | 5.5 | 11.5 | 2.06 | 94% | @ Bodø/Glimt | alta |
 | 11 | Jude Bellingham | Real Madrid | MID | 8.6 | 5.5 | 9.3 | 1.08 | 73% | vs LASK | média |
 | 12 | Alexsandro | Lille | DEF | 4.7 | 5.3 | 8.9 | 1.90 | 75% | vs S. Bratislava | média |
-| 13 | W. Pacho | Paris | DEF | 6.0 | 5.2 | 10.7 | 1.78 | 98% | @ Como | alta |
-| 14 | M. Hermoso | Roma | DEF | 4.9 | 5.2 | 10.4 | 2.11 | 78% | @ AEK Athens | média |
-| 15 | N. Tresoldi | Club Brugge | FWD | 7.3 | 5.1 | 11.1 | 1.51 | 89% | @ Stuttgart | alta |
+| 13 | W. Pacho | Paris | DEF | 6.0 | 5.2 | 10.7 | 1.79 | 98% | @ Como | alta |
+| 14 | N. Tresoldi | Club Brugge | FWD | 7.3 | 5.2 | 11.1 | 1.52 | 89% | @ Stuttgart | alta |
+| 15 | M. Hermoso | Roma | DEF | 4.9 | 5.2 | 10.4 | 2.11 | 78% | @ AEK Athens | média |
 | 16 | E. Fernández | Man City | MID | 7.5 | 5.1 | 9.4 | 1.25 | 89% | @ Lens | alta |
 | 17 | A. Ueda | Lille | FWD | 6.9 | 5.1 | 8.4 | 1.22 | 68% | vs S. Bratislava | média |
 | 18 | Bruno Fernandes | Man Utd | MID | 9.1 | 5.0 | 10.3 | 1.13 | 87% | vs Bayern München | alta |
