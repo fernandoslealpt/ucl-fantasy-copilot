@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T23:08:13.311Z",
+  "updatedAt": "2026-12-20T05:13:34.050Z",
   "injuries": [
     {
       "playerId": "250163400",
@@ -418,81 +418,6 @@
         }
       ],
       "basis": "Possível lesão longa (1 fonte): ausência estimada de 6 meses — \"Tiago Santos ruled out for the rest of the season at Lille\"."
-    },
-    {
-      "playerId": "50327420",
-      "name": "V. van Dijk",
-      "teamId": "7889",
-      "teamName": "Liverpool",
-      "since": "2026-12-14T12:11:08.000Z",
-      "severity": "long",
-      "status": "confirmed",
-      "expectedBack": "2030-09-30T12:11:08.000Z",
-      "assumed": false,
-      "outUntilGameday": 8,
-      "evidence": [
-        {
-          "title": "Andoni Iraola gives Virgil van Dijk injury update ahead of Tottenham Hotspur visit",
-          "source": "Yahoo Sports",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPaW15OXlyWUxKVmxzTl94cG8yOXJiT0pjbTUzVDBjMjZhaEctN0FVc19RWWtmalhkTFVDcm55dzRlSkFvSG02MGlBNWd5eFVwaWNveVZxMnFTcUpCNHRTa3ptOHJaWlBMNWFadndNaDE0dkFZdmpSS3ZmVkFOY2FrVnpYWkhldl9Eb21ka0pYRQ?oc=5",
-          "publishedAt": "2026-12-18T18:06:01.000Z",
-          "duration": {
-            "kind": "unknown",
-            "weeks": null
-          }
-        },
-        {
-          "title": "Virgil van Dijk Injury: When Will Liverpool Captain Return?",
-          "source": "Sports Illustrated",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOb1p3NmMxLUxUaHJybk9WLUdOWlVNVFAxLVdPZVdCOGFfMnB6YVYwbkRjSHdLaTZ4M1ZBdlVWWW00N1hxWUNUNEVIczU4TVB0dllmSEhrU2dtakxadlJmZTdMZjJONXNfc0tlWTk1RGtTS1VNa1hYY2NmWlRIbUItMWtTSi10bXlOWWsw?oc=5",
-          "publishedAt": "2026-12-19T18:00:01.000Z",
-          "duration": {
-            "kind": "unknown",
-            "weeks": null
-          }
-        },
-        {
-          "title": "Iraola issues Van Dijk injury latest after Liverpool star misses Tottenham clash",
-          "source": "London Evening Standard",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQbUl3YVhQUFlxaVE2aUVrM0ZxdGNnbkNkcDA4cFpuVjljTGgyaXdQWGN5N0FoTlo2MW5UNmxyRGs4RUpSM25hNlYzSXJOTzNfcjJTS2dsNW1fck5tOFNkRVRBZ0lkLTlqVFhKQUZIZUFsQXN3OWFpbmg2allSZnpoeHM3ZHh1MXFfWUJlblpjZzZwT0tpaXlKRTBSY2EyeG5v?oc=5",
-          "publishedAt": "2026-12-19T20:30:23.000Z",
-          "duration": {
-            "kind": "unknown",
-            "weeks": null
-          }
-        },
-        {
-          "title": "Andoni Iraola issues Virgil van Dijk injury latest as Liverpool captain misses Tottenham clash",
-          "source": "Yahoo",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQanB1VmxMQ1U2NU5tZ20tN3JNU25LTTVraTlCODJPZklHdGFuOXdIZWRlMzRvLXF3VlA2bmJBbWVVV1JBTExpdURhN3J4ZXk2WU83ZzRMdGJYVWNfRlNZVHNYampFaTJaSXd0OUVHbFk1NWhSS3VMcUQyMWJvU2ltY0tzQ1FSZw?oc=5",
-          "publishedAt": "2026-12-19T20:30:23.000Z",
-          "duration": {
-            "kind": "unknown",
-            "weeks": null
-          }
-        },
-        {
-          "title": "Virgil van Dijk injury statement made by Andoni Iraola as Liverpool boss explains decision",
-          "source": "Liverpool Echo",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQWkc5SXRSdVRsTU9MMDQycTJWWDUyOFprV0M3Q1pVeElWcVA3TEpVWlFiUzJuTmE5Vk1xS3pMOWpqNWpZOWtUcXRwNWg0WDZOMEF1VGd2elVzSnZtMmczX3o1cVVPV2lOSld1Ty1XSDQ3RVR4R0kyV3V0eWpWX3Y1ZXJUNHZ5QjBKbXhpY21mcGxEazk2bF9HT2xRUFp1NWJTSUJiMQ?oc=5",
-          "publishedAt": "2026-12-19T20:43:00.000Z",
-          "duration": {
-            "kind": "unknown",
-            "weeks": null
-          }
-        },
-        {
-          "title": "Andoni Iraola hopeful of Virgil van Dijk injury return vs. Hull - The Athletic",
-          "source": "The New York Times",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOSHNZM2ZSVnA1Z1d4WExMMUJoNmtOb1EtY1Y4WHlfRFA4TWU5V3dWcGc3MFotWktqUVhacGZGYUcwTm9TT0FrMHNVZkVlTV9pZVJKcDVNeWhnWkZPSXdyLXRmU09DekJHcTBub1MwVkNzNUs0ZUh5VEpnS0k5TFpfUnd3dzZxS1VIRXRFLVYxVGZ1cXk0YzVkQWlVQnZvQQ?oc=5",
-          "publishedAt": "2026-12-19T21:21:40.000Z",
-          "duration": {
-            "kind": "unknown",
-            "weeks": null
-          }
-        }
-      ],
-      "basis": "Lesão longa (8 fontes): ausência indicada de 46 meses — \"Andoni Iraola hopeful of Virgil van Dijk injury return vs. Hull - The Athletic\"."
     },
     {
       "playerId": "250144327",
