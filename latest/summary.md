@@ -1,18 +1,18 @@
 # UCL Fantasy — atualização de dados
 
-**Gerado:** segunda, 21/12, 05:49 (Lisboa) · **Jornada:** 7 (por jogar) · **Fecho da equipa:** terça, 19/01, 17:45
+**Gerado:** segunda, 21/12, 15:39 (Lisboa) · **Jornada:** 7 (por jogar) · **Fecho da equipa:** terça, 19/01, 17:45
 
 | Fonte | Estado | Pedidos | Registos | Último sucesso | Erro |
 |---|---|---|---|---|---|
-| uefaMatches | ✅ ok | 3 | 144 | segunda, 21/12, 05:49 |  |
-| uefaFantasy | ✅ ok | 1 | 1177 | segunda, 21/12, 05:49 |  |
-| uefaPlayerHistory | ✅ ok | 0 | 0 | segunda, 21/12, 05:49 |  |
-| uefaPrevSeason | ✅ ok | 0 | 1177 | segunda, 21/12, 05:49 |  |
-| uefaCoefficients | ✅ ok | 1 | 415 | segunda, 21/12, 05:49 |  |
+| uefaMatches | ✅ ok | 3 | 144 | segunda, 21/12, 15:39 |  |
+| uefaFantasy | ✅ ok | 1 | 1177 | segunda, 21/12, 15:39 |  |
+| uefaPlayerHistory | ✅ ok | 0 | 0 | segunda, 21/12, 15:39 |  |
+| uefaPrevSeason | ✅ ok | 0 | 1177 | segunda, 21/12, 15:39 |  |
+| uefaCoefficients | ✅ ok | 1 | 415 | segunda, 21/12, 15:39 |  |
 | clubElo | ❌ falhou | 2 | — | — | fetch failed (Connect Timeout Error (attempted address: api.clubelo.com:443, timeout: 10000ms)) |
-| googleNews | ✅ ok | 36 | 265 | segunda, 21/12, 05:49 |  |
-| uefaReads | ✅ ok | 1 | 4 | segunda, 21/12, 05:49 |  |
-| rotowire | ✅ ok | 1 | 0 | segunda, 21/12, 05:49 |  |
+| googleNews | ✅ ok | 39 | 263 | segunda, 21/12, 15:39 |  |
+| uefaReads | ✅ ok | 1 | 4 | segunda, 21/12, 15:39 |  |
+| rotowire | ✅ ok | 1 | 0 | segunda, 21/12, 15:39 |  |
 
 **Totais:** 1177 jogadores · 36 equipas (36 com coeficiente UEFA, 0 com Elo) · 144 jogos
 **Verificações:** pontos por jornada vs. feed oficial: 2985/3525 iguais · jogos do feed fantasy na API UEFA: 18/18
@@ -49,7 +49,7 @@
 | 6 | M. Greenwood | Fenerbahçe | MID | 7.5 | 5.9 | 10.1 | 1.34 | 94% | vs Villarreal | alta |
 | 7 | S. McTominay | Napoli | MID | 7.5 | 5.7 | 11.8 | 1.57 | 97% | @ Sabah | alta |
 | 8 | Vitinha | Paris | MID | 7.7 | 5.7 | 11.6 | 1.51 | 99% | @ Como | alta |
-| 9 | A. Batrakov | Galatasaray | MID | 4.9 | 5.7 | 9.5 | 1.94 | 73% | vs Feyenoord | média |
+| 9 | A. Batrakov | Galatasaray | MID | 4.9 | 5.6 | 9.5 | 1.94 | 73% | vs Feyenoord | média |
 | 10 | A. Grimaldo | Atleti | DEF | 5.6 | 5.5 | 11.5 | 2.06 | 94% | @ Bodø/Glimt | alta |
 | 11 | Jude Bellingham | Real Madrid | MID | 8.6 | 5.5 | 9.3 | 1.08 | 73% | vs LASK | média |
 | 12 | Alexsandro | Lille | DEF | 4.7 | 5.3 | 8.9 | 1.90 | 75% | vs S. Bratislava | média |
