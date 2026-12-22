@@ -1,18 +1,18 @@
 # UCL Fantasy — atualização de dados
 
-**Gerado:** terça, 22/12, 06:48 (Lisboa) · **Jornada:** 7 (por jogar) · **Fecho da equipa:** terça, 19/01, 17:45
+**Gerado:** terça, 22/12, 15:56 (Lisboa) · **Jornada:** 7 (por jogar) · **Fecho da equipa:** terça, 19/01, 17:45
 
 | Fonte | Estado | Pedidos | Registos | Último sucesso | Erro |
 |---|---|---|---|---|---|
-| uefaMatches | ✅ ok | 3 | 144 | terça, 22/12, 06:48 |  |
-| uefaFantasy | ✅ ok | 1 | 1177 | terça, 22/12, 06:48 |  |
-| uefaPlayerHistory | ✅ ok | 0 | 0 | terça, 22/12, 06:48 |  |
-| uefaPrevSeason | ✅ ok | 0 | 1177 | terça, 22/12, 06:48 |  |
-| uefaCoefficients | ✅ ok | 1 | 415 | terça, 22/12, 06:48 |  |
+| uefaMatches | ✅ ok | 3 | 144 | terça, 22/12, 15:56 |  |
+| uefaFantasy | ✅ ok | 1 | 1177 | terça, 22/12, 15:56 |  |
+| uefaPlayerHistory | ✅ ok | 0 | 0 | terça, 22/12, 15:56 |  |
+| uefaPrevSeason | ✅ ok | 0 | 1177 | terça, 22/12, 15:56 |  |
+| uefaCoefficients | ✅ ok | 1 | 415 | terça, 22/12, 15:56 |  |
 | clubElo | ❌ falhou | 2 | — | — | fetch failed (Connect Timeout Error (attempted address: api.clubelo.com:443, timeout: 10000ms)) |
-| googleNews | ✅ ok | 36 | 260 | terça, 22/12, 06:48 |  |
-| uefaReads | ✅ ok | 1 | 3 | terça, 22/12, 06:48 |  |
-| rotowire | ✅ ok | 1 | 0 | terça, 22/12, 06:48 |  |
+| googleNews | ✅ ok | 36 | 259 | terça, 22/12, 15:56 |  |
+| uefaReads | ✅ ok | 1 | 0 | terça, 22/12, 15:56 |  |
+| rotowire | ✅ ok | 1 | 0 | terça, 22/12, 15:56 |  |
 
 **Totais:** 1177 jogadores · 36 equipas (36 com coeficiente UEFA, 0 com Elo) · 144 jogos
 **Verificações:** pontos por jornada vs. feed oficial: 2985/3525 iguais · jogos do feed fantasy na API UEFA: 18/18
@@ -52,7 +52,7 @@
 | 9 | A. Batrakov | Galatasaray | MID | 4.9 | 5.6 | 9.5 | 1.94 | 73% | vs Feyenoord | média |
 | 10 | A. Grimaldo | Atleti | DEF | 5.6 | 5.5 | 11.5 | 2.06 | 94% | @ Bodø/Glimt | alta |
 | 11 | Jude Bellingham | Real Madrid | MID | 8.6 | 5.5 | 9.3 | 1.08 | 73% | vs LASK | média |
-| 12 | Alexsandro | Lille | DEF | 4.7 | 5.3 | 8.9 | 1.90 | 75% | vs S. Bratislava | média |
+| 12 | Alexsandro | Lille | DEF | 4.7 | 5.3 | 8.9 | 1.89 | 75% | vs S. Bratislava | média |
 | 13 | W. Pacho | Paris | DEF | 6.0 | 5.2 | 10.7 | 1.79 | 98% | @ Como | alta |
 | 14 | N. Tresoldi | Club Brugge | FWD | 7.3 | 5.2 | 11.1 | 1.52 | 89% | @ Stuttgart | alta |
 | 15 | M. Hermoso | Roma | DEF | 4.9 | 5.2 | 10.3 | 2.11 | 78% | @ AEK Athens | média |
