@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T15:56:40.697Z",
+  "updatedAt": "2026-12-22T21:31:25.685Z",
   "injuries": [
     {
       "playerId": "250163400",
@@ -119,8 +119,8 @@
       "since": "2026-12-09T18:36:36.000Z",
       "severity": "long",
       "status": "confirmed",
-      "expectedBack": "2027-06-09T18:36:36.000Z",
-      "assumed": true,
+      "expectedBack": "2028-03-08T18:36:36.000Z",
+      "assumed": false,
       "outUntilGameday": 8,
       "evidence": [
         {
@@ -152,9 +152,20 @@
             "kind": "unknown",
             "weeks": null
           }
+        },
+        {
+          "title": "Giovanni Leoni has two Liverpool targets in January as defender ends 15-month injury wait",
+          "source": "Liverpool Echo",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPVFRMdHZJbFBhNGVTLTB6SmU2S2xOR0JBRl9JMUVFQWx0QUswa0M4Wm5lTUxXYzdFejFaX2g5NGZiVkZjYzhRVjJOUGQwdXNabnJEYXEwam9NeC14NWNnYWIyWl95NzhlbmdqMWhtMmMtQ1pnYWFnVlp2aVRrbVVPX0I3bU1XX2hhdjJxYjNIV3BhdW51NkFSSVJSMGpFMGQ1Tk9rWHFhdWdHQdIBrwFBVV95cUxQVmFwZlY2dmstRkJ1eUVSZmtnZXYwWEpqSDVRY3hNVEFacm92QWZ4SUtteXRVdDdmaDcwWTE2dVJ0dURXVXFsUEdTQkZ3a3RRLXhpd1U1Rm5SQm1xa0J2N25GLVlmMU9mckZqem1udTNGVHNqSzdkMXk5Z2FPWURuUmJ2TVdPd19nRFcwQUt4aGZlal8waGxSV0N5NGVpREJaaklvSkRaZk5JTXItbWZN?oc=5",
+          "publishedAt": "2026-12-22T17:39:03.000Z",
+          "duration": {
+            "kind": "long",
+            "weeks": 65,
+            "explicit": true
+          }
         }
       ],
-      "basis": "Lesão longa (3 fontes): ausência estimada de 6 meses — \"Giovanni Leoni plays first 90 mins since injury as Jayden Danns misses penalty\"."
+      "basis": "Lesão longa (4 fontes): ausência indicada de 15 meses — \"Giovanni Leoni has two Liverpool targets in January as defender ends 15-month injury wait\"."
     },
     {
       "playerId": "250198257",
