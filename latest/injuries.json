@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T02:30:53.779Z",
+  "updatedAt": "2026-12-23T11:34:51.024Z",
   "injuries": [
     {
       "playerId": "250163400",
@@ -861,6 +861,31 @@
         }
       ],
       "basis": "Possível lesão de semanas (1 fonte): ausência indicada de 4 semanas — \"Villarreal's Tajon Buchanan Out for Several Weeks With Right Hamstring Injury\"."
+    },
+    {
+      "playerId": "250132987",
+      "name": "V. Osimhen",
+      "teamId": "50067",
+      "teamName": "Galatasaray",
+      "since": "2026-12-23T08:08:24.000Z",
+      "severity": "weeks",
+      "status": "suspected",
+      "expectedBack": "2027-02-17T08:08:24.000Z",
+      "assumed": true,
+      "outUntilGameday": 8,
+      "evidence": [
+        {
+          "title": "Osimhen covers surgery cost for Nigerian amateur footballer who appealed on X",
+          "source": "Legit.ng",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQNlQxSFZuZlhjeDZncHVBbFBBMVRHWllrX1RWRFRtR1dFUkdOQUR3bjE5QmpMVnJPcHFUbDg4R3J2VjlFRUZaSjdWdUQzaFRobHdMTjRtRVJuNnhDOG9HTGZjdVNjQ0s3emlIN3BONGFvOUZmeDhVUG92QjBYUDByc2JXZlNnLUNaS0I4dWxZdFFZMWs1bFN1UGxGY1FKak5YSFBodWYxR25iWkxOVGJXOHZTMkMxOG5MR0gydURyRHJaWnhrOXc?oc=5",
+          "publishedAt": "2026-12-23T08:08:24.000Z",
+          "duration": {
+            "kind": "weeks",
+            "weeks": 8
+          }
+        }
+      ],
+      "basis": "Possível lesão de semanas (1 fonte): ausência estimada de 8 semanas — \"Osimhen covers surgery cost for Nigerian amateur footballer who appealed on X\"."
     }
   ]
 }
