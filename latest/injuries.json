@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T11:34:51.024Z",
+  "updatedAt": "2026-12-23T19:04:50.202Z",
   "injuries": [
     {
       "playerId": "250163400",
@@ -163,9 +163,19 @@
             "weeks": 65,
             "explicit": true
           }
+        },
+        {
+          "title": "Liverpool injury news: Giovanni Leoni return update provided by Andoni Iraola after Under-21s appearances",
+          "source": "Sports Mole",
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPWWgxbWNCM1NCblBjdXZSUVpCN1Y3ZTczN3Zid1JFYWdnQ1QwVC12YXhHbDQ1TFNYWW9ONFlkNWtWSkg4RnF2cHRIa2lOdkRTbGZxQVdQUkNmRllMWWV2OFhiaVVRUmVTRnVlWXRFYnVnM0tYTVpUQWpuN1g2OGFMT1dKamg1SWNfZ3g2T2tVcEhXMm9qWWVfaHczX0J0TFU0NzJ6MExxWTk4LVRhTXBTYWhmcEQ3eFVuSXVYcUJfVEJBSUxUZGotZlRUZ3RGS2tGSlJPUjFoWFA?oc=5",
+          "publishedAt": "2026-12-23T17:45:36.000Z",
+          "duration": {
+            "kind": "unknown",
+            "weeks": null
+          }
         }
       ],
-      "basis": "Lesão longa (4 fontes): ausência indicada de 15 meses — \"Giovanni Leoni has two Liverpool targets in January as defender ends 15-month injury wait\"."
+      "basis": "Lesão longa (5 fontes): ausência indicada de 15 meses — \"Liverpool injury news: Giovanni Leoni return update provided by Andoni Iraola after Under-21s appearances\"."
     },
     {
       "playerId": "250198257",
@@ -681,7 +691,7 @@
       "teamName": "Lens",
       "since": "2026-12-20T16:46:15.000Z",
       "severity": "weeks",
-      "status": "suspected",
+      "status": "confirmed",
       "expectedBack": "2027-02-14T16:46:15.000Z",
       "assumed": true,
       "outUntilGameday": 8,
@@ -695,9 +705,19 @@
             "kind": "weeks",
             "weeks": 8
           }
+        },
+        {
+          "title": "A.C. Milan Explore Move for Lens Defender Ismaëlo Ganiou After Gila Injury",
+          "source": "The Eastern Herald",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQdHJfU21kb0ktVW1idGFWSjZtaE16azk1SXVCSUZJd0FEVzNNbnVLRjUzd0oyNjk1Rl9yUUFSTTJTQnNneEVoTkZfMk1wUDQ1Uk9iN2loT3QyUElDTE41QVJwU1BVZjV4MC1sZmYtdWxHZlpLaldiVmo0VEttbWp5R3M1eFJCdFUxMVE3UW92MA?oc=5",
+          "publishedAt": "2026-12-23T13:53:27.000Z",
+          "duration": {
+            "kind": "unknown",
+            "weeks": null
+          }
         }
       ],
-      "basis": "Possível lesão de semanas (1 fonte): ausência estimada de 8 semanas — \"Mario Gila, knee surgery: AC Milan eye Lens' Ganiou again\"."
+      "basis": "Lesão de semanas (2 fontes): ausência estimada de 8 semanas — \"A.C. Milan Explore Move for Lens Defender Ismaëlo Ganiou After Gila Injury\"."
     },
     {
       "playerId": "250134320",
@@ -869,7 +889,7 @@
       "teamName": "Galatasaray",
       "since": "2026-12-23T08:08:24.000Z",
       "severity": "weeks",
-      "status": "suspected",
+      "status": "confirmed",
       "expectedBack": "2027-02-17T08:08:24.000Z",
       "assumed": true,
       "outUntilGameday": 8,
@@ -883,9 +903,19 @@
             "kind": "weeks",
             "weeks": 8
           }
+        },
+        {
+          "title": "Galatasaray warned they cannot win title without injured Victor Osimhen",
+          "source": "AfricaSoccer.com",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQRDRXenhBSnFTbDlqS1V3djlnOGd4THc2RXpKNXBpWXlqZFh3eklzUkdKTno2ZFFvY3ZDNTNUNXZCNDdaU3VET3ljZzM5dUYyYzI1YXlDWEdGWlFtQ2t1NzZob09BVkVCakJlY2R6Y0otWWVwbnRNazRpX1Zubjc1OEdmY3UtNExaN253RUlNSEVLN1dmSGJFSFFLM3NDdw?oc=5",
+          "publishedAt": "2026-12-23T17:35:33.000Z",
+          "duration": {
+            "kind": "unknown",
+            "weeks": null
+          }
         }
       ],
-      "basis": "Possível lesão de semanas (1 fonte): ausência estimada de 8 semanas — \"Osimhen covers surgery cost for Nigerian amateur footballer who appealed on X\"."
+      "basis": "Lesão de semanas (2 fontes): ausência estimada de 8 semanas — \"Galatasaray warned they cannot win title without injured Victor Osimhen\"."
     }
   ]
 }
