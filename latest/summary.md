@@ -1,17 +1,18 @@
 # UCL Fantasy — atualização de dados
 
-**Gerado:** quarta, 23/12, 21:36 (Lisboa) · **Jornada:** 7 (por jogar) · **Fecho da equipa:** terça, 19/01, 17:45
+**Gerado:** quinta, 24/12, 00:28 (Lisboa) · **Jornada:** 7 (por jogar) · **Fecho da equipa:** terça, 19/01, 17:45
 
 | Fonte | Estado | Pedidos | Registos | Último sucesso | Erro |
 |---|---|---|---|---|---|
-| uefaMatches | ✅ ok | 3 | 144 | quarta, 23/12, 21:36 |  |
-| uefaFantasy | ✅ ok | 1 | 1177 | quarta, 23/12, 21:36 |  |
-| uefaPlayerHistory | ✅ ok | 0 | 0 | quarta, 23/12, 21:36 |  |
-| uefaPrevSeason | ✅ ok | 0 | 1177 | quarta, 23/12, 21:36 |  |
-| uefaCoefficients | ✅ ok | 1 | 415 | quarta, 23/12, 21:36 |  |
+| uefaMatches | ✅ ok | 3 | 144 | quinta, 24/12, 00:28 |  |
+| uefaFantasy | ✅ ok | 1 | 1177 | quinta, 24/12, 00:28 |  |
+| uefaPlayerHistory | ✅ ok | 0 | 0 | quinta, 24/12, 00:28 |  |
+| uefaPrevSeason | ✅ ok | 0 | 1177 | quinta, 24/12, 00:28 |  |
+| uefaCoefficients | ✅ ok | 1 | 415 | quinta, 24/12, 00:28 |  |
 | clubElo | ❌ falhou | 2 | — | — | fetch failed (Connect Timeout Error (attempted address: api.clubelo.com:443, timeout: 10000ms)) |
-| googleNews | ✅ ok | 0 | 257 | quarta, 23/12, 19:04 |  |
-| rotowire | ✅ ok | 1 | 0 | quarta, 23/12, 21:36 |  |
+| googleNews | ✅ ok | 36 | 259 | quinta, 24/12, 00:28 |  |
+| uefaReads | ✅ ok | 1 | 1 | quinta, 24/12, 00:28 |  |
+| rotowire | ✅ ok | 1 | 0 | quinta, 24/12, 00:28 |  |
 
 **Totais:** 1177 jogadores · 36 equipas (36 com coeficiente UEFA, 0 com Elo) · 144 jogos
 **Verificações:** pontos por jornada vs. feed oficial: 2985/3525 iguais · jogos do feed fantasy na API UEFA: 18/18
@@ -40,7 +41,7 @@
 
 | # | Jogador | Equipa | Pos | €M | xP J | xP 3J | xP/€M | P(titular) | Adversário | Confiança |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 1 | K. Mbappé | Real Madrid | FWD | 11.2 | 10.8 | 17.4 | 1.55 | 95% | vs LASK | alta |
+| 1 | K. Mbappé | Real Madrid | FWD | 11.2 | 9.7 | 16.2 | 1.45 | 81% | vs LASK | alta |
 | 2 | E. Haaland | Man City | FWD | 11.2 | 6.9 | 12.2 | 1.09 | 92% | @ Lens | alta |
 | 3 | F. Valverde | Real Madrid | MID | 7.2 | 6.4 | 11.1 | 1.54 | 87% | vs LASK | alta |
 | 4 | Y. Diomande | Real Madrid | MID | 7.5 | 6.4 | 10.8 | 1.44 | 75% | vs LASK | média |

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T21:36:11.876Z",
+  "updatedAt": "2026-12-24T00:28:07.961Z",
   "injuries": [
     {
       "playerId": "250163400",
@@ -913,9 +913,19 @@
             "kind": "unknown",
             "weeks": null
           }
+        },
+        {
+          "title": "Knee Injury: Osimhen Undergoes Fresh Medical Assessment In Germany",
+          "source": "LEADERSHIP Newspapers",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQeUZvQjlJeTFpbEpwQlhrRXRMZUotV01JdTV3WFFMaDdmdWk3aVdzZVZLN0U2YlAzOU1ySDd1b0staUxwb196Y01yNjhhVzhQWHdQd3I4QXVXRmFkVXRkajVrekNNTGNDSlJwelNHYjVzY0xpSDVXa2U0QjFOamN0eDdkS3BVa1lsX2dxRF9qcU5lUQ?oc=5",
+          "publishedAt": "2026-12-23T21:27:38.000Z",
+          "duration": {
+            "kind": "unknown",
+            "weeks": null
+          }
         }
       ],
-      "basis": "Lesão de semanas (2 fontes): ausência estimada de 8 semanas — \"Galatasaray warned they cannot win title without injured Victor Osimhen\"."
+      "basis": "Lesão de semanas (3 fontes): ausência estimada de 8 semanas — \"Knee Injury: Osimhen Undergoes Fresh Medical Assessment In Germany\"."
     }
   ]
 }
