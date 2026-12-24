@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T08:57:11.451Z",
+  "updatedAt": "2026-12-24T17:19:26.850Z",
   "injuries": [
     {
       "playerId": "250163400",
@@ -930,36 +930,6 @@
       "outUntilGameday": 8,
       "evidence": [
         {
-          "title": "Osimhen covers surgery cost for Nigerian amateur footballer who appealed on X",
-          "source": "Legit.ng",
-          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQNlQxSFZuZlhjeDZncHVBbFBBMVRHWllrX1RWRFRtR1dFUkdOQUR3bjE5QmpMVnJPcHFUbDg4R3J2VjlFRUZaSjdWdUQzaFRobHdMTjRtRVJuNnhDOG9HTGZjdVNjQ0s3emlIN3BONGFvOUZmeDhVUG92QjBYUDByc2JXZlNnLUNaS0I4dWxZdFFZMWs1bFN1UGxGY1FKak5YSFBodWYxR25iWkxOVGJXOHZTMkMxOG5MR0gydURyRHJaWnhrOXc?oc=5",
-          "publishedAt": "2026-12-23T08:08:24.000Z",
-          "duration": {
-            "kind": "weeks",
-            "weeks": 8
-          }
-        },
-        {
-          "title": "Galatasaray warned they cannot win title without injured Victor Osimhen",
-          "source": "AfricaSoccer.com",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQRDRXenhBSnFTbDlqS1V3djlnOGd4THc2RXpKNXBpWXlqZFh3eklzUkdKTno2ZFFvY3ZDNTNUNXZCNDdaU3VET3ljZzM5dUYyYzI1YXlDWEdGWlFtQ2t1NzZob09BVkVCakJlY2R6Y0otWWVwbnRNazRpX1Zubjc1OEdmY3UtNExaN253RUlNSEVLN1dmSGJFSFFLM3NDdw?oc=5",
-          "publishedAt": "2026-12-23T17:35:33.000Z",
-          "duration": {
-            "kind": "unknown",
-            "weeks": null
-          }
-        },
-        {
-          "title": "Knee Injury: Osimhen Undergoes Fresh Medical Assessment In Germany",
-          "source": "LEADERSHIP Newspapers",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQeUZvQjlJeTFpbEpwQlhrRXRMZUotV01JdTV3WFFMaDdmdWk3aVdzZVZLN0U2YlAzOU1ySDd1b0staUxwb196Y01yNjhhVzhQWHdQd3I4QXVXRmFkVXRkajVrekNNTGNDSlJwelNHYjVzY0xpSDVXa2U0QjFOamN0eDdkS3BVa1lsX2dxRF9qcU5lUQ?oc=5",
-          "publishedAt": "2026-12-23T21:27:38.000Z",
-          "duration": {
-            "kind": "unknown",
-            "weeks": null
-          }
-        },
-        {
           "title": "Galatasaray intensify pitch overhaul after Osimhen injury",
           "source": "Punch Newspapers",
           "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPd25pLS1NT2lhd3JaLS0yOVZMV0xYLWViT3RvcTl3QkdRbHJhcW9hVG1JZW83QzVRVEpPcGJaT21vcUpuQ2RkMm92VjhmRHZrTElBUVdhZXRiVnFMSWpITjk2akpwNldUQXljYmtIT2c3cUlOZmdLUUlzc3RYS3dKUlNRUUk?oc=5",
@@ -970,17 +940,57 @@
           }
         },
         {
+          "title": "Galatasaray Replace RAMS Park Turf After Osimhen Injury Controversy",
+          "source": "Brand Icon Image",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPem5pOEY1Y1JNaWNadkJvM2x0V0hKMEF1WW1oaXJuakJvY1lfYS1TU0VaNXkzZjV6R2FPejZsOEhQQTFnaWdTS2RfVGNxS1BYaEJ5OUJ4RlZMZDlzM3otUDFKUnFrY0JfSDJ2X0ZidzNCNXhyUjNkRTlGcGZZNkxwbW0xcVc?oc=5",
+          "publishedAt": "2026-12-24T09:01:00.000Z",
+          "duration": {
+            "kind": "unknown",
+            "weeks": null
+          }
+        },
+        {
+          "title": "Victor Osimhen: How striker’s injury could hurt Galatasaray’s title ambitions",
+          "source": "Afrik-Foot",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE91bzhkMXB2bG5YSmJkaTVwVU5aSTZXTHUtWS1rT2VjUE90X3hCcngzRmthMWZCczZOSldITHYxQWtzVzhMSkVQZ3lIQUJETnZMT3JOZnJLMW4wRDl2Z3NORk1vR0ZuRUZYa0Z0QXBtWEtkZDVyQkxhRWNR?oc=5",
+          "publishedAt": "2026-12-24T09:51:45.000Z",
+          "duration": {
+            "kind": "unknown",
+            "weeks": null
+          }
+        },
+        {
           "title": "Galatasaray Say Osimhen Still Short Of Full Fitness After Knee Surgery",
           "source": "LEADERSHIP Newspapers",
           "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPWnpVTlU0Y0VSc2g2N3g4TVlXZm5reUwtdThpX2JDRnEtNHlRdDZiLV9RaDIwaWtmRWdSOWRCRW1NZkw4eVdHUXFfejVlRUZjUVNZbGZ4WnNTMEkwYmFUQWlEWmRxWWMzVzVSbXU4akE4STJVRUtmcDVsM0M0SnVEbkZ4eVNUaU1uTGNLWkZScmNfVGVOaGhSbw?oc=5",
-          "publishedAt": "2026-12-24T01:13:53.000Z",
+          "publishedAt": "2026-12-24T14:01:39.000Z",
           "duration": {
             "kind": "weeks",
             "weeks": 8
           }
+        },
+        {
+          "title": "Galatasaray fans thought it was an injury! Osimhen has another problem.",
+          "source": "Haberler.com",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNdDJZZkdfZGpxT0tLNlM4SEc3Q0swYjFUMTMwRWRiSTZMT18yeWJJdE9xQUtMTHJwZDNvU1hWbElyeFJGdnVubnlhdzUzR1BETjVQNGVrQlphT1lpSHdXOUtjU1NVWEpGWmVzNUlJdlc0MWVid1pNaGRVb3NTWGowWHNoejVRMlJ4Smc?oc=5",
+          "publishedAt": "2026-12-24T14:07:09.000Z",
+          "duration": {
+            "kind": "unknown",
+            "weeks": null
+          }
+        },
+        {
+          "title": "Galatasaray urged to ‘buy Orban immediately’ amidst Osimhen injury struggles",
+          "source": "Pulse Nigeria",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNSTRUT2loVVNXbjZoSWlWU1hrS1duUXl5a0J0TlVHWDQ1ZS1ndmVDbTBrUmtQZFlEdWtSYlRWMDRoSl9ibTlYdXM3MnFrcWpXWkRFT2FXN0c0azA4SkpiZ3pHYnBuXzBRbUxZV1BxX1BzcWJfS1lvc3M3ZE1mRzU3R2cxVmVKUHdpQTBTTlBTWGhfdVVqOFB0cUJkbw?oc=5",
+          "publishedAt": "2026-12-24T15:11:15.000Z",
+          "duration": {
+            "kind": "unknown",
+            "weeks": null
+          }
         }
       ],
-      "basis": "Lesão de semanas (4 fontes): ausência estimada de 8 semanas — \"Galatasaray Say Osimhen Still Short Of Full Fitness After Knee Surgery\"."
+      "basis": "Lesão de semanas (8 fontes): ausência estimada de 8 semanas — \"Galatasaray urged to ‘buy Orban immediately’ amidst Osimhen injury struggles\"."
     }
   ]
 }
