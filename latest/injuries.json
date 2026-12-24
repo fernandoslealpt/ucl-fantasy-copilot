@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T17:19:26.850Z",
+  "updatedAt": "2026-12-24T23:01:48.168Z",
   "injuries": [
     {
       "playerId": "250163400",
@@ -922,33 +922,13 @@
       "name": "V. Osimhen",
       "teamId": "50067",
       "teamName": "Galatasaray",
-      "since": "2026-12-23T08:08:24.000Z",
+      "since": "2026-12-24T00:28:12.000Z",
       "severity": "weeks",
       "status": "confirmed",
-      "expectedBack": "2027-02-17T08:08:24.000Z",
+      "expectedBack": "2027-02-18T00:28:12.000Z",
       "assumed": true,
       "outUntilGameday": 8,
       "evidence": [
-        {
-          "title": "Galatasaray intensify pitch overhaul after Osimhen injury",
-          "source": "Punch Newspapers",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPd25pLS1NT2lhd3JaLS0yOVZMV0xYLWViT3RvcTl3QkdRbHJhcW9hVG1JZW83QzVRVEpPcGJaT21vcUpuQ2RkMm92VjhmRHZrTElBUVdhZXRiVnFMSWpITjk2akpwNldUQXljYmtIT2c3cUlOZmdLUUlzc3RYS3dKUlNRUUk?oc=5",
-          "publishedAt": "2026-12-24T00:28:12.000Z",
-          "duration": {
-            "kind": "unknown",
-            "weeks": null
-          }
-        },
-        {
-          "title": "Galatasaray Replace RAMS Park Turf After Osimhen Injury Controversy",
-          "source": "Brand Icon Image",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPem5pOEY1Y1JNaWNadkJvM2x0V0hKMEF1WW1oaXJuakJvY1lfYS1TU0VaNXkzZjV6R2FPejZsOEhQQTFnaWdTS2RfVGNxS1BYaEJ5OUJ4RlZMZDlzM3otUDFKUnFrY0JfSDJ2X0ZidzNCNXhyUjNkRTlGcGZZNkxwbW0xcVc?oc=5",
-          "publishedAt": "2026-12-24T09:01:00.000Z",
-          "duration": {
-            "kind": "unknown",
-            "weeks": null
-          }
-        },
         {
           "title": "Victor Osimhen: How striker’s injury could hurt Galatasaray’s title ambitions",
           "source": "Afrik-Foot",
@@ -983,14 +963,34 @@
           "title": "Galatasaray urged to ‘buy Orban immediately’ amidst Osimhen injury struggles",
           "source": "Pulse Nigeria",
           "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNSTRUT2loVVNXbjZoSWlWU1hrS1duUXl5a0J0TlVHWDQ1ZS1ndmVDbTBrUmtQZFlEdWtSYlRWMDRoSl9ibTlYdXM3MnFrcWpXWkRFT2FXN0c0azA4SkpiZ3pHYnBuXzBRbUxZV1BxX1BzcWJfS1lvc3M3ZE1mRzU3R2cxVmVKUHdpQTBTTlBTWGhfdVVqOFB0cUJkbw?oc=5",
-          "publishedAt": "2026-12-24T15:11:15.000Z",
+          "publishedAt": "2026-12-24T15:11:55.000Z",
+          "duration": {
+            "kind": "unknown",
+            "weeks": null
+          }
+        },
+        {
+          "title": "Osimhen refuses to take Christmas off as Galatasaray reveal encouraging injury update",
+          "source": "Afrik-Foot",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOME9lMGp3WXpxQXloS2tTazhNbFhJT2FKZmxxdWFIWmNveEFoVmV5RmxXRGdONEY2dnpKbW1pUzI1blFJaHptNWlramZSZ3M3STBTTDlMb015ZmVMcXRTLU00WFZGTnlBZ3ZGaERKdjJFbXNXdUMzSW0zdEF0QkVEcA?oc=5",
+          "publishedAt": "2026-12-24T20:33:32.000Z",
+          "duration": {
+            "kind": "unknown",
+            "weeks": null
+          }
+        },
+        {
+          "title": "Galatasaray Releases Statement With New Update on Victor Osimhen’s Injury Ahead of 2027",
+          "source": "Legit.ng",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPREU5WDVXQ1JMY2g3bFVXSk5mTDdlZElBWTR3RGpSQjN2Z01jV3ZvV19QNFlGR1MxZVl4TG5WcVhQNDlLNTZzS2Z2ZmdiR0ZnNFpMSkxYS3NrYnlBNUNZT0VrUWtaOGhJQVVoV0szM0Q4dUltVnBkbkJPQlFsakIyRFgtTERXREJRNmVPd1AzVTNyQ01RMm9NWEZneFptT1RIX19YUVpLbTRvSkdJNWwwNA?oc=5",
+          "publishedAt": "2026-12-24T21:31:22.000Z",
           "duration": {
             "kind": "unknown",
             "weeks": null
           }
         }
       ],
-      "basis": "Lesão de semanas (8 fontes): ausência estimada de 8 semanas — \"Galatasaray urged to ‘buy Orban immediately’ amidst Osimhen injury struggles\"."
+      "basis": "Lesão de semanas (7 fontes): ausência estimada de 8 semanas — \"Galatasaray Releases Statement With New Update on Victor Osimhen’s Injury Ahead of 2027\"."
     }
   ]
 }
