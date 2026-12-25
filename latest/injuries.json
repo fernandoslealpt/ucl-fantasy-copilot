@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T15:47:19.177Z",
+  "updatedAt": "2026-12-25T21:21:31.543Z",
   "injuries": [
     {
       "playerId": "250163400",
@@ -403,52 +403,6 @@
         }
       ],
       "basis": "Possível lesão longa (1 fonte): ausência estimada de 6 meses — \"The worst-case scenario for Leao at Galatasaray has come true! He’s out for the rest of the season, and his return is uncertain\"."
-    },
-    {
-      "playerId": "250132829",
-      "name": "Rodrygo",
-      "teamId": "50051",
-      "teamName": "Real Madrid",
-      "since": "2026-12-11T19:06:17.000Z",
-      "severity": "long",
-      "status": "confirmed",
-      "expectedBack": "2027-09-10T19:06:17.000Z",
-      "assumed": false,
-      "outUntilGameday": 8,
-      "evidence": [
-        {
-          "title": "When will Rodrygo play for Real Madrid again after his serious knee injury",
-          "source": "Demócrata",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOUDlzRTA1ZE9YUk92OWliaFd3YVFVWjJlWkpLUFdaOXNEM2VnTkJsbzVTNUxVZ05JN1BhRFhmYVZrRTA5TzVYZWJDbXVQSzFMS3RaWGZHVlRWRlY2dGhzc01lZWIwRFk1aEVVTncxRHB0YW1TTy1iRkYwLWFDM0VSNEI5SXdSNXZtVm54LTRCVFhSNnBySWkwZldVMG1ycFlwNWFQSGxaQnJfZnRyS2040gG0AUFVX3lxTE5LLWNadnlDZjl5eVRPUkFETXlHek4tMGdSMjNRLXhjNndIWWtQbGx5TkZ3Wm45QmM2cE5BUE11MGxKZm1GMWRndjJodHZkMF9oaFhFZUV0VF9zTVdtcDVCeU5xRFpWbXlVWnNwc2Viekk5cWl4R0Frdjl3eDk3M1BCMGl6dHlGdkIzbUxVQXk4aHRzRk5kMnVPb25NMkhqT29lc0Nlb0pBWEo4cnYyV3g4clNTSw?oc=5",
-          "publishedAt": "2026-12-11T19:06:17.000Z",
-          "duration": {
-            "kind": "unknown",
-            "weeks": null
-          }
-        },
-        {
-          "title": "Rodrygo trains with Real Madrid 9 months after knee injury",
-          "source": "NEWS.am Sport",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPZEEtZHEwRDdRSlczSXB2cnRLU25UT1ZKTnVNSnNnLXJjT1hCMUMtYXRVN2tOd09lU2phLUQwZ0hBWDM0NE9hODUzemZKcjJpTkxVeng1cXFRem5VQ3c0dFI2MEJfcXNtYUN2UXpCQ0tTR0FFWk9FOE5oQmdMSFYxSy04NlZ1dnRQY0I4S2lrbVBoQkxacmxka0VHTFlLQ21oSDB3?oc=5",
-          "publishedAt": "2026-12-11T20:59:15.000Z",
-          "duration": {
-            "kind": "long",
-            "weeks": 39,
-            "explicit": true
-          }
-        },
-        {
-          "title": "LaLiga: Real Madrid Makes a Bold Move on Rodrygo's Future After His Long Injury—What’s Next in the Transfer Market?",
-          "source": "Al Bat",
-          "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPeDZUYXFDaVdHMV96WkNLeHZBbG5XQ05OZDA5V0h6Mnp4M3NDUlZSZkJkYXprMmZuOU9MZWVCWUl2WGZCZFBXQnp6WVNUYkU5ZG1zQ01oMFRWcHN3aWxHcTdYbmhZRnk1ZVQxbnR5T3ZzNlZXOGtjZEZzOUc4UzN1NC1hWkNqa01vVlBjRkEwX0ViTndRMXJ6V21oOTVKbXFFM3M2SVhzOUZoT2NwUk9pWGh6bmRpekRMZ0pyVG91NjE5VS1uU3REMUtNUVdjQktCODRDd19rRDgxbURtbGRXR0pJQ3RpQlBoWWQxUkNfUXrSAfYBQVVfeXFMTmhpZ09oVWlxSHZWbWZNRS1MRFdEcW91WWpkWGUwYWxsQTdBMG82cnFNbXhzOHJUV2FTd0dpOUE2dlRlcXhob1F3LUMxQVRTek9QR2tSYmxnTHhnZmdBckp5djdKbVJOelFYUElyR3NSUnBqOWgzVFl6dEdGdzA0cGY1c3RFcWc5QWNmLTVYaWVJV3dJU3c3WXlEVk5fcWlLNDlsN0VXWHR5aXRHMUV3Mzd5WlA5MGxLc3lJNmlKWWJkODVRcWFRTkdnT0oweUsyT3VYU3pHS3R4eXdtbXI0RmZ1SmF4aGIxdVRhQ1l3WVhJa0d5czZn?oc=5",
-          "publishedAt": "2026-12-24T02:41:28.000Z",
-          "duration": {
-            "kind": "unknown",
-            "weeks": null
-          }
-        }
-      ],
-      "basis": "Lesão longa (3 fontes): ausência indicada de 9 meses — \"LaLiga: Real Madrid Makes a Bold Move on Rodrygo's Future After His Long Injury—What’s Next in the Transfer Market?\"."
     },
     {
       "playerId": "250186228",
@@ -941,6 +895,31 @@
         }
       ],
       "basis": "Possível lesão de semanas (1 fonte): ausência indicada de 4 semanas — \"Villarreal's Tajon Buchanan Out for Several Weeks With Right Hamstring Injury\"."
+    },
+    {
+      "playerId": "250132987",
+      "name": "V. Osimhen",
+      "teamId": "50067",
+      "teamName": "Galatasaray",
+      "since": "2026-12-25T09:39:38.000Z",
+      "severity": "weeks",
+      "status": "suspected",
+      "expectedBack": "2027-02-19T09:39:38.000Z",
+      "assumed": true,
+      "outUntilGameday": 8,
+      "evidence": [
+        {
+          "title": "Galatasaray Say Osimhen Still Short Of Full Fitness After Knee Surgery",
+          "source": "LEADERSHIP Newspapers",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPWnpVTlU0Y0VSc2g2N3g4TVlXZm5reUwtdThpX2JDRnEtNHlRdDZiLV9RaDIwaWtmRWdSOWRCRW1NZkw4eVdHUXFfejVlRUZjUVNZbGZ4WnNTMEkwYmFUQWlEWmRxWWMzVzVSbXU4akE4STJVRUtmcDVsM0M0SnVEbkZ4eVNUaU1uTGNLWkZScmNfVGVOaGhSbw?oc=5",
+          "publishedAt": "2026-12-25T09:39:38.000Z",
+          "duration": {
+            "kind": "weeks",
+            "weeks": 8
+          }
+        }
+      ],
+      "basis": "Possível lesão de semanas (1 fonte): ausência estimada de 8 semanas — \"Galatasaray Say Osimhen Still Short Of Full Fitness After Knee Surgery\"."
     }
   ]
 }
