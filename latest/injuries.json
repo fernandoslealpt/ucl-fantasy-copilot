@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T23:01:48.168Z",
+  "updatedAt": "2026-12-25T15:47:19.177Z",
   "injuries": [
     {
       "playerId": "250163400",
@@ -449,6 +449,31 @@
         }
       ],
       "basis": "Lesão longa (3 fontes): ausência indicada de 9 meses — \"LaLiga: Real Madrid Makes a Bold Move on Rodrygo's Future After His Long Injury—What’s Next in the Transfer Market?\"."
+    },
+    {
+      "playerId": "250186228",
+      "name": "Samu",
+      "teamId": "50064",
+      "teamName": "Porto",
+      "since": "2026-12-25T13:38:20.000Z",
+      "severity": "long",
+      "status": "suspected",
+      "expectedBack": "2027-06-25T13:38:20.000Z",
+      "assumed": true,
+      "outUntilGameday": 8,
+      "evidence": [
+        {
+          "title": "Samu Aghehowa: eight goals since returning from ACL injury",
+          "source": "jadwallive.com",
+          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9TRFY3SDBzYVc0Tk5FTjFHQTJlTEx2YU9JeWJGZ2Vqak84U3VRblY5MkQ5SklUc3p2ZFE5WU1ocXA0enJpb0FkeW5OcDI?oc=5",
+          "publishedAt": "2026-12-25T13:38:20.000Z",
+          "duration": {
+            "kind": "long",
+            "weeks": 26
+          }
+        }
+      ],
+      "basis": "Possível lesão longa (1 fonte): ausência estimada de 6 meses — \"Samu Aghehowa: eight goals since returning from ACL injury\"."
     },
     {
       "playerId": "250188246",
@@ -916,81 +941,6 @@
         }
       ],
       "basis": "Possível lesão de semanas (1 fonte): ausência indicada de 4 semanas — \"Villarreal's Tajon Buchanan Out for Several Weeks With Right Hamstring Injury\"."
-    },
-    {
-      "playerId": "250132987",
-      "name": "V. Osimhen",
-      "teamId": "50067",
-      "teamName": "Galatasaray",
-      "since": "2026-12-24T00:28:12.000Z",
-      "severity": "weeks",
-      "status": "confirmed",
-      "expectedBack": "2027-02-18T00:28:12.000Z",
-      "assumed": true,
-      "outUntilGameday": 8,
-      "evidence": [
-        {
-          "title": "Victor Osimhen: How striker’s injury could hurt Galatasaray’s title ambitions",
-          "source": "Afrik-Foot",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE91bzhkMXB2bG5YSmJkaTVwVU5aSTZXTHUtWS1rT2VjUE90X3hCcngzRmthMWZCczZOSldITHYxQWtzVzhMSkVQZ3lIQUJETnZMT3JOZnJLMW4wRDl2Z3NORk1vR0ZuRUZYa0Z0QXBtWEtkZDVyQkxhRWNR?oc=5",
-          "publishedAt": "2026-12-24T09:51:45.000Z",
-          "duration": {
-            "kind": "unknown",
-            "weeks": null
-          }
-        },
-        {
-          "title": "Galatasaray Say Osimhen Still Short Of Full Fitness After Knee Surgery",
-          "source": "LEADERSHIP Newspapers",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPWnpVTlU0Y0VSc2g2N3g4TVlXZm5reUwtdThpX2JDRnEtNHlRdDZiLV9RaDIwaWtmRWdSOWRCRW1NZkw4eVdHUXFfejVlRUZjUVNZbGZ4WnNTMEkwYmFUQWlEWmRxWWMzVzVSbXU4akE4STJVRUtmcDVsM0M0SnVEbkZ4eVNUaU1uTGNLWkZScmNfVGVOaGhSbw?oc=5",
-          "publishedAt": "2026-12-24T14:01:39.000Z",
-          "duration": {
-            "kind": "weeks",
-            "weeks": 8
-          }
-        },
-        {
-          "title": "Galatasaray fans thought it was an injury! Osimhen has another problem.",
-          "source": "Haberler.com",
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNdDJZZkdfZGpxT0tLNlM4SEc3Q0swYjFUMTMwRWRiSTZMT18yeWJJdE9xQUtMTHJwZDNvU1hWbElyeFJGdnVubnlhdzUzR1BETjVQNGVrQlphT1lpSHdXOUtjU1NVWEpGWmVzNUlJdlc0MWVid1pNaGRVb3NTWGowWHNoejVRMlJ4Smc?oc=5",
-          "publishedAt": "2026-12-24T14:07:09.000Z",
-          "duration": {
-            "kind": "unknown",
-            "weeks": null
-          }
-        },
-        {
-          "title": "Galatasaray urged to ‘buy Orban immediately’ amidst Osimhen injury struggles",
-          "source": "Pulse Nigeria",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNSTRUT2loVVNXbjZoSWlWU1hrS1duUXl5a0J0TlVHWDQ1ZS1ndmVDbTBrUmtQZFlEdWtSYlRWMDRoSl9ibTlYdXM3MnFrcWpXWkRFT2FXN0c0azA4SkpiZ3pHYnBuXzBRbUxZV1BxX1BzcWJfS1lvc3M3ZE1mRzU3R2cxVmVKUHdpQTBTTlBTWGhfdVVqOFB0cUJkbw?oc=5",
-          "publishedAt": "2026-12-24T15:11:55.000Z",
-          "duration": {
-            "kind": "unknown",
-            "weeks": null
-          }
-        },
-        {
-          "title": "Osimhen refuses to take Christmas off as Galatasaray reveal encouraging injury update",
-          "source": "Afrik-Foot",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOME9lMGp3WXpxQXloS2tTazhNbFhJT2FKZmxxdWFIWmNveEFoVmV5RmxXRGdONEY2dnpKbW1pUzI1blFJaHptNWlramZSZ3M3STBTTDlMb015ZmVMcXRTLU00WFZGTnlBZ3ZGaERKdjJFbXNXdUMzSW0zdEF0QkVEcA?oc=5",
-          "publishedAt": "2026-12-24T20:33:32.000Z",
-          "duration": {
-            "kind": "unknown",
-            "weeks": null
-          }
-        },
-        {
-          "title": "Galatasaray Releases Statement With New Update on Victor Osimhen’s Injury Ahead of 2027",
-          "source": "Legit.ng",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPREU5WDVXQ1JMY2g3bFVXSk5mTDdlZElBWTR3RGpSQjN2Z01jV3ZvV19QNFlGR1MxZVl4TG5WcVhQNDlLNTZzS2Z2ZmdiR0ZnNFpMSkxYS3NrYnlBNUNZT0VrUWtaOGhJQVVoV0szM0Q4dUltVnBkbkJPQlFsakIyRFgtTERXREJRNmVPd1AzVTNyQ01RMm9NWEZneFptT1RIX19YUVpLbTRvSkdJNWwwNA?oc=5",
-          "publishedAt": "2026-12-24T21:31:22.000Z",
-          "duration": {
-            "kind": "unknown",
-            "weeks": null
-          }
-        }
-      ],
-      "basis": "Lesão de semanas (7 fontes): ausência estimada de 8 semanas — \"Galatasaray Releases Statement With New Update on Victor Osimhen’s Injury Ahead of 2027\"."
     }
   ]
 }
