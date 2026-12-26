@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T17:43:02.284Z",
+  "updatedAt": "2026-12-26T21:58:16.562Z",
   "injuries": [
     {
       "playerId": "250163400",
@@ -947,9 +947,19 @@
             "kind": "unknown",
             "weeks": null
           }
+        },
+        {
+          "title": "Victor Osimhen resumes training after knee surgery as Galatasaray await return",
+          "source": "AfricaSoccer.com",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPbE8xYTQybUNTVHBUMUN5LWNibzFhdTMzZWNtNlVJY3F1OWdsa2wxVFJmalVRYWVwR0x3WU5kSGQzV2pmbVpKQ2hWckw1azlTRU10T3ZqUnVTQTRPaEhrQUFKLUtHQVhFbUJQYVBWU296RU1tRWRueGhWRFFEREJiamhnUzRNcTdkMTFXX1V4MDh3alNPQjN5djB5Nm1rQlBENnVSbGRoQQ?oc=5",
+          "publishedAt": "2026-12-26T19:34:58.000Z",
+          "duration": {
+            "kind": "weeks",
+            "weeks": 8
+          }
         }
       ],
-      "basis": "Lesão de semanas (2 fontes): ausência estimada de 8 semanas — \"Knee Injury: Osimhen Undergoes Fresh Medical Assessment In Germany\"."
+      "basis": "Lesão de semanas (3 fontes): ausência estimada de 8 semanas — \"Victor Osimhen resumes training after knee surgery as Galatasaray await return\"."
     }
   ]
 }
