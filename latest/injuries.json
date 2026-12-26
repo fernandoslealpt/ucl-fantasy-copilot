@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T11:02:48.373Z",
+  "updatedAt": "2026-12-26T17:43:02.284Z",
   "injuries": [
     {
       "playerId": "250163400",
@@ -173,9 +173,19 @@
             "kind": "unknown",
             "weeks": null
           }
+        },
+        {
+          "title": "Giovanni Leoni: Liverpool handed major injury boost as star makes long-awaited return",
+          "source": "London Evening Standard",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPZGs3OTVXLUp6cjBtbE1tZ1RxeTNJZEx1dEViRlFFV051VWNRX1l1UEg1bWpyVzluMzBTUlpGT2poUXAteUJvVS1aQWpMSDJ0Snc3ZXFtYmdnNWs3V2M0N1c3V3FfbFBDck0xZUFxb2dLeXdfUlZnWWdBU2djbUpGajlXS3hlbXMyWkZtcVl5OWViWXJSRm1LcjF6bWtBUTQ?oc=5",
+          "publishedAt": "2026-12-26T16:42:42.000Z",
+          "duration": {
+            "kind": "unknown",
+            "weeks": null
+          }
         }
       ],
-      "basis": "Lesão longa (5 fontes): ausência indicada de 15 meses — \"Liverpool injury news: Giovanni Leoni return update provided by Andoni Iraola after Under-21s appearances\"."
+      "basis": "Lesão longa (6 fontes): ausência indicada de 15 meses — \"Giovanni Leoni: Liverpool handed major injury boost as star makes long-awaited return\"."
     },
     {
       "playerId": "250198257",
@@ -903,7 +913,7 @@
       "teamName": "Galatasaray",
       "since": "2026-12-26T08:16:07.000Z",
       "severity": "weeks",
-      "status": "suspected",
+      "status": "confirmed",
       "expectedBack": "2027-02-20T08:16:07.000Z",
       "assumed": true,
       "outUntilGameday": 8,
@@ -917,9 +927,29 @@
             "kind": "weeks",
             "weeks": 8
           }
+        },
+        {
+          "title": "Victor Osimhen Makes the Difference at Galatasaray! Not Even an Injury Could Stop Him from Reaching the Top",
+          "source": "Fanatik",
+          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPdmh4T0pqdHFYc1BtamNRc0w4YXpKWHhzNHdJVGNRYmswTDBSNDhQbXRVN3o1YkpOYnEybkNsT1lrRkhJZkpnb2dfMll2VFZjUHUzZFJXRTllVWJiTkRtNkVPNTVhQWJyTkI3MTZCbWQ2aTRSWkh5d0p1b2VJc0VrWVBxY1F1NGZNN00zMm1fQ3l2aFJWZm10TmhnbXZpWXJMRmJ1Q0ptM3NIMTV4WEJEQ1RvcnROd1VCVUVndlRiVjlWSmJJeUhLbzZqMFctT0hZREhNc3ZCal9hbkFE?oc=5",
+          "publishedAt": "2026-12-26T11:07:00.000Z",
+          "duration": {
+            "kind": "unknown",
+            "weeks": null
+          }
+        },
+        {
+          "title": "Knee Injury: Osimhen Undergoes Fresh Medical Assessment In Germany",
+          "source": "LEADERSHIP Newspapers",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQeUZvQjlJeTFpbEpwQlhrRXRMZUotV01JdTV3WFFMaDdmdWk3aVdzZVZLN0U2YlAzOU1ySDd1b0staUxwb196Y01yNjhhVzhQWHdQd3I4QXVXRmFkVXRkajVrekNNTGNDSlJwelNHYjVzY0xpSDVXa2U0QjFOamN0eDdkS3BVa1lsX2dxRF9qcU5lUQ?oc=5",
+          "publishedAt": "2026-12-26T12:55:40.000Z",
+          "duration": {
+            "kind": "unknown",
+            "weeks": null
+          }
         }
       ],
-      "basis": "Possível lesão de semanas (1 fonte): ausência estimada de 8 semanas — \"Galatasaray Say Osimhen Still Short Of Full Fitness After Knee Surgery\"."
+      "basis": "Lesão de semanas (2 fontes): ausência estimada de 8 semanas — \"Knee Injury: Osimhen Undergoes Fresh Medical Assessment In Germany\"."
     }
   ]
 }
