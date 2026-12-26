@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T02:23:20.874Z",
+  "updatedAt": "2026-12-26T11:02:48.373Z",
   "injuries": [
     {
       "playerId": "250163400",
@@ -895,6 +895,31 @@
         }
       ],
       "basis": "Possível lesão de semanas (1 fonte): ausência indicada de 4 semanas — \"Villarreal's Tajon Buchanan Out for Several Weeks With Right Hamstring Injury\"."
+    },
+    {
+      "playerId": "250132987",
+      "name": "V. Osimhen",
+      "teamId": "50067",
+      "teamName": "Galatasaray",
+      "since": "2026-12-26T08:16:07.000Z",
+      "severity": "weeks",
+      "status": "suspected",
+      "expectedBack": "2027-02-20T08:16:07.000Z",
+      "assumed": true,
+      "outUntilGameday": 8,
+      "evidence": [
+        {
+          "title": "Galatasaray Say Osimhen Still Short Of Full Fitness After Knee Surgery",
+          "source": "LEADERSHIP Newspapers",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPWnpVTlU0Y0VSc2g2N3g4TVlXZm5reUwtdThpX2JDRnEtNHlRdDZiLV9RaDIwaWtmRWdSOWRCRW1NZkw4eVdHUXFfejVlRUZjUVNZbGZ4WnNTMEkwYmFUQWlEWmRxWWMzVzVSbXU4akE4STJVRUtmcDVsM0M0SnVEbkZ4eVNUaU1uTGNLWkZScmNfVGVOaGhSbw?oc=5",
+          "publishedAt": "2026-12-26T08:16:07.000Z",
+          "duration": {
+            "kind": "weeks",
+            "weeks": 8
+          }
+        }
+      ],
+      "basis": "Possível lesão de semanas (1 fonte): ausência estimada de 8 semanas — \"Galatasaray Say Osimhen Still Short Of Full Fitness After Knee Surgery\"."
     }
   ]
 }
