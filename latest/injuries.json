@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T16:59:30.308Z",
+  "updatedAt": "2026-12-27T22:24:11.331Z",
   "injuries": [
     {
       "playerId": "250163400",
@@ -287,6 +287,31 @@
         }
       ],
       "basis": "Possível lesão longa (1 fonte): ausência indicada de 17 semanas — \"Barcelona make Mirza Catovic decision after midfielder suffers four-month injury - report\"."
+    },
+    {
+      "playerId": "250106148",
+      "name": "N. Kühn",
+      "teamId": "79946",
+      "teamName": "Como",
+      "since": "2026-12-27T17:18:00.000Z",
+      "severity": "long",
+      "status": "suspected",
+      "expectedBack": "2027-06-27T17:18:00.000Z",
+      "assumed": true,
+      "outUntilGameday": 8,
+      "evidence": [
+        {
+          "title": "Celtic 'eye shock return swoop for Nicolas Kuhn as Hoops target two wingers with star ruled out for the season'",
+          "source": "The Scottish Sun",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQdEJxWUZhM3dnTEFjSVVpVTR1RHRNdWxkcEwwRTRuOHlteGNqZlJDRUY4azhENGdwVjZiMVgzX0NfYm10bFQ2M0dqbzFsMGtVUkZYM3VSTUduam5JNGc3ZUxkZ0VaVl9kUDRTdkZzWjBBeXdFWHJ4UWxpVG12bWhpelk1a0lIUHdaS3Z6ZDNULVFTRGZsbEt5WU5lbGNiNHJP?oc=5",
+          "publishedAt": "2026-12-27T17:18:00.000Z",
+          "duration": {
+            "kind": "long",
+            "weeks": 26
+          }
+        }
+      ],
+      "basis": "Possível lesão longa (1 fonte): ausência estimada de 6 meses — \"Celtic 'eye shock return swoop for Nicolas Kuhn as Hoops target two wingers with star ruled out for the season'\"."
     },
     {
       "playerId": "250209018",
@@ -885,10 +910,10 @@
       "name": "V. Osimhen",
       "teamId": "50067",
       "teamName": "Galatasaray",
-      "since": "2026-12-26T08:16:07.000Z",
+      "since": "2026-12-26T11:07:00.000Z",
       "severity": "weeks",
       "status": "confirmed",
-      "expectedBack": "2027-02-20T08:16:07.000Z",
+      "expectedBack": "2027-02-20T11:07:00.000Z",
       "assumed": true,
       "outUntilGameday": 8,
       "evidence": [
