@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T08:56:51.184Z",
+  "updatedAt": "2026-12-27T16:59:30.308Z",
   "injuries": [
     {
       "playerId": "250163400",
@@ -178,7 +178,7 @@
           "title": "Giovanni Leoni: Liverpool handed major injury boost as star makes long-awaited return",
           "source": "London Evening Standard",
           "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPZGs3OTVXLUp6cjBtbE1tZ1RxeTNJZEx1dEViRlFFV051VWNRX1l1UEg1bWpyVzluMzBTUlpGT2poUXAteUJvVS1aQWpMSDJ0Snc3ZXFtYmdnNWs3V2M0N1c3V3FfbFBDck0xZUFxb2dLeXdfUlZnWWdBU2djbUpGajlXS3hlbXMyWkZtcVl5OWViWXJSRm1LcjF6bWtBUTQ?oc=5",
-          "publishedAt": "2026-12-26T16:42:42.000Z",
+          "publishedAt": "2026-12-27T09:43:27.000Z",
           "duration": {
             "kind": "unknown",
             "weeks": null
@@ -893,16 +893,6 @@
       "outUntilGameday": 8,
       "evidence": [
         {
-          "title": "Galatasaray Say Osimhen Still Short Of Full Fitness After Knee Surgery",
-          "source": "LEADERSHIP Newspapers",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPWnpVTlU0Y0VSc2g2N3g4TVlXZm5reUwtdThpX2JDRnEtNHlRdDZiLV9RaDIwaWtmRWdSOWRCRW1NZkw4eVdHUXFfejVlRUZjUVNZbGZ4WnNTMEkwYmFUQWlEWmRxWWMzVzVSbXU4akE4STJVRUtmcDVsM0M0SnVEbkZ4eVNUaU1uTGNLWkZScmNfVGVOaGhSbw?oc=5",
-          "publishedAt": "2026-12-26T08:16:07.000Z",
-          "duration": {
-            "kind": "weeks",
-            "weeks": 8
-          }
-        },
-        {
           "title": "Victor Osimhen Makes the Difference at Galatasaray! Not Even an Injury Could Stop Him from Reaching the Top",
           "source": "Fanatik",
           "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPdmh4T0pqdHFYc1BtamNRc0w4YXpKWHhzNHdJVGNRYmswTDBSNDhQbXRVN3o1YkpOYnEybkNsT1lrRkhJZkpnb2dfMll2VFZjUHUzZFJXRTllVWJiTkRtNkVPNTVhQWJyTkI3MTZCbWQ2aTRSWkh5d0p1b2VJc0VrWVBxY1F1NGZNN00zMm1fQ3l2aFJWZm10TmhnbXZpWXJMRmJ1Q0ptM3NIMTV4WEJEQ1RvcnROd1VCVUVndlRiVjlWSmJJeUhLbzZqMFctT0hZREhNc3ZCal9hbkFE?oc=5",
@@ -951,9 +941,19 @@
             "kind": "unknown",
             "weeks": null
           }
+        },
+        {
+          "title": "Osimhen's knee surgery praised by German doctor, striker jokes club medic is a 'magician'",
+          "source": "懂球帝",
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5QQzE2LVFMT0JJRndFdnVBQm56a01LMXBPWHlFMF9KMzJmY0d2ZUNUVUtoamRORWJ3OWdDSndvVW5HaDgzWXJCUUNVN29velFRMlZJalp4RQ?oc=5",
+          "publishedAt": "2026-12-27T10:50:00.000Z",
+          "duration": {
+            "kind": "weeks",
+            "weeks": 8
+          }
         }
       ],
-      "basis": "Lesão de semanas (5 fontes): ausência estimada de 8 semanas — \"Galatasaray Quash Osimhen Exit Speculation as Striker Steps Up Injury Recovery\"."
+      "basis": "Lesão de semanas (6 fontes): ausência estimada de 8 semanas — \"Osimhen's knee surgery praised by German doctor, striker jokes club medic is a 'magician'\"."
     }
   ]
 }
