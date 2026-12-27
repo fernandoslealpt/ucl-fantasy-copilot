@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T01:38:21.473Z",
+  "updatedAt": "2026-12-27T08:56:51.184Z",
   "injuries": [
     {
       "playerId": "250163400",
@@ -490,42 +490,6 @@
       "basis": "Possível lesão longa (1 fonte): ausência estimada de 6 meses — \"From ACL Setback to New Deal: Zaidu Sanusi Earns FC Porto Contract Extension Until 2029\"."
     },
     {
-      "playerId": "250188223",
-      "name": "Carlos Augusto",
-      "teamId": "50138",
-      "teamName": "Inter",
-      "since": "2026-12-07T22:32:00.000Z",
-      "severity": "weeks",
-      "status": "suspected",
-      "expectedBack": "2027-01-04T22:32:00.000Z",
-      "assumed": false,
-      "outUntilGameday": 6,
-      "evidence": [
-        {
-          "title": "Carlos Augusto ruled out with calf strain as Inter's defensive crisis deepens before Dortmund",
-          "source": "懂球帝",
-          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5iQXV2Qm1hR1NjX0xmd3Y1aC1lbFg1NzBGM29FaTk2MEFjOGl3Tlh4UHBIM2RVck1kU3d3YTRKMzh0d3I2d2hLWlVnV1drUUE?oc=5",
-          "publishedAt": "2026-12-07T22:32:00.000Z",
-          "duration": {
-            "kind": "unknown",
-            "weeks": null
-          }
-        },
-        {
-          "title": "Rabiot out at least a month for Milan, Carlos Augusto injured for Inter",
-          "source": "懂球帝",
-          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9UODFUUmVOdFI3RllZaUpWWHlHMndQSzBnTG5vT1o5QWhkMHAwN3ZJWEdFYW9GclFWTVlWT1A0ZUYzYzRycmRpSmZKRWw0QXc?oc=5",
-          "publishedAt": "2026-12-07T23:47:00.000Z",
-          "duration": {
-            "kind": "weeks",
-            "weeks": 4,
-            "explicit": true
-          }
-        }
-      ],
-      "basis": "Possível lesão de semanas (1 fonte): ausência indicada de 4 semanas — \"Rabiot out at least a month for Milan, Carlos Augusto injured for Inter\"."
-    },
-    {
       "playerId": "250163534",
       "name": "Deniz Gül",
       "teamId": "50067",
@@ -876,9 +840,19 @@
             "kind": "unknown",
             "weeks": null
           }
+        },
+        {
+          "title": "Raul Asencio: second surgery halts January exit from Madrid",
+          "source": "jadwallive.com",
+          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9MTnp5SHEyT1ctb0d2VzRuOXBRQjd1LVE3NFd5NG9ZNU1FYVNYMXBWTEtlNjJMbVhmX00xTVVpdG1wZ0pHMDUtVzRRa2I?oc=5",
+          "publishedAt": "2026-12-27T07:46:11.000Z",
+          "duration": {
+            "kind": "weeks",
+            "weeks": 8
+          }
         }
       ],
-      "basis": "Lesão de semanas (4 fontes): ausência estimada de 8 semanas — \"Raul Asencio's injury curse is hurting Real Madrid in more ways than one\"."
+      "basis": "Lesão de semanas (5 fontes): ausência estimada de 8 semanas — \"Raul Asencio: second surgery halts January exit from Madrid\"."
     },
     {
       "playerId": "250173127",
@@ -967,9 +941,19 @@
             "kind": "unknown",
             "weeks": null
           }
+        },
+        {
+          "title": "Galatasaray Quash Osimhen Exit Speculation as Striker Steps Up Injury Recovery",
+          "source": "THISDAYLIVE",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPSjh2WWVVSFF2ci1sRzFxTmhXdlhWMTVMaklTSnk3aDJ5ZjU1bmVCcmlrSjJFbGlBQ09aNEhQUlV0aDA1UllhWmtJX2h6OFl2WmlqUXRKcDBMb0h3d2hKcWh4VXkzd1hQV1NNUnhUV0dtQjlhTEZ0aG9DRlA1THJJb1pDU2trdmFWNVlNRDh0UlRGQkVLOXFIWnRoVk94NmtiLVRaVGdmN2VmVHUtR2xMY0lXYWE5b1NiQXc?oc=5",
+          "publishedAt": "2026-12-27T02:44:01.000Z",
+          "duration": {
+            "kind": "unknown",
+            "weeks": null
+          }
         }
       ],
-      "basis": "Lesão de semanas (4 fontes): ausência estimada de 8 semanas — \"Ilenikhena on Gala shortlist amid Osimhen injury concerns\"."
+      "basis": "Lesão de semanas (5 fontes): ausência estimada de 8 semanas — \"Galatasaray Quash Osimhen Exit Speculation as Striker Steps Up Injury Recovery\"."
     }
   ]
 }
