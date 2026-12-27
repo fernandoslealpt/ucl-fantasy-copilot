@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T21:58:16.562Z",
+  "updatedAt": "2026-12-27T01:38:21.473Z",
   "injuries": [
     {
       "playerId": "250163400",
@@ -957,9 +957,19 @@
             "kind": "weeks",
             "weeks": 8
           }
+        },
+        {
+          "title": "Ilenikhena on Gala shortlist amid Osimhen injury concerns",
+          "source": "Punch Newspapers",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQbFFtSDNyYTVqOE5iRV9PeTdFUHRnYi15cjRIVWFOWDFOc0p4NUd3d2lUSmwwdUstSnBnb0JMSWFhcDZBNjZOVGpzRC16X05iQzZWNlQxX2pxNEk2V3VOcFNJczF1NVdSTnBxdG9hVVJNSFJCck5qWDY3dkpkWXpEMlhMT2c?oc=5",
+          "publishedAt": "2026-12-26T23:32:26.000Z",
+          "duration": {
+            "kind": "unknown",
+            "weeks": null
+          }
         }
       ],
-      "basis": "Lesão de semanas (3 fontes): ausência estimada de 8 semanas — \"Victor Osimhen resumes training after knee surgery as Galatasaray await return\"."
+      "basis": "Lesão de semanas (4 fontes): ausência estimada de 8 semanas — \"Ilenikhena on Gala shortlist amid Osimhen injury concerns\"."
     }
   ]
 }
