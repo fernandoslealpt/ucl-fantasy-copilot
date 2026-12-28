@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T22:24:11.331Z",
+  "updatedAt": "2026-12-28T06:50:46.271Z",
   "injuries": [
     {
       "playerId": "250163400",
@@ -928,16 +928,6 @@
           }
         },
         {
-          "title": "Knee Injury: Osimhen Undergoes Fresh Medical Assessment In Germany",
-          "source": "LEADERSHIP Newspapers",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQeUZvQjlJeTFpbEpwQlhrRXRMZUotV01JdTV3WFFMaDdmdWk3aVdzZVZLN0U2YlAzOU1ySDd1b0staUxwb196Y01yNjhhVzhQWHdQd3I4QXVXRmFkVXRkajVrekNNTGNDSlJwelNHYjVzY0xpSDVXa2U0QjFOamN0eDdkS3BVa1lsX2dxRF9qcU5lUQ?oc=5",
-          "publishedAt": "2026-12-26T12:55:40.000Z",
-          "duration": {
-            "kind": "unknown",
-            "weeks": null
-          }
-        },
-        {
           "title": "Victor Osimhen resumes training after knee surgery as Galatasaray await return",
           "source": "AfricaSoccer.com",
           "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPbE8xYTQybUNTVHBUMUN5LWNibzFhdTMzZWNtNlVJY3F1OWdsa2wxVFJmalVRYWVwR0x3WU5kSGQzV2pmbVpKQ2hWckw1azlTRU10T3ZqUnVTQTRPaEhrQUFKLUtHQVhFbUJQYVBWU296RU1tRWRueGhWRFFEREJiamhnUzRNcTdkMTFXX1V4MDh3alNPQjN5djB5Nm1rQlBENnVSbGRoQQ?oc=5",
@@ -976,9 +966,19 @@
             "kind": "weeks",
             "weeks": 8
           }
+        },
+        {
+          "title": "Knee Injury: Osimhen Undergoes Fresh Medical Assessment In Germany",
+          "source": "LEADERSHIP Newspapers",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQeUZvQjlJeTFpbEpwQlhrRXRMZUotV01JdTV3WFFMaDdmdWk3aVdzZVZLN0U2YlAzOU1ySDd1b0staUxwb196Y01yNjhhVzhQWHdQd3I4QXVXRmFkVXRkajVrekNNTGNDSlJwelNHYjVzY0xpSDVXa2U0QjFOamN0eDdkS3BVa1lsX2dxRF9qcU5lUQ?oc=5",
+          "publishedAt": "2026-12-27T21:46:25.000Z",
+          "duration": {
+            "kind": "unknown",
+            "weeks": null
+          }
         }
       ],
-      "basis": "Lesão de semanas (6 fontes): ausência estimada de 8 semanas — \"Osimhen's knee surgery praised by German doctor, striker jokes club medic is a 'magician'\"."
+      "basis": "Lesão de semanas (6 fontes): ausência estimada de 8 semanas — \"Knee Injury: Osimhen Undergoes Fresh Medical Assessment In Germany\"."
     }
   ]
 }
