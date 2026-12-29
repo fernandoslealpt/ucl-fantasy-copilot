@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T19:10:51.391Z",
+  "updatedAt": "2026-12-29T03:01:33.252Z",
   "injuries": [
     {
       "playerId": "250163400",
@@ -879,81 +879,6 @@
         }
       ],
       "basis": "Possível lesão de semanas (1 fonte): ausência indicada de 4 semanas — \"Villarreal's Tajon Buchanan Out for Several Weeks With Right Hamstring Injury\"."
-    },
-    {
-      "playerId": "250132987",
-      "name": "V. Osimhen",
-      "teamId": "50067",
-      "teamName": "Galatasaray",
-      "since": "2026-12-26T11:07:00.000Z",
-      "severity": "weeks",
-      "status": "confirmed",
-      "expectedBack": "2027-02-20T11:07:00.000Z",
-      "assumed": true,
-      "outUntilGameday": 8,
-      "evidence": [
-        {
-          "title": "Victor Osimhen Makes the Difference at Galatasaray! Not Even an Injury Could Stop Him from Reaching the Top",
-          "source": "Fanatik",
-          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPdmh4T0pqdHFYc1BtamNRc0w4YXpKWHhzNHdJVGNRYmswTDBSNDhQbXRVN3o1YkpOYnEybkNsT1lrRkhJZkpnb2dfMll2VFZjUHUzZFJXRTllVWJiTkRtNkVPNTVhQWJyTkI3MTZCbWQ2aTRSWkh5d0p1b2VJc0VrWVBxY1F1NGZNN00zMm1fQ3l2aFJWZm10TmhnbXZpWXJMRmJ1Q0ptM3NIMTV4WEJEQ1RvcnROd1VCVUVndlRiVjlWSmJJeUhLbzZqMFctT0hZREhNc3ZCal9hbkFE?oc=5",
-          "publishedAt": "2026-12-26T11:07:00.000Z",
-          "duration": {
-            "kind": "unknown",
-            "weeks": null
-          }
-        },
-        {
-          "title": "Victor Osimhen resumes training after knee surgery as Galatasaray await return",
-          "source": "AfricaSoccer.com",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPbE8xYTQybUNTVHBUMUN5LWNibzFhdTMzZWNtNlVJY3F1OWdsa2wxVFJmalVRYWVwR0x3WU5kSGQzV2pmbVpKQ2hWckw1azlTRU10T3ZqUnVTQTRPaEhrQUFKLUtHQVhFbUJQYVBWU296RU1tRWRueGhWRFFEREJiamhnUzRNcTdkMTFXX1V4MDh3alNPQjN5djB5Nm1rQlBENnVSbGRoQQ?oc=5",
-          "publishedAt": "2026-12-26T19:34:58.000Z",
-          "duration": {
-            "kind": "weeks",
-            "weeks": 8
-          }
-        },
-        {
-          "title": "Ilenikhena on Gala shortlist amid Osimhen injury concerns",
-          "source": "Punch Newspapers",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQbFFtSDNyYTVqOE5iRV9PeTdFUHRnYi15cjRIVWFOWDFOc0p4NUd3d2lUSmwwdUstSnBnb0JMSWFhcDZBNjZOVGpzRC16X05iQzZWNlQxX2pxNEk2V3VOcFNJczF1NVdSTnBxdG9hVVJNSFJCck5qWDY3dkpkWXpEMlhMT2c?oc=5",
-          "publishedAt": "2026-12-26T23:32:26.000Z",
-          "duration": {
-            "kind": "unknown",
-            "weeks": null
-          }
-        },
-        {
-          "title": "Galatasaray Quash Osimhen Exit Speculation as Striker Steps Up Injury Recovery",
-          "source": "THISDAYLIVE",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPSjh2WWVVSFF2ci1sRzFxTmhXdlhWMTVMaklTSnk3aDJ5ZjU1bmVCcmlrSjJFbGlBQ09aNEhQUlV0aDA1UllhWmtJX2h6OFl2WmlqUXRKcDBMb0h3d2hKcWh4VXkzd1hQV1NNUnhUV0dtQjlhTEZ0aG9DRlA1THJJb1pDU2trdmFWNVlNRDh0UlRGQkVLOXFIWnRoVk94NmtiLVRaVGdmN2VmVHUtR2xMY0lXYWE5b1NiQXc?oc=5",
-          "publishedAt": "2026-12-27T02:44:01.000Z",
-          "duration": {
-            "kind": "unknown",
-            "weeks": null
-          }
-        },
-        {
-          "title": "Osimhen's knee surgery praised by German doctor, striker jokes club medic is a 'magician'",
-          "source": "懂球帝",
-          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5QQzE2LVFMT0JJRndFdnVBQm56a01LMXBPWHlFMF9KMzJmY0d2ZUNUVUtoamRORWJ3OWdDSndvVW5HaDgzWXJCUUNVN29velFRMlZJalp4RQ?oc=5",
-          "publishedAt": "2026-12-27T10:50:00.000Z",
-          "duration": {
-            "kind": "weeks",
-            "weeks": 8
-          }
-        },
-        {
-          "title": "Knee Injury: Osimhen Undergoes Fresh Medical Assessment In Germany",
-          "source": "LEADERSHIP Newspapers",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQeUZvQjlJeTFpbEpwQlhrRXRMZUotV01JdTV3WFFMaDdmdWk3aVdzZVZLN0U2YlAzOU1ySDd1b0staUxwb196Y01yNjhhVzhQWHdQd3I4QXVXRmFkVXRkajVrekNNTGNDSlJwelNHYjVzY0xpSDVXa2U0QjFOamN0eDdkS3BVa1lsX2dxRF9qcU5lUQ?oc=5",
-          "publishedAt": "2026-12-27T21:46:25.000Z",
-          "duration": {
-            "kind": "unknown",
-            "weeks": null
-          }
-        }
-      ],
-      "basis": "Lesão de semanas (6 fontes): ausência estimada de 8 semanas — \"Knee Injury: Osimhen Undergoes Fresh Medical Assessment In Germany\"."
     }
   ]
 }
