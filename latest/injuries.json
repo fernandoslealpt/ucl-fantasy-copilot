@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T12:42:58.862Z",
+  "updatedAt": "2026-12-29T21:16:46.747Z",
   "injuries": [
     {
       "playerId": "250163400",
@@ -421,7 +421,7 @@
       "teamName": "Porto",
       "since": "2026-12-25T13:38:20.000Z",
       "severity": "long",
-      "status": "suspected",
+      "status": "confirmed",
       "expectedBack": "2027-06-25T13:38:20.000Z",
       "assumed": true,
       "outUntilGameday": 8,
@@ -435,9 +435,19 @@
             "kind": "long",
             "weeks": 26
           }
+        },
+        {
+          "title": "Samu Aghehowa Rediscovers His Scoring Touch at Porto After Serious Injury",
+          "source": "beIN SPORTS",
+          "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPZWVOMVp0dVRRTzJkVUU5dERpTENmWjQxX3dnWjRtalJwdTFzd1JMQUxmZ1FtMVdVeks0dWhGcGdsNTRzSkdxSE8weXZsNDhZa292cmxJcS1hbVNHRzFFdEswcFpMS21ReEw4YW44cnhJSU81blZsa2NYUnNhWDdDb2xmb2xWeWlDazFsTEQxX2I3bTZtd1VBaU9TZEVMck1FMWFRUVU5V3R1TDFtTDYtNWlzbTYtWGtyVWNhb3pTQ1djcm9aZGVZZVpVeHBRRUlDUW5CZmhCR0NiYlQ0TUYycVk0SVlwcXp3?oc=5",
+          "publishedAt": "2026-12-29T11:59:00.000Z",
+          "duration": {
+            "kind": "unknown",
+            "weeks": null
+          }
         }
       ],
-      "basis": "Possível lesão longa (1 fonte): ausência estimada de 6 meses — \"Samu Aghehowa: eight goals since returning from ACL injury\"."
+      "basis": "Lesão longa (2 fontes): ausência estimada de 6 meses — \"Samu Aghehowa Rediscovers His Scoring Touch at Porto After Serious Injury\"."
     },
     {
       "playerId": "250188246",
@@ -626,61 +636,6 @@
         }
       ],
       "basis": "Lesão de semanas (4 fontes): ausência estimada de 8 semanas — \"Mancini avoids surgery, Roma hope for a January return\"."
-    },
-    {
-      "playerId": "250016833",
-      "name": "H. Kane",
-      "teamId": "50037",
-      "teamName": "Bayern München",
-      "since": "2026-12-15T20:56:59.000Z",
-      "severity": "weeks",
-      "status": "confirmed",
-      "expectedBack": "2027-02-09T20:56:59.000Z",
-      "assumed": true,
-      "outUntilGameday": 8,
-      "evidence": [
-        {
-          "title": "Bayern Munich's Harry Kane making progress following anke surgery",
-          "source": "Bundesliga | official website",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQaXBJNEI3M0U0bHA3bTBCc0NmbVoxS2RWR2IwT2JvVThpbWZRVDdXS3p0bFlwRlQ4blAtdHZhTmppZnNTY3dobTA2Wk1UMWtLOWo1ZnN2QTNWdHB1TWxJT3ctREx1TG1HY0VnTVU2YzBjYVlKdkFnWGdlUWNIV1otTGJOaFN1UTBUWmVfTE9QamFWR0JpSEFwOFhWRUEwd3R0ZGVvZE9fQlQ0ZHpPd1lTdUpBX2NHMzVxMGhyNQ?oc=5",
-          "publishedAt": "2026-12-15T20:56:59.000Z",
-          "duration": {
-            "kind": "weeks",
-            "weeks": 8
-          }
-        },
-        {
-          "title": "Kane sends positive injury update after walking without crutches",
-          "source": "Yahoo Sports",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNNmdBTV92aDQtaDE5UUw5eUJBY1UyRlA5OUJPWElBX25vTVFmZk1SMWdtZ2FvSWtoTFIxRTBqVlo0RHlQYXlETFZMS1pFWVhMTE5GSjhYSno4QXA2cWtodVF2QWxzRkhzbDE4ZzVBSURVdy1CQWtOZFdfTDR2bURMZVdLelZmTDVlU3QzYUswbUdZSTB5?oc=5",
-          "publishedAt": "2026-12-15T21:00:00.000Z",
-          "duration": {
-            "kind": "unknown",
-            "weeks": null
-          }
-        },
-        {
-          "title": "Bayern Munich CEO Jan-Christian Dreesen delivers positive Harry Kane injury update & explains why club won't make January transfer move",
-          "source": "Goal.com",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNR3Z0NkJFWE5kb25QVVk5a0ltODZVVWFkTnVOd3U3Z0FsQnhJcDlkdE1aalV4MTM5NFZsM0F4TkFQVjN3eHAxZWZ0RHVJUmVLMm9TcTF2NGVoLVAxY0w0MGJpQklfM0J5bUZmS1FLVGRYWkNjZDRGN3FNZE8wVTNpQ3JkazV3U1p5azVSX2xqRVRLYTdrQUdBVDJ0aExlZ0RyWmQ1U290NEdtNkRmMGUyX0NFdk5OR0VlZFdV?oc=5",
-          "publishedAt": "2026-12-19T07:52:50.000Z",
-          "duration": {
-            "kind": "unknown",
-            "weeks": null
-          }
-        },
-        {
-          "title": "What are Bayern Munich’s options to replace the injured Harry Kane in 2027?",
-          "source": "Bundesliga | official website",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNMUZINmE1b1JBdHJSYmV4eWhCdHRTckhPR2lHZWxTNHM5QnNSU2d3WlQyLTNSVmZTN0tHM3A0azA2dUtCZU55WGlvRDNVQXdJc2JHX3pySUkxSWhOSHhIUjlNMGJGdEh2aEN2dVgtV0R1SVZHUkdKSHZZNmVIU2hUc1hmWk9QTXRiamExdVl1aWFxV0c0aEhjZWkxSnd4THRHVkFaWEdn?oc=5",
-          "publishedAt": "2026-12-29T10:45:08.000Z",
-          "duration": {
-            "kind": "unknown",
-            "weeks": null
-          }
-        }
-      ],
-      "basis": "Lesão de semanas (3 fontes): ausência estimada de 8 semanas — \"What are Bayern Munich’s options to replace the injured Harry Kane in 2027?\"."
     },
     {
       "playerId": "250189553",
