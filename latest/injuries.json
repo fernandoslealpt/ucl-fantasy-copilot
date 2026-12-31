@@ -1,6 +1,32 @@
 {
-  "updatedAt": "2026-12-31T17:56:31.038Z",
+  "updatedAt": "2026-12-31T23:41:05.228Z",
   "injuries": [
+    {
+      "playerId": "250106939",
+      "name": "B. Saka",
+      "teamId": "52280",
+      "teamName": "Arsenal",
+      "since": "2026-12-31T19:37:00.000Z",
+      "severity": "long",
+      "status": "suspected",
+      "expectedBack": "2027-03-04T19:37:00.000Z",
+      "assumed": false,
+      "outUntilGameday": 8,
+      "evidence": [
+        {
+          "title": "Bukayo Saka could return for Arsenal vs Ipswich after over two months out with quad injury",
+          "source": "懂球帝",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9iQldkblB5bmpocWFNYlRuc1lpYVl6NkVIWWZRRzlzWU56MDgxb2JkcTFEaks5d1lGUC15MlBEeWpScnFwMlRsYkpmeG1XQUk?oc=5",
+          "publishedAt": "2026-12-31T19:37:00.000Z",
+          "duration": {
+            "kind": "long",
+            "weeks": 9,
+            "explicit": true
+          }
+        }
+      ],
+      "basis": "Possível lesão longa (1 fonte): ausência indicada de 9 semanas — \"Bukayo Saka could return for Arsenal vs Ipswich after over two months out with quad injury\"."
+    },
     {
       "playerId": "250162177",
       "name": "D. Doué",
@@ -84,21 +110,10 @@
       "since": "2026-12-31T17:01:54.000Z",
       "severity": "long",
       "status": "confirmed",
-      "expectedBack": "2027-04-29T17:01:54.000Z",
+      "expectedBack": "2027-06-03T17:01:54.000Z",
       "assumed": false,
       "outUntilGameday": 8,
       "evidence": [
-        {
-          "title": "Real Madrid confirm Endrick injury: surgery could keep him out for four months and change Milan's transfer plans",
-          "source": "Goal.com",
-          "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQMjdkRjFIQTJ1NkpQLVFMQjlEQUFUUVUzQnhmUFQ0SXVkNHhseHhWSHBuc1BFU1B2Vjlrd0plMUdjSFFUaDlrOHpkdFFmYXpuZEdtRTZlZ2hUb2l1NElBY3NWUGVqWnUyckxOVXVURi1yRlJrZ296VGpHZGkxbWpabElEVTFYdlNDWGhtbElfTkx0ZXk3dGZ0eFBvMnNSZDdMWm9JWHk3dWk2RnNkaHJIaEg3QkFoQ0ZJMF9LMWlSZGVMcWNnTlFxcy1ibDFubm1TNnExbnRELUhpMW91MnFQUnJhS3JNQkQ3SWh6YWpYVktYYlk4UUE?oc=5",
-          "publishedAt": "2026-12-31T17:01:54.000Z",
-          "duration": {
-            "kind": "long",
-            "weeks": 17,
-            "explicit": true
-          }
-        },
         {
           "title": "Real Madrid's Endrick injury worse than expected: could be out for four months as Milan's transfer plans change",
           "source": "Goal.com",
@@ -130,9 +145,40 @@
             "kind": "unknown",
             "weeks": null
           }
+        },
+        {
+          "title": "Mourinho's decree: Real Madrid weigh an important decision after Endrick injury",
+          "source": "Goal.com",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQMGNtWUxBOEc5bmJ2RmtDZXN6VnNLSVhPNjEtcE8weWxPckVjREZGMVZ5TkRqLTdNQ2wyOTVRMVNvMVRSbVVPSTNON0UyTWFCcmc2X2tWNC0wY0FlQ0RmcnBac242TkxpQkVRVGRLTXpoUU0zYjRmZm5McXEyWFdQaXJsTi1HbWpneXI0NldBaG1fY0FNT1JINkt4b2ZMLW92T1Z5NV92YXB2VEMzaWRkWVRxajNqNUVrazdLV2w2anloOUhSTkNTQmxB?oc=5",
+          "publishedAt": "2026-12-31T21:30:05.000Z",
+          "duration": {
+            "kind": "unknown",
+            "weeks": null
+          }
+        },
+        {
+          "title": "Real Madrid’s Endrick Could Miss Five Months With Foot Fracture",
+          "source": "Morocco World News",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNNmVJVzR5dk9CSWlaMVBYQkhZVnhqdEhZTkZqMWE5YkcyUDhvdjlLZ1FLTzdacWo2VzdjOTBTaXdKaWxiOGZzZTVwUXVBRzY4QXltdjg3M0YxTUltMFNmel9odXdIY0FJWnVCVC1aSjRNaHBfckxlaXYyM1hyLTZYMF95SXVUMUdLMkRnYTJYcHloY0YzN1poNE9oa3ZqUzR5ZGF0a0VfQmNuV3NHUHVwMQ?oc=5",
+          "publishedAt": "2026-12-31T22:13:49.000Z",
+          "duration": {
+            "kind": "long",
+            "weeks": 22,
+            "explicit": true
+          }
+        },
+        {
+          "title": "Real Madrid forward Endrick has a left foot fracture and will undergo surgery",
+          "source": "The Killeen Daily Herald",
+          "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQSlZ2V3BFZVFwTUctWmpNTThUSXFMM08xY1JpWkc3UUE0MzZxMlozdDgxQkhVNHBRN1RDZ2huMUhvVy1XRUpiSU5LVzRjcjhVTUdNYUlHR1FvX2pQUDdkbEpnZW5nV2dfUGtEU0d4RTBGUWkzdm92Y1RoREw5RGZaMTg2SGtwaFVEUG1GMDc3TkxvWWhOUGtLUGlBX2dlVC1FU2hFTENocG5jakpZOXpIeHFrLW14MWQ4eFBfSThmajlpZGZUU3hlNUlkRDhwcWtKZF9TWjVSUFUyUlRMVlFlVXdZSHZKM21Hd3dEUUR2cTJYVkU?oc=5",
+          "publishedAt": "2026-12-31T22:35:02.000Z",
+          "duration": {
+            "kind": "weeks",
+            "weeks": 8
+          }
         }
       ],
-      "basis": "Lesão longa (2 fontes): ausência indicada de 17 semanas — \"Endrick's awful luck continues with major Real Madrid injury blow\"."
+      "basis": "Lesão longa (4 fontes): ausência indicada de 5 meses — \"Real Madrid forward Endrick has a left foot fracture and will undergo surgery\"."
     },
     {
       "playerId": "250203207",
@@ -988,6 +1034,32 @@
         }
       ],
       "basis": "Lesão de semanas (3 fontes): ausência estimada de 8 semanas — \"'What are you doing in Nigeria?' - Osimhen criticised for Detty December partying amid injury issues\"."
+    },
+    {
+      "playerId": "250022829",
+      "name": "Hakan Çalhanoğlu",
+      "teamId": "50138",
+      "teamName": "Inter",
+      "since": "2026-12-31T22:26:00.000Z",
+      "severity": "days",
+      "status": "suspected",
+      "expectedBack": "2027-02-19T15:14:00.000Z",
+      "assumed": false,
+      "outUntilGameday": 8,
+      "evidence": [
+        {
+          "title": "TMW: Inter still plan Çalhanoğlu renewal despite 50-day injury lay-off",
+          "source": "懂球帝",
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE40Vl9IQjFKWHVBTXJ2S2ZuR005bUM1ODZRbkhEQ2oxOTVwUmxEb1ZNWlltZnBLOGh2S0tPRWlsWlhoT1lkVEpyT1VZRl9hVVU3RDd1QnhsSQ?oc=5",
+          "publishedAt": "2026-12-31T22:26:00.000Z",
+          "duration": {
+            "kind": "days",
+            "weeks": 7.1,
+            "explicit": true
+          }
+        }
+      ],
+      "basis": "Possível lesão curta (1 fonte): ausência indicada de 7 semanas — \"TMW: Inter still plan Çalhanoğlu renewal despite 50-day injury lay-off\"."
     }
   ]
 }
