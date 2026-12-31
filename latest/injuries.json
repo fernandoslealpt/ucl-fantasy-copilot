@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T03:06:11.470Z",
+  "updatedAt": "2026-12-31T09:32:42.075Z",
   "injuries": [
     {
       "playerId": "250162177",
@@ -176,31 +176,6 @@
         }
       ],
       "basis": "Possível lesão longa (1 fonte): ausência estimada de 6 meses — \"Igoh Ogbu targets January Slavia Prague return after Achilles surgery\"."
-    },
-    {
-      "playerId": "250101808",
-      "name": "K. Kvaratskhelia",
-      "teamId": "52747",
-      "teamName": "Paris",
-      "since": "2026-12-04T00:42:37.000Z",
-      "severity": "long",
-      "status": "suspected",
-      "expectedBack": "2027-06-04T00:42:37.000Z",
-      "assumed": true,
-      "outUntilGameday": 8,
-      "evidence": [
-        {
-          "title": "Good News for PSG as Khvicha Kvaratskhelia Recovers From ACL",
-          "source": "roundtable.io",
-          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOandzV3FweTZWX3AyV1VicWNjckZySjVqZ1I0cjMybjJTOWNyODFXU29zUUNyMXVjRFpZUUJDeXI1dVZMMHUxbTdYMlNSQlhET3FvcjRSbnZGcHRpN0Ryby1OSGVwRVdrY3QyODVUQzFfZ0twTEZsczJvTEdZaE9qMTV3eVZOdVVEaU1nOC1aX1o3djJpRnowaUdIdXZQZ21tMXp5ZzVTbnQyRW1EcU1DbWVsanp0VnJzdk5BanZCSVVlU3RT?oc=5",
-          "publishedAt": "2026-12-04T00:42:37.000Z",
-          "duration": {
-            "kind": "long",
-            "weeks": 26
-          }
-        }
-      ],
-      "basis": "Possível lesão longa (1 fonte): ausência estimada de 6 meses — \"Good News for PSG as Khvicha Kvaratskhelia Recovers From ACL\"."
     },
     {
       "playerId": "250201740",
