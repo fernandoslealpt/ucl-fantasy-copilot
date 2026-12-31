@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T09:32:42.075Z",
+  "updatedAt": "2026-12-31T17:56:31.038Z",
   "injuries": [
     {
       "playerId": "250162177",
@@ -77,6 +77,64 @@
       "basis": "Lesão longa (6 fontes): ausência estimada de 6 meses — \"Alidu Seidu recalls emotional moment after Desire Doue’s ACL injury\"."
     },
     {
+      "playerId": "250194573",
+      "name": "Endrick",
+      "teamId": "50051",
+      "teamName": "Real Madrid",
+      "since": "2026-12-31T17:01:54.000Z",
+      "severity": "long",
+      "status": "confirmed",
+      "expectedBack": "2027-04-29T17:01:54.000Z",
+      "assumed": false,
+      "outUntilGameday": 8,
+      "evidence": [
+        {
+          "title": "Real Madrid confirm Endrick injury: surgery could keep him out for four months and change Milan's transfer plans",
+          "source": "Goal.com",
+          "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQMjdkRjFIQTJ1NkpQLVFMQjlEQUFUUVUzQnhmUFQ0SXVkNHhseHhWSHBuc1BFU1B2Vjlrd0plMUdjSFFUaDlrOHpkdFFmYXpuZEdtRTZlZ2hUb2l1NElBY3NWUGVqWnUyckxOVXVURi1yRlJrZ296VGpHZGkxbWpabElEVTFYdlNDWGhtbElfTkx0ZXk3dGZ0eFBvMnNSZDdMWm9JWHk3dWk2RnNkaHJIaEg3QkFoQ0ZJMF9LMWlSZGVMcWNnTlFxcy1ibDFubm1TNnExbnRELUhpMW91MnFQUnJhS3JNQkQ3SWh6YWpYVktYYlk4UUE?oc=5",
+          "publishedAt": "2026-12-31T17:01:54.000Z",
+          "duration": {
+            "kind": "long",
+            "weeks": 17,
+            "explicit": true
+          }
+        },
+        {
+          "title": "Real Madrid's Endrick injury worse than expected: could be out for four months as Milan's transfer plans change",
+          "source": "Goal.com",
+          "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQRHBJMDRGZEZoT1MwV1RyanBrc05qNk53TU5acTZfNHBpUlhHMkdQUVFiak9BSXR3eHFLVDJiTktwU19uOUxCMm1tbk1CemFrcHVXckxrU3lUSjNwa05fUWRSd3hyR2VOeXd3WGkxLURYOE13MDBBYlNoX1hXX19iVHlVRkFneS1mMzJLZ0hvRmVqNjM2TEkzbEQxVUktbzlwZFFIMXcxaFJpaWVrNzg5Y3diNGc0QVk4SkhiMTFOenI4UjVNY3hxWFV0bzNUb1M2OVBCb19qQkRVRmwzNHlZUHF6eXFOOEh0cHdFUmpKa0RtZVFh?oc=5",
+          "publishedAt": "2026-12-31T17:09:37.000Z",
+          "duration": {
+            "kind": "long",
+            "weeks": 17,
+            "explicit": true
+          }
+        },
+        {
+          "title": "Real Madrid: Endrick's injury worse than feared, with four months out possible as Milan rethink transfer plans",
+          "source": "Goal.com",
+          "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQR2trcjNMcXQ2dU8zd0NXd3VDVnptaTYzWlpKVFYyWjhVQlpKRWx2V2IyQjBQTjVrc213NWRiRlp2d1EzeGlranVYQ0taTGN5bU5VTWpqRm43TkdqRXFiZE55X0M0VDhoY2NZcHNRTUNlcUprR0VROUE3bk9LX2FBTV96U0ZvU0JCcGtnVGIxVVBaa3FfN3FqRUhHeWhYU19EaUpldllHOXZTcWRObGhUeUE0b2szZVVlQ09ta01CY0xtNmNmVjZqMTF4MXhSeTFRRE00VEwySEFPVG1tYmdpR1lleTA1bElVbDJkNm1qamN5dw?oc=5",
+          "publishedAt": "2026-12-31T17:26:26.000Z",
+          "duration": {
+            "kind": "long",
+            "weeks": 17,
+            "explicit": true
+          }
+        },
+        {
+          "title": "Endrick's awful luck continues with major Real Madrid injury blow",
+          "source": "The Real Champs",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNblNqSnBEYU1nVHBieC01ZVJlTHYwLVZXTjEzLTFSeGE0WWI4MGdoTV9Ed0J0VmJuTUZkWHNhd1p6QWxPa1BGeWRzYkhEM3lEdkNhV3B0WkY2MWxzSUhIbmhjSl94OGhhRnBhTWtSQWpFSEdmUkRMWHkzMC0xVTFUV21CVVk4OHZNbnBSZklEYjBiZlhIN3lfVUVUai1SWjJ3Z1Vyd1Jacw?oc=5",
+          "publishedAt": "2026-12-31T17:48:19.000Z",
+          "duration": {
+            "kind": "unknown",
+            "weeks": null
+          }
+        }
+      ],
+      "basis": "Lesão longa (2 fontes): ausência indicada de 17 semanas — \"Endrick's awful luck continues with major Real Madrid injury blow\"."
+    },
+    {
       "playerId": "250203207",
       "name": "G. Leoni",
       "teamId": "7889",
@@ -151,6 +209,31 @@
         }
       ],
       "basis": "Lesão longa (6 fontes): ausência indicada de 15 meses — \"Giovanni Leoni: Liverpool handed major injury boost as star makes long-awaited return\"."
+    },
+    {
+      "playerId": "250016833",
+      "name": "H. Kane",
+      "teamId": "50037",
+      "teamName": "Bayern München",
+      "since": "2026-12-31T14:55:15.000Z",
+      "severity": "long",
+      "status": "suspected",
+      "expectedBack": "2027-07-01T14:55:15.000Z",
+      "assumed": true,
+      "outUntilGameday": 8,
+      "evidence": [
+        {
+          "title": "Harry Kane out for months: ankle injury hits Bayern",
+          "source": "Tu Futbolero",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNV2Zhbk91RWRnWWJPZWk1QVJlaHZ0RUhlSlNsZERBcFFxRjV0b2JweG9JUmhFQTRTQnk4TjFadmxMVkoxTWVpamFwYnJpOGs3MFFBaGpmeFZzbXl4alM5YjFhcVNoaHNWcU16aGNSVExwRWFjNEhlVHNGNFY1UkpxX3lKVjBScjFWVDF4WW1mbnUyQXg1QXE5Yw?oc=5",
+          "publishedAt": "2026-12-31T14:55:15.000Z",
+          "duration": {
+            "kind": "long",
+            "weeks": 26
+          }
+        }
+      ],
+      "basis": "Possível lesão longa (1 fonte): ausência estimada de 6 meses — \"Harry Kane out for months: ankle injury hits Bayern\"."
     },
     {
       "playerId": "250122242",
@@ -663,6 +746,57 @@
       "basis": "Possível lesão de semanas (1 fonte): ausência estimada de 8 semanas — \"Ismael Saibari resumes running with Bayern after ankle surgery\"."
     },
     {
+      "playerId": "250080570",
+      "name": "M. Asensio",
+      "teamId": "52692",
+      "teamName": "Fenerbahçe",
+      "since": "2026-12-31T10:56:31.000Z",
+      "severity": "weeks",
+      "status": "suspected",
+      "expectedBack": "2027-02-25T10:56:31.000Z",
+      "assumed": true,
+      "outUntilGameday": 8,
+      "evidence": [
+        {
+          "title": "Marco Asensio eyes Fenerbahçe return after knee surgery",
+          "source": "jadwallive.com",
+          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFA1ZzViQTRxM1RpaFByNTI4TW56azBlLVNLcGpGQWRmR05iRkVNd3RiX0xTd2dDQzg2TmtfMlY1TkFZeUxQNEhVblZyNmU?oc=5",
+          "publishedAt": "2026-12-31T10:56:31.000Z",
+          "duration": {
+            "kind": "weeks",
+            "weeks": 8
+          }
+        }
+      ],
+      "basis": "Possível lesão de semanas (1 fonte): ausência estimada de 8 semanas — \"Marco Asensio eyes Fenerbahçe return after knee surgery\"."
+    },
+    {
+      "playerId": "250076240",
+      "name": "M. Mount",
+      "teamId": "52682",
+      "teamName": "Man Utd",
+      "since": "2026-12-31T15:02:00.000Z",
+      "severity": "weeks",
+      "status": "suspected",
+      "expectedBack": "2027-01-21T15:02:00.000Z",
+      "assumed": false,
+      "outUntilGameday": 7,
+      "evidence": [
+        {
+          "title": "Man Utd Injury Update: Mason Mount Out for a Few Weeks as Pochettino's Injury Problems Grow",
+          "source": "Dave.Sport",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1MTVhUMTVHM091UGtfNk96ZVBjT3FVbm9HQURyZFZPeFVIdWZfVHpQVmpaZUpKZ2FrblN2bG12dXl0MHZyYmNxY0tTYmZkLUVSeXFPSjkzWVJJQzFBa1VUVHNR?oc=5",
+          "publishedAt": "2026-12-31T15:02:00.000Z",
+          "duration": {
+            "kind": "weeks",
+            "weeks": 3,
+            "explicit": true
+          }
+        }
+      ],
+      "basis": "Possível lesão de semanas (1 fonte): ausência indicada de 3 semanas — \"Man Utd Injury Update: Mason Mount Out for a Few Weeks as Pochettino's Injury Problems Grow\"."
+    },
+    {
       "playerId": "250172673",
       "name": "N. Molina",
       "teamId": "50137",
@@ -809,6 +943,51 @@
         }
       ],
       "basis": "Possível lesão de semanas (1 fonte): ausência indicada de 4 semanas — \"Villarreal's Tajon Buchanan Out for Several Weeks With Right Hamstring Injury\"."
+    },
+    {
+      "playerId": "250132987",
+      "name": "V. Osimhen",
+      "teamId": "50067",
+      "teamName": "Galatasaray",
+      "since": "2026-12-31T10:06:13.000Z",
+      "severity": "weeks",
+      "status": "confirmed",
+      "expectedBack": "2027-02-25T10:06:13.000Z",
+      "assumed": true,
+      "outUntilGameday": 8,
+      "evidence": [
+        {
+          "title": "Turkish pundit questions Osimhen’s decision to party in Lagos while recovering from injury",
+          "source": "The Sun Nigeria",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPNnh1MFNndkI4QU9jVHJKUncwc3VqS2FPak9yQWl2TXhnTWJIREVTYXItSHlhNmw4QVhoQ0ctaXdPaS1OZjZfV3F3bWRqSGhJLWp1TE5ZZ2l3RzZBZFd5ODdRUEw1OVRJaGYtZzF5YXdHWVhOYUplV0tzdjhlVGx0dkVqbWgxNzJ1bmpJNC1LVnQtTmI1TjB5TDl6WkhUeXhBdC1Ud2NUaFUyWGVO?oc=5",
+          "publishedAt": "2026-12-31T10:06:13.000Z",
+          "duration": {
+            "kind": "unknown",
+            "weeks": null
+          }
+        },
+        {
+          "title": "Galatasaray Say Osimhen Still Short Of Full Fitness After Knee Surgery",
+          "source": "LEADERSHIP Newspapers",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPWnpVTlU0Y0VSc2g2N3g4TVlXZm5reUwtdThpX2JDRnEtNHlRdDZiLV9RaDIwaWtmRWdSOWRCRW1NZkw4eVdHUXFfejVlRUZjUVNZbGZ4WnNTMEkwYmFUQWlEWmRxWWMzVzVSbXU4akE4STJVRUtmcDVsM0M0SnVEbkZ4eVNUaU1uTGNLWkZScmNfVGVOaGhSbw?oc=5",
+          "publishedAt": "2026-12-31T15:06:43.000Z",
+          "duration": {
+            "kind": "weeks",
+            "weeks": 8
+          }
+        },
+        {
+          "title": "'What are you doing in Nigeria?' - Osimhen criticised for Detty December partying amid injury issues",
+          "source": "Pulse Nigeria",
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNbFg0Z0VjOE9xU2xUR1dZUHVwdVRHR1JfaDF6X01vNks2eXdiYVNvVERYVFhiS2FyMzE0MncwT2czRFNoVm5mRzFHN2dPUFN4bFFDZW5tT3I3M0ZWeUhMM3B5ZmdDNS1QcWdldlRuN3pvT2pGRnJlckluNDh4ZVUzOGMxdWdHOGtiUkJVUFVlWUxSX2cwVlRZRHdBeEN6azlIRnNJbzFNdEFNaXp0WXF2a21FdU9VSGtNZHBKRlBDcHZtZjF6TFBHVl9pTV81QjRROTFCZlRvUm9lUQ?oc=5",
+          "publishedAt": "2026-12-31T16:50:25.000Z",
+          "duration": {
+            "kind": "unknown",
+            "weeks": null
+          }
+        }
+      ],
+      "basis": "Lesão de semanas (3 fontes): ausência estimada de 8 semanas — \"'What are you doing in Nigeria?' - Osimhen criticised for Detty December partying amid injury issues\"."
     }
   ]
 }
