@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T23:41:05.228Z",
+  "updatedAt": "2027-01-01T07:06:48.268Z",
   "injuries": [
     {
       "playerId": "250106939",
@@ -107,55 +107,13 @@
       "name": "Endrick",
       "teamId": "50051",
       "teamName": "Real Madrid",
-      "since": "2026-12-31T17:01:54.000Z",
+      "since": "2026-12-31T17:09:37.000Z",
       "severity": "long",
       "status": "confirmed",
-      "expectedBack": "2027-06-03T17:01:54.000Z",
+      "expectedBack": "2027-07-01T17:09:37.000Z",
       "assumed": false,
       "outUntilGameday": 8,
       "evidence": [
-        {
-          "title": "Real Madrid's Endrick injury worse than expected: could be out for four months as Milan's transfer plans change",
-          "source": "Goal.com",
-          "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQRHBJMDRGZEZoT1MwV1RyanBrc05qNk53TU5acTZfNHBpUlhHMkdQUVFiak9BSXR3eHFLVDJiTktwU19uOUxCMm1tbk1CemFrcHVXckxrU3lUSjNwa05fUWRSd3hyR2VOeXd3WGkxLURYOE13MDBBYlNoX1hXX19iVHlVRkFneS1mMzJLZ0hvRmVqNjM2TEkzbEQxVUktbzlwZFFIMXcxaFJpaWVrNzg5Y3diNGc0QVk4SkhiMTFOenI4UjVNY3hxWFV0bzNUb1M2OVBCb19qQkRVRmwzNHlZUHF6eXFOOEh0cHdFUmpKa0RtZVFh?oc=5",
-          "publishedAt": "2026-12-31T17:09:37.000Z",
-          "duration": {
-            "kind": "long",
-            "weeks": 17,
-            "explicit": true
-          }
-        },
-        {
-          "title": "Real Madrid: Endrick's injury worse than feared, with four months out possible as Milan rethink transfer plans",
-          "source": "Goal.com",
-          "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQR2trcjNMcXQ2dU8zd0NXd3VDVnptaTYzWlpKVFYyWjhVQlpKRWx2V2IyQjBQTjVrc213NWRiRlp2d1EzeGlranVYQ0taTGN5bU5VTWpqRm43TkdqRXFiZE55X0M0VDhoY2NZcHNRTUNlcUprR0VROUE3bk9LX2FBTV96U0ZvU0JCcGtnVGIxVVBaa3FfN3FqRUhHeWhYU19EaUpldllHOXZTcWRObGhUeUE0b2szZVVlQ09ta01CY0xtNmNmVjZqMTF4MXhSeTFRRE00VEwySEFPVG1tYmdpR1lleTA1bElVbDJkNm1qamN5dw?oc=5",
-          "publishedAt": "2026-12-31T17:26:26.000Z",
-          "duration": {
-            "kind": "long",
-            "weeks": 17,
-            "explicit": true
-          }
-        },
-        {
-          "title": "Endrick's awful luck continues with major Real Madrid injury blow",
-          "source": "The Real Champs",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNblNqSnBEYU1nVHBieC01ZVJlTHYwLVZXTjEzLTFSeGE0WWI4MGdoTV9Ed0J0VmJuTUZkWHNhd1p6QWxPa1BGeWRzYkhEM3lEdkNhV3B0WkY2MWxzSUhIbmhjSl94OGhhRnBhTWtSQWpFSEdmUkRMWHkzMC0xVTFUV21CVVk4OHZNbnBSZklEYjBiZlhIN3lfVUVUai1SWjJ3Z1Vyd1Jacw?oc=5",
-          "publishedAt": "2026-12-31T17:48:19.000Z",
-          "duration": {
-            "kind": "unknown",
-            "weeks": null
-          }
-        },
-        {
-          "title": "Mourinho's decree: Real Madrid weigh an important decision after Endrick injury",
-          "source": "Goal.com",
-          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQMGNtWUxBOEc5bmJ2RmtDZXN6VnNLSVhPNjEtcE8weWxPckVjREZGMVZ5TkRqLTdNQ2wyOTVRMVNvMVRSbVVPSTNON0UyTWFCcmc2X2tWNC0wY0FlQ0RmcnBac242TkxpQkVRVGRLTXpoUU0zYjRmZm5McXEyWFdQaXJsTi1HbWpneXI0NldBaG1fY0FNT1JINkt4b2ZMLW92T1Z5NV92YXB2VEMzaWRkWVRxajNqNUVrazdLV2w2anloOUhSTkNTQmxB?oc=5",
-          "publishedAt": "2026-12-31T21:30:05.000Z",
-          "duration": {
-            "kind": "unknown",
-            "weeks": null
-          }
-        },
         {
           "title": "Real Madrid’s Endrick Could Miss Five Months With Foot Fracture",
           "source": "Morocco World News",
@@ -176,9 +134,50 @@
             "kind": "weeks",
             "weeks": 8
           }
+        },
+        {
+          "title": "Real Madrid confirm Endrick left foot fracture, 4-6 months out; Milan's €70m January move off",
+          "source": "懂球帝",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1IdkUwVkQxX3JGaURuM1dFb3NobFNxSENWbThTYjBxVk41a21pWTFPcmY5SHpPdmJrYTFhRktvMC1wTkludi1fbGFNZ29UUHM?oc=5",
+          "publishedAt": "2027-01-01T02:17:00.000Z",
+          "duration": {
+            "kind": "long",
+            "weeks": 26,
+            "explicit": true
+          }
+        },
+        {
+          "title": "Real Madrid forward Endrick faces surgery for foot fracture",
+          "source": "Mathrubhumi English",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPMW9mX0xFNGw3bkZ0TW1wYXdzMFpEVDVreVI2a2Z0MXB0VUNTalk0TVlTOU1mdDF2Qm1WX3RZN3lOSjlLcnU4c25KbzFUQXJiX0xQRlNBT0Q5N1ljOU8tOHdXc3FLcW00NWxUblotMWl6SmpZd0R0UTNSSFNfd1N1djdrczBJNFhjN1lSb3NvX1VULWRPQU0yZ3lFWW1zblJ6SjJr0gGoAUFVX3lxTE5BQXFlckp5cEhQd2FZVjdXdU95ajRaSzcySlBRbGl1WEhZc21SZy1tTnNnMUVJbVpRbVpTTTVpQWlQR0duRVJfVng3MXhSSDJpcDAxUUYzZDNoX09jMHZPcGxmc1hxTFpXRXBYZFFRV1NzTzMzX01ZLTFWODJ5UVRDcDBxblJBZ2Z3LXBLWEM0RXRIWmduQ2RIVW5CSG9KQXQwMTZ3UXJ6Zg?oc=5",
+          "publishedAt": "2027-01-01T04:19:05.000Z",
+          "duration": {
+            "kind": "weeks",
+            "weeks": 8
+          }
+        },
+        {
+          "title": "Real Madrid Forward Endrick to Undergo Surgery After Foot Fracture",
+          "source": "https://www.businesstimes-bd.com/",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1RY09mMlJCUEl5SVNyak05LWwtUjYzM3c2RC1nNnVLSUlreTQydWZoNUN4LWlLUjBXU0hRSU52eHRUZ2N3dlg4bjBBLUdaakU2UjZ5TkZsZHdFSnBBQm5zbjBOOGo?oc=5",
+          "publishedAt": "2027-01-01T05:15:42.000Z",
+          "duration": {
+            "kind": "weeks",
+            "weeks": 8
+          }
+        },
+        {
+          "title": "Real Madrid's Endrick to undergo surgery for left foot fracture",
+          "source": "Dhaka Tribune",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNamNBQWtTc3BaM0hSb1pjMWNJZEpBd0pwVlp0NXkzRDBIRm9MZWYtVlcyY1ZaSk1kVzVLVjY5YlNkVXhITHVsWDNETkUyUG5RMkxMU3ZBSjQ3a1pKTVVyMWtqYzkycmxldmlYb213R2lqZXF5ODlOWXdWcFhjYzQ0TmxNMHZQWFc5N1N3SG42UTltVjlIMXNwZWhKN1hmN05ELWfSAacBQVVfeXFMTVp5d0hJTUFPdFcwRncyVEU5VVF0X3ZETzVPSHAtLUVWYlFJYVlqOHBFSUdWdnhLeUtSQjkweDBNVkFsc0NGQ1FybGdCWlBnOXVTbm1ndGViT2dUT2Fub1B3a0VLZUtuUlNIbnBYYXdjSlI1Qzc1THh1T0JYUWtpbDRWV2prUExFeVhSZzQwSHA1bERwOTdCT1BkdC0tcWFaX2EyWXVaT0U?oc=5",
+          "publishedAt": "2027-01-01T06:46:30.000Z",
+          "duration": {
+            "kind": "weeks",
+            "weeks": 8
+          }
         }
       ],
-      "basis": "Lesão longa (4 fontes): ausência indicada de 5 meses — \"Real Madrid forward Endrick has a left foot fracture and will undergo surgery\"."
+      "basis": "Lesão longa (8 fontes): ausência indicada de 6 meses — \"Real Madrid's Endrick to undergo surgery for left foot fracture\"."
     },
     {
       "playerId": "250203207",
@@ -823,7 +822,7 @@
       "teamName": "Man Utd",
       "since": "2026-12-31T15:02:00.000Z",
       "severity": "weeks",
-      "status": "suspected",
+      "status": "confirmed",
       "expectedBack": "2027-01-21T15:02:00.000Z",
       "assumed": false,
       "outUntilGameday": 7,
@@ -838,9 +837,19 @@
             "weeks": 3,
             "explicit": true
           }
+        },
+        {
+          "title": "Man Utd could be without NINE players for Brighton game after Mason Mount injury confirmed",
+          "source": "The Mirror",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQdU1hVnV4SkY1MmFlMk1TSXFIVjlnYmdpZGZFZTZ5OXE2T3BHcnJ6OE41QVpnTWs1SDJVZ1ZvWC1VOVF4UXdHQUFYVjBCbjhETE12MnkzOFU1SFJjODJYVU9aOUwzQVQ4QmVmUUhEMGQtblltRVNGWE9TRkJ2VlF0MkFMWHNRdUhDbXV4Skd30gGTAUFVX3lxTFBHRXl4NlZxV0xKN1lXOGxmZkNQSWpWcWhhQnVsQ3N4aGVLRnF3cmZCejdWVEc0MEhpajZsNTdTQWNQaW5wUUw3dHdtalBBX1VBazNNSUJ2OTNJaDlseTdnN2xEZnpkZXlNTEtGNkZpYnBzMzlTVHNEZWV6S1RfUWk3SkFZY3loVzZ1SzlVdGFLYXVOdw?oc=5",
+          "publishedAt": "2027-01-01T06:00:00.000Z",
+          "duration": {
+            "kind": "unknown",
+            "weeks": null
+          }
         }
       ],
-      "basis": "Possível lesão de semanas (1 fonte): ausência indicada de 3 semanas — \"Man Utd Injury Update: Mason Mount Out for a Few Weeks as Pochettino's Injury Problems Grow\"."
+      "basis": "Lesão de semanas (2 fontes): ausência indicada de 3 semanas — \"Man Utd could be without NINE players for Brighton game after Mason Mount injury confirmed\"."
     },
     {
       "playerId": "250172673",
