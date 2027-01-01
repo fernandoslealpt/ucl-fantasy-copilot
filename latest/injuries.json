@@ -1,32 +1,6 @@
 {
-  "updatedAt": "2027-01-01T16:46:08.683Z",
+  "updatedAt": "2027-01-01T23:48:26.448Z",
   "injuries": [
-    {
-      "playerId": "250106939",
-      "name": "B. Saka",
-      "teamId": "52280",
-      "teamName": "Arsenal",
-      "since": "2026-12-31T19:37:00.000Z",
-      "severity": "long",
-      "status": "suspected",
-      "expectedBack": "2027-03-04T19:37:00.000Z",
-      "assumed": false,
-      "outUntilGameday": 8,
-      "evidence": [
-        {
-          "title": "Bukayo Saka could return for Arsenal vs Ipswich after over two months out with quad injury",
-          "source": "懂球帝",
-          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9iQldkblB5bmpocWFNYlRuc1lpYVl6NkVIWWZRRzlzWU56MDgxb2JkcTFEaks5d1lGUC15MlBEeWpScnFwMlRsYkpmeG1XQUk?oc=5",
-          "publishedAt": "2026-12-31T19:37:00.000Z",
-          "duration": {
-            "kind": "long",
-            "weeks": 9,
-            "explicit": true
-          }
-        }
-      ],
-      "basis": "Possível lesão longa (1 fonte): ausência indicada de 9 semanas — \"Bukayo Saka could return for Arsenal vs Ipswich after over two months out with quad injury\"."
-    },
     {
       "playerId": "250162177",
       "name": "D. Doué",
@@ -107,34 +81,13 @@
       "name": "Endrick",
       "teamId": "50051",
       "teamName": "Real Madrid",
-      "since": "2026-12-31T22:13:49.000Z",
+      "since": "2027-01-01T02:17:00.000Z",
       "severity": "long",
       "status": "confirmed",
-      "expectedBack": "2027-07-01T22:13:49.000Z",
+      "expectedBack": "2027-07-02T02:17:00.000Z",
       "assumed": false,
       "outUntilGameday": 8,
       "evidence": [
-        {
-          "title": "Real Madrid confirm Endrick left foot fracture, 4-6 months out; Milan's €70m January move off",
-          "source": "懂球帝",
-          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1IdkUwVkQxX3JGaURuM1dFb3NobFNxSENWbThTYjBxVk41a21pWTFPcmY5SHpPdmJrYTFhRktvMC1wTkludi1fbGFNZ29UUHM?oc=5",
-          "publishedAt": "2027-01-01T02:17:00.000Z",
-          "duration": {
-            "kind": "long",
-            "weeks": 26,
-            "explicit": true
-          }
-        },
-        {
-          "title": "Real Madrid forward Endrick faces surgery for foot fracture",
-          "source": "Mathrubhumi English",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPMW9mX0xFNGw3bkZ0TW1wYXdzMFpEVDVreVI2a2Z0MXB0VUNTalk0TVlTOU1mdDF2Qm1WX3RZN3lOSjlLcnU4c25KbzFUQXJiX0xQRlNBT0Q5N1ljOU8tOHdXc3FLcW00NWxUblotMWl6SmpZd0R0UTNSSFNfd1N1djdrczBJNFhjN1lSb3NvX1VULWRPQU0yZ3lFWW1zblJ6SjJr0gGoAUFVX3lxTE5BQXFlckp5cEhQd2FZVjdXdU95ajRaSzcySlBRbGl1WEhZc21SZy1tTnNnMUVJbVpRbVpTTTVpQWlQR0duRVJfVng3MXhSSDJpcDAxUUYzZDNoX09jMHZPcGxmc1hxTFpXRXBYZFFRV1NzTzMzX01ZLTFWODJ5UVRDcDBxblJBZ2Z3LXBLWEM0RXRIWmduQ2RIVW5CSG9KQXQwMTZ3UXJ6Zg?oc=5",
-          "publishedAt": "2027-01-01T04:19:05.000Z",
-          "duration": {
-            "kind": "weeks",
-            "weeks": 8
-          }
-        },
         {
           "title": "Real Madrid Forward Endrick to Undergo Surgery After Foot Fracture",
           "source": "https://www.businesstimes-bd.com/",
@@ -174,9 +127,29 @@
             "kind": "unknown",
             "weeks": null
           }
+        },
+        {
+          "title": "Real Madrid’s Endrick suffers foot fracture; set for surgery | The Daily Guardian - newspaper",
+          "source": "Magzter",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPa0FZNmdHWnNVbkF5Uk5kU2RXeWVaVnFGWkFoN3lMSGstV043bGlmU3BfNjBlTVhUMjc5b3c4Ui1Xdkk4eG41dURoQ1ZDM3F1N1dkajVRZ2JGNHh4OUpRdU1taUpqaFZTSEV3MFB1bk9HeUpndmJYVGpQeWhHU0pydW53OXJ0NHJpaDBUOXdXeVhXN05XWTZHVzBUREVITk9KSjBDbjFMYkw5SGFtWTBBbTY0VmQ1b2JEN3hv?oc=5",
+          "publishedAt": "2027-01-01T22:48:41.000Z",
+          "duration": {
+            "kind": "weeks",
+            "weeks": 8
+          }
+        },
+        {
+          "title": "Endrick's foot fracture ends Milan move; Real Madrid sign 16-year-old JJ Gabriel",
+          "source": "懂球帝",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1SaU14WEQzRU11ckVOcWk0dXUtUm5hWFJ6R1VWVEtSMWEtek4xcE9pU3JMcnpDZl9oRG9JOTZ6UG0tY0dwVVBJSmJfM1F0XzQ?oc=5",
+          "publishedAt": "2027-01-01T23:17:00.000Z",
+          "duration": {
+            "kind": "weeks",
+            "weeks": 8
+          }
         }
       ],
-      "basis": "Lesão longa (8 fontes): ausência indicada de 6 meses — \"7 attackers Real Madrid could sign in January after Endrick injury\"."
+      "basis": "Lesão longa (7 fontes): ausência indicada de 6 meses — \"Endrick's foot fracture ends Milan move; Real Madrid sign 16-year-old JJ Gabriel\"."
     },
     {
       "playerId": "250203207",
