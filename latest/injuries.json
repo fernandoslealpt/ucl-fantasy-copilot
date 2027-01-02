@@ -1,6 +1,42 @@
 {
-  "updatedAt": "2027-01-01T23:48:26.448Z",
+  "updatedAt": "2027-01-02T06:38:35.360Z",
   "injuries": [
+    {
+      "playerId": "250106939",
+      "name": "B. Saka",
+      "teamId": "52280",
+      "teamName": "Arsenal",
+      "since": "2027-01-02T01:33:23.000Z",
+      "severity": "long",
+      "status": "confirmed",
+      "expectedBack": "2027-03-06T01:33:23.000Z",
+      "assumed": false,
+      "outUntilGameday": 8,
+      "evidence": [
+        {
+          "title": "Arsenal vs Ipswich Preview: Bukayo Saka Injury Update, Live Stream, TV Channel and Betting Odds for Jan. 2",
+          "source": "International Business Times Australia",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNTmgyWDBrX1ZCNEpxWngtdjRxUnNvZkJQbWlMX3Z4X2xiRm5Cc3Z0MnlBbFpSS3BXX0YxODkyWmFIRmt3UGhIYVQzSGNRQmhueGJfdWY1TUZwY19HUnprdGNRMWQ3LWR5T1BjSEd4ZTJ4eHRTeEVFTXFVdm9iZFZTdzJxZw?oc=5",
+          "publishedAt": "2027-01-02T01:33:23.000Z",
+          "duration": {
+            "kind": "unknown",
+            "weeks": null
+          }
+        },
+        {
+          "title": "Bukayo Saka 'Very Close' To Arsenal Return After Two-Month Quad Injury",
+          "source": "RealGM",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOa2dBS0t6R2U3cFY0cnpTUnVZTmNqVU5HaUdwSTRKNFRDbnd5cmNDLVN0UXl3SlI0WVByTzlXSW9SQ1M2clpsUmNFbHhkOTEzaUZ5cmtpQ1VEeVRNUS1Oenh5YmVLc2c4WnRHSzFoVHhDc2s1VDlySWtEMG82dkkwYkE2QTVyWlB5Q0dYaVhMdnVqSV9uWGVsYkx3aWdZVHVRdGNNbUJfZUpZYTNS?oc=5",
+          "publishedAt": "2027-01-02T03:46:51.000Z",
+          "duration": {
+            "kind": "long",
+            "weeks": 9,
+            "explicit": true
+          }
+        }
+      ],
+      "basis": "Lesão longa (2 fontes): ausência indicada de 9 semanas — \"Bukayo Saka 'Very Close' To Arsenal Return After Two-Month Quad Injury\"."
+    },
     {
       "playerId": "250162177",
       "name": "D. Doué",
@@ -81,23 +117,13 @@
       "name": "Endrick",
       "teamId": "50051",
       "teamName": "Real Madrid",
-      "since": "2027-01-01T02:17:00.000Z",
+      "since": "2027-01-01T05:15:42.000Z",
       "severity": "long",
       "status": "confirmed",
-      "expectedBack": "2027-07-02T02:17:00.000Z",
+      "expectedBack": "2027-06-04T05:15:42.000Z",
       "assumed": false,
       "outUntilGameday": 8,
       "evidence": [
-        {
-          "title": "Real Madrid Forward Endrick to Undergo Surgery After Foot Fracture",
-          "source": "https://www.businesstimes-bd.com/",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1RY09mMlJCUEl5SVNyak05LWwtUjYzM3c2RC1nNnVLSUlreTQydWZoNUN4LWlLUjBXU0hRSU52eHRUZ2N3dlg4bjBBLUdaakU2UjZ5TkZsZHdFSnBBQm5zbjBOOGo?oc=5",
-          "publishedAt": "2027-01-01T05:15:42.000Z",
-          "duration": {
-            "kind": "weeks",
-            "weeks": 8
-          }
-        },
         {
           "title": "Real Madrid's Endrick to undergo surgery for left foot fracture",
           "source": "Dhaka Tribune",
@@ -147,9 +173,20 @@
             "kind": "weeks",
             "weeks": 8
           }
+        },
+        {
+          "title": "Endrick ruled out for three to five months with foot injury, ending January exit chances",
+          "source": "懂球帝",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9EVmJIb28xUWdrSXY0U25lamRldWZMLU1SNElOTzhFdHRYTlZtZzhnRnczbER5dldXQk51U3VMN0Z3ZndvbXEzU0FlakR5SDQ?oc=5",
+          "publishedAt": "2027-01-02T04:33:00.000Z",
+          "duration": {
+            "kind": "long",
+            "weeks": 22,
+            "explicit": true
+          }
         }
       ],
-      "basis": "Lesão longa (7 fontes): ausência indicada de 6 meses — \"Endrick's foot fracture ends Milan move; Real Madrid sign 16-year-old JJ Gabriel\"."
+      "basis": "Lesão longa (6 fontes): ausência indicada de 5 meses — \"Endrick ruled out for three to five months with foot injury, ending January exit chances\"."
     },
     {
       "playerId": "250203207",
@@ -276,6 +313,42 @@
         }
       ],
       "basis": "Possível lesão longa (1 fonte): ausência estimada de 6 meses — \"Igoh Ogbu targets January Slavia Prague return after Achilles surgery\"."
+    },
+    {
+      "playerId": "250176450",
+      "name": "L. Yamal",
+      "teamId": "50080",
+      "teamName": "Barcelona",
+      "since": "2027-01-02T03:41:02.000Z",
+      "severity": "long",
+      "status": "confirmed",
+      "expectedBack": "2027-01-30T03:41:02.000Z",
+      "assumed": false,
+      "outUntilGameday": 8,
+      "evidence": [
+        {
+          "title": "Lamine Yamal Returns For Barcelona After One-Month Hamstring Injury",
+          "source": "RealGM",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNVFh6MVBiNF9oaXZPMV9VN0NWa2FlUk5ER2U4V1B5Sk9keUtWdDEyRlI3VWlPLXg0MVNCSEVlS2lRVENsMFh0OXdpLWxiMUJsY0ptUFdPbG9SVmRUSjYtakljemt2OVB2eHdpTE9rTHZzYW42a0ZacjRRTE5SU1lDM0hQS1pXUldaOWpuYXZjVDVDU0R5RkQ1VE9SOTFpSTNHQVFoWV9GUUVqS2s?oc=5",
+          "publishedAt": "2027-01-02T03:41:02.000Z",
+          "duration": {
+            "kind": "long",
+            "weeks": 4,
+            "explicit": true
+          }
+        },
+        {
+          "title": "Lamine Yamal available for Barcelona derby after month out with injury",
+          "source": "Al Jazeera",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPc0tXbHU1UE1IYS1ja2h2SkdnTmo4Tmtka050U2NHSUpnVGRJRmY2VXdYbVdvX29Zc3BhTnVFZTV0blVYVFd0bGxickJPSE9SeUJQQ2l2VWlIdV9FRW9zdGhwWTlvY0xiRG5Sdldhc3Z5SWtzTUJ0emZscjI3Y0hhWlpoOVA4cXNJdXpPcHMwQ0hDQ3h5UFJ0TDRtNjdVVklHS2F3RlR2Zw?oc=5",
+          "publishedAt": "2027-01-02T05:42:15.000Z",
+          "duration": {
+            "kind": "unknown",
+            "weeks": null
+          }
+        }
+      ],
+      "basis": "Lesão longa (2 fontes): ausência indicada de 4 semanas — \"Lamine Yamal available for Barcelona derby after month out with injury\"."
     },
     {
       "playerId": "250201740",
